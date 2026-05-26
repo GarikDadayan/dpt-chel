@@ -1,0 +1,74 @@
+[
+  {
+    "id": 4484,
+    "sku": "HLC-DRILL-3xD",
+    "type": "drill-body",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4493,
+    "sku": "HLC-DRILL-5xD",
+    "type": "drill-body",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4502,
+    "sku": "HLC-DRILL-8xD",
+    "type": "drill-body",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4511,
+    "sku": "HLC-DRILL-10xD",
+    "type": "drill-body",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4398,
+    "sku": "HLC-DS28",
+    "type": "head",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4407,
+    "sku": "HLC-DS32",
+    "type": "head",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4416,
+    "sku": "HLC-DS36",
+    "type": "head",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4425,
+    "sku": "HLC-DS40",
+    "type": "head",
+    "variationUpdates": 10
+  },
+  {
+    "id": 4443,
+    "sku": "HLC-DS45",
+    "type": "head",
+    "variationUpdates": 10
+  },
+  {
+    "id": 4454,
+    "sku": "HLC-DS50",
+    "type": "head",
+    "variationUpdates": 12
+  },
+  {
+    "id": 4467,
+    "sku": "HLC-DS56",
+    "type": "head",
+    "variationUpdates": 8
+  },
+  {
+    "id": 4476,
+    "sku": "HLC-DS63",
+    "type": "head",
+    "variationUpdates": 7
+  }
+]

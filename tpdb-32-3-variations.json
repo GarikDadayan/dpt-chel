@@ -1,0 +1,499 @@
+{
+  "create": [
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 240-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "24.0~24.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 240-32-3; D: 24.0~24.4; d1: 32; d2: 43; L1: 72.0; L2: 60; L: 168; Insert: TPD240B-244B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 240-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "24.0~24.4"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "72.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "168"
+        },
+        {
+          "key": "insert",
+          "value": "TPD240B-244B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 245-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "24.5~24.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 245-32-3; D: 24.5~24.9; d1: 32; d2: 43; L1: 73.5; L2: 60; L: 170; Insert: TPD245B-249B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 245-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "24.5~24.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "73.5"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "170"
+        },
+        {
+          "key": "insert",
+          "value": "TPD245B-249B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 250-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "25.0~25.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 250-32-3; D: 25.0~25.4; d1: 32; d2: 43; L1: 75.0; L2: 60; L: 173; Insert: TPD250B-254B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 250-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "25.0~25.4"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "75.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "173"
+        },
+        {
+          "key": "insert",
+          "value": "TPD250B-254B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 255-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "25.5~25.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 255-32-3; D: 25.5~25.9; d1: 32; d2: 43; L1: 76.5; L2: 60; L: 175; Insert: TPD255B-259B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 255-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "25.5~25.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "76.5"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "175"
+        },
+        {
+          "key": "insert",
+          "value": "TPD255B-259B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 260-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "26.0~26.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 260-32-3; D: 26.0~26.9; d1: 32; d2: 43; L1: 78.0; L2: 60; L: 177; Insert: TPD260B-269B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 260-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "26.0~26.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "78.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "177"
+        },
+        {
+          "key": "insert",
+          "value": "TPD260B-269B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 270-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "27.0~27.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 270-32-3; D: 27.0~27.9; d1: 32; d2: 43; L1: 81.0; L2: 60; L: 182; Insert: TPD270B-279B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 270-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "27.0~27.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "81.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "182"
+        },
+        {
+          "key": "insert",
+          "value": "TPD270B-279B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 280-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "28.0~28.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 280-32-3; D: 28.0~28.9; d1: 32; d2: 43; L1: 84.0; L2: 60; L: 186; Insert: TPD280B-289B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 280-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "28.0~28.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "84.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "186"
+        },
+        {
+          "key": "insert",
+          "value": "TPD280B-289B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 290-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "29.0~29.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 290-32-3; D: 29.0~29.9; d1: 32; d2: 43; L1: 87.0; L2: 60; L: 191; Insert: TPD290B-299B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 290-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "29.0~29.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "87.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "191"
+        },
+        {
+          "key": "insert",
+          "value": "TPD290B-299B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 300-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "30.0~30.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 300-32-3; D: 30.0~30.9; d1: 32; d2: 43; L1: 90.0; L2: 60; L: 194; Insert: TPD300B-309B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 300-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "30.0~30.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "90.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "194"
+        },
+        {
+          "key": "insert",
+          "value": "TPD300B-309B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 310-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "31.0~31.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 310-32-3; D: 31.0~31.9; d1: 32; d2: 43; L1: 93.0; L2: 60; L: 199; Insert: TPD310B-319B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 310-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "31.0~31.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "93.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "199"
+        },
+        {
+          "key": "insert",
+          "value": "TPD310B-319B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 320-32-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "32.0~32.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 320-32-3; D: 32.0~32.9; d1: 32; d2: 43; L1: 96.0; L2: 60; L: 201; Insert: TPD320B-329B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 320-32-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "32.0~32.9"
+        },
+        {
+          "key": "d1",
+          "value": "32"
+        },
+        {
+          "key": "d2",
+          "value": "43"
+        },
+        {
+          "key": "L1",
+          "value": "96.0"
+        },
+        {
+          "key": "L2",
+          "value": "60"
+        },
+        {
+          "key": "L",
+          "value": "201"
+        },
+        {
+          "key": "insert",
+          "value": "TPD320B-329B"
+        }
+      ]
+    }
+  ]
+}

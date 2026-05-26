@@ -1,0 +1,61 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "action": "created",
+      "id": 9101,
+      "name": "WDXT Сменные пластины",
+      "variations": 7,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9109,
+      "name": "WD13.0-15.0-3D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 10,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9120,
+      "name": "WD15.5-18.0-3D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 12,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9133,
+      "name": "WD18.5-22.0-3D — Корпуса сверл со сменными пластинами",
+      "variations": 16,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9150,
+      "name": "WD22.5-28.5-3D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 26,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9177,
+      "name": "WD29.0-37.0-3D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 20,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9198,
+      "name": "WD38.0-45.0-3D — Корпуса сверл со сменными пластинами",
+      "variations": 16,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9215,
+      "name": "WD46.0-55.0-3D-C40 — Корпуса сверл со сменными пластинами",
+      "variations": 20,
+      "images": 0
+    }
+  ]
+}

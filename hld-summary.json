@@ -1,0 +1,67 @@
+[
+  {
+    "product": "HLD125-135-16A-C Crown Drill",
+    "variations": 3,
+    "inserts": "HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350"
+  },
+  {
+    "product": "HLD136-145-16A-B Crown Drill",
+    "variations": 3,
+    "inserts": "HLD1389, HLD1400, HLD1429, HLD1450"
+  },
+  {
+    "product": "HLD146-156-16A-A Crown Drill",
+    "variations": 3,
+    "inserts": "HLD1468, HLD1500, HLD1508, HLD1548, HLD1550"
+  },
+  {
+    "product": "HLD159-180-20A-1 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800"
+  },
+  {
+    "product": "HLD183-198-25A-2 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950"
+  },
+  {
+    "product": "HLD200-220-25A-3 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200"
+  },
+  {
+    "product": "HLD222-240-25A-4 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400"
+  },
+  {
+    "product": "HLD245-260-32A-5 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD2461, HLD2500, HLD2540, HLD2580, HLD2600"
+  },
+  {
+    "product": "HLD262-280-32A-6 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD2659, HLD2699, HLD2700, HLD2778, HLD2800"
+  },
+  {
+    "product": "HLD281-300-32A-7 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD2818, HLD2858, HLD2900, HLD2937, HLD3000"
+  },
+  {
+    "product": "HLD302-320-32A-8 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD3096, HLD3100, HLD3175, HLD3200"
+  },
+  {
+    "product": "HLD325-360-40A-9 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600"
+  },
+  {
+    "product": "HLD370-400-40A-10 Crown Drill",
+    "variations": 3,
+    "inserts": "HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000"
+  }
+]

@@ -1,0 +1,583 @@
+[
+  {
+    "id": 3940,
+    "sku": "",
+    "name": "SF-BR-2.5D-C20 Сверло со сменной пластиной",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 3989,
+    "sku": "",
+    "name": "TPDB-16-3 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 3990,
+    "sku": "",
+    "name": "TPDB-20-3 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 3991,
+    "sku": "",
+    "name": "TPDB-25-3 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 3992,
+    "sku": "",
+    "name": "TPDB240-320-32-3 Корпус сверла 3D",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4118,
+    "sku": "HLD125-135-16A-C",
+    "name": "HLD125-135-16A-C Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4122,
+    "sku": "HLD136-145-16A-B",
+    "name": "HLD136-145-16A-B Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4126,
+    "sku": "HLD146-156-16A-A",
+    "name": "HLD146-156-16A-A Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4180,
+    "sku": "TE13-16-2D-C20",
+    "name": "TE13-16-2D-C20 Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4188,
+    "sku": "TE16.5-20-2D-C25",
+    "name": "TE16.5-20-2D-C25 Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4332,
+    "sku": "HLD159-180-20A-1",
+    "name": "HLD159-180-20A-1 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4336,
+    "sku": "HLD183-198-25A-2",
+    "name": "HLD183-198-25A-2 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4340,
+    "sku": "HLD200-220-25A-3",
+    "name": "HLD200-220-25A-3 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4344,
+    "sku": "HLD222-240-25A-4",
+    "name": "HLD222-240-25A-4 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4348,
+    "sku": "HLD245-260-32A-5",
+    "name": "HLD245-260-32A-5 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4352,
+    "sku": "HLD262-280-32A-6",
+    "name": "HLD262-280-32A-6 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4356,
+    "sku": "HLD281-300-32A-7",
+    "name": "HLD281-300-32A-7 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4360,
+    "sku": "HLD302-320-32A-8",
+    "name": "HLD302-320-32A-8 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4364,
+    "sku": "HLD325-360-40A-9",
+    "name": "HLD325-360-40A-9 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4368,
+    "sku": "HLD370-400-40A-10",
+    "name": "HLD370-400-40A-10 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4372,
+    "sku": "HLD125-135-16A-7D-C",
+    "name": "HLD125-135-16A-7D-C Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4373,
+    "sku": "HLD136-145-16A-7D-B",
+    "name": "HLD136-145-16A-7D-B Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4374,
+    "sku": "HLD146-156-16A-7D-A",
+    "name": "HLD146-156-16A-7D-A Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4375,
+    "sku": "HLD159-180-20A-7D-1",
+    "name": "HLD159-180-20A-7D-1 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4376,
+    "sku": "HLD183-198-25A-7D-2",
+    "name": "HLD183-198-25A-7D-2 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4377,
+    "sku": "HLD200-220-25A-7D-3",
+    "name": "HLD200-220-25A-7D-3 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4378,
+    "sku": "HLD222-240-25A-7D-4",
+    "name": "HLD222-240-25A-7D-4 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4379,
+    "sku": "HLD245-260-32A-7D-5",
+    "name": "HLD245-260-32A-7D-5 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4380,
+    "sku": "HLD262-280-32A-7D-6",
+    "name": "HLD262-280-32A-7D-6 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4381,
+    "sku": "HLD281-300-32A-7D-7",
+    "name": "HLD281-300-32A-7D-7 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4382,
+    "sku": "HLD302-320-32A-7D-8",
+    "name": "HLD302-320-32A-7D-8 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4383,
+    "sku": "HLD325-360-40A-7D-9",
+    "name": "HLD325-360-40A-7D-9 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4384,
+    "sku": "HLD370-400-40A-7D-10",
+    "name": "HLD370-400-40A-7D-10 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4385,
+    "sku": "HLD125-135-16A-10D-C",
+    "name": "HLD125-135-16A-10D-C Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4386,
+    "sku": "HLD136-145-16A-10D-B",
+    "name": "HLD136-145-16A-10D-B Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4387,
+    "sku": "HLD146-156-16A-10D-A",
+    "name": "HLD146-156-16A-10D-A Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4388,
+    "sku": "HLD159-180-20A-10D-1",
+    "name": "HLD159-180-20A-10D-1 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4389,
+    "sku": "HLD183-198-25A-10D-2",
+    "name": "HLD183-198-25A-10D-2 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4390,
+    "sku": "HLD200-220-25A-10D-3",
+    "name": "HLD200-220-25A-10D-3 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4391,
+    "sku": "HLD222-240-25A-10D-4",
+    "name": "HLD222-240-25A-10D-4 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4392,
+    "sku": "HLD245-260-32A-10D-5",
+    "name": "HLD245-260-32A-10D-5 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4393,
+    "sku": "HLD262-280-32A-10D-6",
+    "name": "HLD262-280-32A-10D-6 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4394,
+    "sku": "HLD281-300-32A-10D-7",
+    "name": "HLD281-300-32A-10D-7 Корпус корончатого сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4395,
+    "sku": "HLD302-320-32A-10D-8",
+    "name": "HLD302-320-32A-10D-8 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4396,
+    "sku": "HLD325-360-40A-10D-9",
+    "name": "HLD325-360-40A-10D-9 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4397,
+    "sku": "HLD370-400-40A-10D-10",
+    "name": "HLD370-400-40A-10D-10 Корончатое сверло",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4398,
+    "sku": "HLC-DS28",
+    "name": "HLC DS28 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4407,
+    "sku": "HLC-DS32",
+    "name": "HLC DS32 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4416,
+    "sku": "HLC-DS36",
+    "name": "HLC DS36 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4425,
+    "sku": "HLC-DS40",
+    "name": "HLC DS40 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4443,
+    "sku": "HLC-DS45",
+    "name": "HLC DS45 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4454,
+    "sku": "HLC-DS50",
+    "name": "HLC DS50 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4467,
+    "sku": "HLC-DS56",
+    "name": "HLC DS56 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4476,
+    "sku": "HLC-DS63",
+    "name": "HLC DS63 Насадная головка",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4484,
+    "sku": "HLC-DRILL-3xD",
+    "name": "HLC drill 3xD Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4493,
+    "sku": "HLC-DRILL-5xD",
+    "name": "HLC drill 5xD Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4502,
+    "sku": "HLC-DRILL-8xD",
+    "name": "HLC drill 8xD Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4511,
+    "sku": "HLC-DRILL-10xD",
+    "name": "HLC drill 10xD Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4526,
+    "sku": "HLD-SPARE-WRENCH",
+    "name": "HLD Запасной ключ",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4552,
+    "sku": "HLD-SPECIAL-SCREWS",
+    "name": "HLD Специальные винты с двойной резьбой",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4593,
+    "sku": "TPD100B~109B",
+    "name": "TPD100B~109B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4597,
+    "sku": "TPD110B~119B",
+    "name": "TPD110B~119B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4601,
+    "sku": "TPD120B~129B",
+    "name": "TPD120B~129B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4605,
+    "sku": "TPD130B~139B",
+    "name": "TPD130B~139B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4609,
+    "sku": "TPD140B~149B",
+    "name": "TPD140B~149B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4613,
+    "sku": "TPD150B~159B",
+    "name": "TPD150B~159B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4617,
+    "sku": "TPD160B~169B",
+    "name": "TPD160B~169B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4621,
+    "sku": "TPD170B~179B",
+    "name": "TPD170B~179B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4625,
+    "sku": "TPD180B~189B",
+    "name": "TPD180B~189B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4629,
+    "sku": "TPD190B~199B",
+    "name": "TPD190B~199B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4633,
+    "sku": "TPD200B~209B",
+    "name": "TPD200B~209B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4637,
+    "sku": "TPD210B~219B",
+    "name": "TPD210B~219B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4641,
+    "sku": "TPD220B~229B",
+    "name": "TPD220B~229B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4645,
+    "sku": "TPD230B~239B",
+    "name": "TPD230B~239B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4649,
+    "sku": "TPD240B~249B",
+    "name": "TPD240B~249B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4653,
+    "sku": "TPD250B~259B",
+    "name": "TPD250B~259B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4657,
+    "sku": "TPD260B~269B",
+    "name": "TPD260B~269B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4661,
+    "sku": "TPD270B~279B",
+    "name": "TPD270B~279B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4665,
+    "sku": "TPD280B~289B",
+    "name": "TPD280B~289B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4669,
+    "sku": "TPD290B~299B",
+    "name": "TPD290B~299B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4673,
+    "sku": "TPD300B~309B",
+    "name": "TPD300B~309B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4677,
+    "sku": "TPD310B~319B",
+    "name": "TPD310B~319B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  },
+  {
+    "id": 4681,
+    "sku": "TPD320B~329B",
+    "name": "TPD320B~329B Корпус сверла",
+    "productChanged": false,
+    "variationChanged": 0
+  }
+]

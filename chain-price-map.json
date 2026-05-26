@@ -1,0 +1,4297 @@
+{
+  "source": "/home/garik/Загрузки/Чайн прайс с НДС корпуса.xlsx",
+  "count": 613,
+  "prices": [
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD080-024-12A-3D",
+      "normalized_sku": "ICD08002412A3D",
+      "price_rub": 14493,
+      "price_cny": 1207.75
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD085-025-12A-3D",
+      "normalized_sku": "ICD08502512A3D",
+      "price_rub": 14493,
+      "price_cny": 1207.75
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD090-027-12A-3D",
+      "normalized_sku": "ICD09002712A3D",
+      "price_rub": 15153,
+      "price_cny": 1262.75
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD095-029-12A-3D",
+      "normalized_sku": "ICD09502912A3D",
+      "price_rub": 15153,
+      "price_cny": 1262.75
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD100-030-16A-3D",
+      "normalized_sku": "ICD10003016A3D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD105-032-16A-3D",
+      "normalized_sku": "ICD10503216A3D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD110-033-16A-3D",
+      "normalized_sku": "ICD11003316A3D",
+      "price_rub": 16470,
+      "price_cny": 1372.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD115-035-16A-3D",
+      "normalized_sku": "ICD11503516A3D",
+      "price_rub": 16470,
+      "price_cny": 1372.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD120-036-16A-3D",
+      "normalized_sku": "ICD12003616A3D",
+      "price_rub": 17129,
+      "price_cny": 1427.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD125-037-16A-3D",
+      "normalized_sku": "ICD12503716A3D",
+      "price_rub": 17129,
+      "price_cny": 1427.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD130-039-16A-3D",
+      "normalized_sku": "ICD13003916A3D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD135-041-16A-3D",
+      "normalized_sku": "ICD13504116A3D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD140-042-16A-3D",
+      "normalized_sku": "ICD14004216A3D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD145-044-16A-3D",
+      "normalized_sku": "ICD14504416A3D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD150-045-20A-3D",
+      "normalized_sku": "ICD15004520A3D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD160-048-20A-3D",
+      "normalized_sku": "ICD16004820A3D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD170-051-20A-3D",
+      "normalized_sku": "ICD17005120A3D",
+      "price_rub": 20423,
+      "price_cny": 1701.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD180-054-25A-3D",
+      "normalized_sku": "ICD18005425A3D",
+      "price_rub": 21082,
+      "price_cny": 1756.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD190-057-25A-3D",
+      "normalized_sku": "ICD19005725A3D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD200-060-25A-3D",
+      "normalized_sku": "ICD20006025A3D",
+      "price_rub": 22399,
+      "price_cny": 1866.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD210-063-25A-3D",
+      "normalized_sku": "ICD21006325A3D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD220-066-25A-3D",
+      "normalized_sku": "ICD22006625A3D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD230-069-32A-3D",
+      "normalized_sku": "ICD23006932A3D",
+      "price_rub": 27011,
+      "price_cny": 2250.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD240-072-32A-3D",
+      "normalized_sku": "ICD24007232A3D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD250-075-32A-3D",
+      "normalized_sku": "ICD25007532A3D",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD260-078-32A-3D",
+      "normalized_sku": "ICD26007832A3D",
+      "price_rub": 34258,
+      "price_cny": 2854.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD270-081-32A-3D",
+      "normalized_sku": "ICD27008132A3D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD280-084-32A-3D",
+      "normalized_sku": "ICD28008432A3D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD290-087-32A-3D",
+      "normalized_sku": "ICD29008732A3D",
+      "price_rub": 42163,
+      "price_cny": 3513.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD300-090-32A-3D",
+      "normalized_sku": "ICD30009032A3D",
+      "price_rub": 44798,
+      "price_cny": 3733.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD310-093-32A-3D",
+      "normalized_sku": "ICD31009332A3D",
+      "price_rub": 47434,
+      "price_cny": 3952.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD320-096-32A-3D",
+      "normalized_sku": "ICD32009632A3D",
+      "price_rub": 50069,
+      "price_cny": 4172.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD080-040-12A-5D",
+      "normalized_sku": "ICD08004012A5D",
+      "price_rub": 17129,
+      "price_cny": 1427.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD085-042-12A-5D",
+      "normalized_sku": "ICD08504212A5D",
+      "price_rub": 17129,
+      "price_cny": 1427.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD090-045-12A-5D",
+      "normalized_sku": "ICD09004512A5D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD095-048-12A-5D",
+      "normalized_sku": "ICD09504812A5D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD100-050-16A-5D",
+      "normalized_sku": "ICD10005016A5D",
+      "price_rub": 19105,
+      "price_cny": 1592.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD105-053-16A-5D",
+      "normalized_sku": "ICD10505316A5D",
+      "price_rub": 19105,
+      "price_cny": 1592.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD110-055-16A-5D",
+      "normalized_sku": "ICD11005516A5D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD115-058-16A-5D",
+      "normalized_sku": "ICD11505816A5D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD120-060-16A-5D",
+      "normalized_sku": "ICD12006016A5D",
+      "price_rub": 20423,
+      "price_cny": 1701.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD125-062-16A-5D",
+      "normalized_sku": "ICD12506216A5D",
+      "price_rub": 20423,
+      "price_cny": 1701.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD130-065-16A-5D",
+      "normalized_sku": "ICD13006516A5D",
+      "price_rub": 21082,
+      "price_cny": 1756.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD135-068-16A-5D",
+      "normalized_sku": "ICD13506816A5D",
+      "price_rub": 21082,
+      "price_cny": 1756.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD140-070-16A-5D",
+      "normalized_sku": "ICD14007016A5D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD145-073-16A-5D",
+      "normalized_sku": "ICD14507316A5D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD150-075-20A-5D",
+      "normalized_sku": "ICD15007520A5D",
+      "price_rub": 22399,
+      "price_cny": 1866.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD160-080-20A-5D",
+      "normalized_sku": "ICD16008020A5D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD170-085-20A-5D",
+      "normalized_sku": "ICD17008520A5D",
+      "price_rub": 24376,
+      "price_cny": 2031.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD180-090-25A-5D",
+      "normalized_sku": "ICD18009025A5D",
+      "price_rub": 25034,
+      "price_cny": 2086.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD190-095-25A-5D",
+      "normalized_sku": "ICD19009525A5D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD200-100-25A-5D",
+      "normalized_sku": "ICD20010025A5D",
+      "price_rub": 27011,
+      "price_cny": 2250.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD210-105-25A-5D",
+      "normalized_sku": "ICD21010525A5D",
+      "price_rub": 28328,
+      "price_cny": 2360.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD220-110-25A-5D",
+      "normalized_sku": "ICD22011025A5D",
+      "price_rub": 28987,
+      "price_cny": 2415.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD230-115-32A-5D",
+      "normalized_sku": "ICD23011532A5D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD240-120-32A-5D",
+      "normalized_sku": "ICD24012032A5D",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD250-125-32A-5D",
+      "normalized_sku": "ICD25012532A5D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD260-130-32A-5D",
+      "normalized_sku": "ICD26013032A5D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD270-135-32A-5D",
+      "normalized_sku": "ICD27013532A5D",
+      "price_rub": 42163,
+      "price_cny": 3513.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD280-140-32A-5D",
+      "normalized_sku": "ICD28014032A5D",
+      "price_rub": 44798,
+      "price_cny": 3733.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD290-145-32A-5D",
+      "normalized_sku": "ICD29014532A5D",
+      "price_rub": 47434,
+      "price_cny": 3952.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD300-150-32A-5D",
+      "normalized_sku": "ICD30015032A5D",
+      "price_rub": 50069,
+      "price_cny": 4172.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD310-155-32A-5D",
+      "normalized_sku": "ICD31015532A5D",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD320-160-32A-5D",
+      "normalized_sku": "ICD32016032A5D",
+      "price_rub": 55339,
+      "price_cny": 4611.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD080-064-12A-8D",
+      "normalized_sku": "ICD08006412A8D",
+      "price_rub": 20423,
+      "price_cny": 1701.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD085-068-12A-8D",
+      "normalized_sku": "ICD08506812A8D",
+      "price_rub": 20423,
+      "price_cny": 1701.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD090-072-12A-8D",
+      "normalized_sku": "ICD09007212A8D",
+      "price_rub": 22399,
+      "price_cny": 1866.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD095-076-12A-8D",
+      "normalized_sku": "ICD09507612A8D",
+      "price_rub": 22399,
+      "price_cny": 1866.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD100-080-16A-8D",
+      "normalized_sku": "ICD10008016A8D",
+      "price_rub": 24376,
+      "price_cny": 2031.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD105-084-16A-8D",
+      "normalized_sku": "ICD10508416A8D",
+      "price_rub": 24376,
+      "price_cny": 2031.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD110-088-16A-8D",
+      "normalized_sku": "ICD11008816A8D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD115-092-16A-8D",
+      "normalized_sku": "ICD11509216A8D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD120-096-16A-8D",
+      "normalized_sku": "ICD12009616A8D",
+      "price_rub": 27011,
+      "price_cny": 2250.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD125-100-16A-8D",
+      "normalized_sku": "ICD12510016A8D",
+      "price_rub": 27011,
+      "price_cny": 2250.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD130-104-16A-8D",
+      "normalized_sku": "ICD13010416A8D",
+      "price_rub": 28328,
+      "price_cny": 2360.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD135-108-16A-8D",
+      "normalized_sku": "ICD13510816A8D",
+      "price_rub": 28328,
+      "price_cny": 2360.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD140-112-16A-8D",
+      "normalized_sku": "ICD14011216A8D",
+      "price_rub": 28987,
+      "price_cny": 2415.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD145-116-16A-8D",
+      "normalized_sku": "ICD14511616A8D",
+      "price_rub": 28987,
+      "price_cny": 2415.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD150-120-20A-8D",
+      "normalized_sku": "ICD15012020A8D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD160-128-20A-8D",
+      "normalized_sku": "ICD16012820A8D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD170-136-20A-8D",
+      "normalized_sku": "ICD17013620A8D",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD180-144-25A-8D",
+      "normalized_sku": "ICD18014425A8D",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD190-152-25A-8D",
+      "normalized_sku": "ICD19015225A8D",
+      "price_rub": 33599,
+      "price_cny": 2799.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD200-160-25A-8D",
+      "normalized_sku": "ICD20016025A8D",
+      "price_rub": 34916,
+      "price_cny": 2909.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD210-168-25A-8D",
+      "normalized_sku": "ICD21016825A8D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD220-176-25A-8D",
+      "normalized_sku": "ICD22017625A8D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD230-184-32A-8D",
+      "normalized_sku": "ICD23018432A8D",
+      "price_rub": 42163,
+      "price_cny": 3513.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD240-192-32A-8D",
+      "normalized_sku": "ICD24019232A8D",
+      "price_rub": 45457,
+      "price_cny": 3788.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD250-200-32A-8D",
+      "normalized_sku": "ICD25020032A8D",
+      "price_rub": 48092,
+      "price_cny": 4007.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD260-208-32A-8D",
+      "normalized_sku": "ICD26020832A8D",
+      "price_rub": 50728,
+      "price_cny": 4227.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD270-216-32A-8D",
+      "normalized_sku": "ICD27021632A8D",
+      "price_rub": 53363,
+      "price_cny": 4446.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD280-224-32A-8D",
+      "normalized_sku": "ICD28022432A8D",
+      "price_rub": 55998,
+      "price_cny": 4666.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD290-232-32A-8D",
+      "normalized_sku": "ICD29023232A8D",
+      "price_rub": 58633,
+      "price_cny": 4886.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD300-240-32A-8D",
+      "normalized_sku": "ICD30024032A8D",
+      "price_rub": 61268,
+      "price_cny": 5105.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD310-248-32A-8D",
+      "normalized_sku": "ICD31024832A8D",
+      "price_rub": 63904,
+      "price_cny": 5325.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD320-256-32A-8D",
+      "normalized_sku": "ICD32025632A8D",
+      "price_rub": 66539,
+      "price_cny": 5544.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD080-080-12A-10D",
+      "normalized_sku": "ICD08008012A10D",
+      "price_rub": 24376,
+      "price_cny": 2031.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD085-085-12A-10D",
+      "normalized_sku": "ICD08508512A10D",
+      "price_rub": 24376,
+      "price_cny": 2031.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD090-090-12A-10D",
+      "normalized_sku": "ICD09009012A10D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD095-095-12A-10D",
+      "normalized_sku": "ICD09509512A10D",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD100-100-16A-10D",
+      "normalized_sku": "ICD10010016A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD105-105-16A-10D",
+      "normalized_sku": "ICD10510516A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD110-110-16A-10D",
+      "normalized_sku": "ICD11011016A10D",
+      "price_rub": 30964,
+      "price_cny": 2580.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD115-115-16A-10D",
+      "normalized_sku": "ICD11511516A10D",
+      "price_rub": 30964,
+      "price_cny": 2580.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD120-120-16A-10D",
+      "normalized_sku": "ICD12012016A10D",
+      "price_rub": 32281,
+      "price_cny": 2690.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD125-125-16A-10D",
+      "normalized_sku": "ICD12512516A10D",
+      "price_rub": 33599,
+      "price_cny": 2799.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD130-130-16A-10D",
+      "normalized_sku": "ICD13013016A10D",
+      "price_rub": 33599,
+      "price_cny": 2799.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD135-135-16A-10D",
+      "normalized_sku": "ICD13513516A10D",
+      "price_rub": 37916,
+      "price_cny": 3159.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD140-140-16A-10D",
+      "normalized_sku": "ICD14014016A10D",
+      "price_rub": 37916,
+      "price_cny": 3159.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD145-145-16A-10D",
+      "normalized_sku": "ICD14514516A10D",
+      "price_rub": 35575,
+      "price_cny": 2964.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD150-150-20A-10D",
+      "normalized_sku": "ICD15015020A10D",
+      "price_rub": 35575,
+      "price_cny": 2964.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD160-160-20A-10D",
+      "normalized_sku": "ICD16016020A10D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD170-170-20A-10D",
+      "normalized_sku": "ICD17017020A10D",
+      "price_rub": 38210,
+      "price_cny": 3184.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD180-180-25A-10D",
+      "normalized_sku": "ICD18018025A10D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD190-190-25A-10D",
+      "normalized_sku": "ICD19019025A10D",
+      "price_rub": 40846,
+      "price_cny": 3403.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD200-200-25A-10D",
+      "normalized_sku": "ICD20020025A10D",
+      "price_rub": 42163,
+      "price_cny": 3513.58
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD210-210-25A-10D",
+      "normalized_sku": "ICD21021025A10D",
+      "price_rub": 44798,
+      "price_cny": 3733.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD220-220-25A-10D",
+      "normalized_sku": "ICD22022025A10D",
+      "price_rub": 48092,
+      "price_cny": 4007.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD230-230-32A-10D",
+      "normalized_sku": "ICD23023032A10D",
+      "price_rub": 51386,
+      "price_cny": 4282.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD240-240-32A-10D",
+      "normalized_sku": "ICD24024032A10D",
+      "price_rub": 54022,
+      "price_cny": 4501.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD250-250-32A-10D",
+      "normalized_sku": "ICD25025032A10D",
+      "price_rub": 63245,
+      "price_cny": 5270.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD260-260-32A-10D",
+      "normalized_sku": "ICD26026032A10D",
+      "price_rub": 67198,
+      "price_cny": 5599.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD270-270-32A-10D",
+      "normalized_sku": "ICD27027032A10D",
+      "price_rub": 71150,
+      "price_cny": 5929.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD280-280-32A-10D",
+      "normalized_sku": "ICD28028032A10D",
+      "price_rub": 76421,
+      "price_cny": 6368.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD290-290-32A-10D",
+      "normalized_sku": "ICD29029032A10D",
+      "price_rub": 80374,
+      "price_cny": 6697.83
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD300-300-32A-10D",
+      "normalized_sku": "ICD30030032A10D",
+      "price_rub": 84326,
+      "price_cny": 7027.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD310-310-32A-10D",
+      "normalized_sku": "ICD31031032A10D",
+      "price_rub": 89597,
+      "price_cny": 7466.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD320-320-32A-10D",
+      "normalized_sku": "ICD32032032A10D",
+      "price_rub": 92232,
+      "price_cny": 7686.0
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD080-096-12A-12D",
+      "normalized_sku": "ICD08009612A12D",
+      "price_rub": 28328,
+      "price_cny": 2360.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD085-102-12A-12D",
+      "normalized_sku": "ICD08510212A12D",
+      "price_rub": 28328,
+      "price_cny": 2360.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD090-108-12A-12D",
+      "normalized_sku": "ICD09010812A12D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD095-114-12A-12D",
+      "normalized_sku": "ICD09511412A12D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD100-120-16A-12D",
+      "normalized_sku": "ICD10012016A12D",
+      "price_rub": 36234,
+      "price_cny": 3019.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD105-126-16A-12D",
+      "normalized_sku": "ICD10512616A12D",
+      "price_rub": 36234,
+      "price_cny": 3019.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD110-132-16A-12D",
+      "normalized_sku": "ICD11013216A12D",
+      "price_rub": 36234,
+      "price_cny": 3019.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD115-138-16A-12D",
+      "normalized_sku": "ICD11513816A12D",
+      "price_rub": 36234,
+      "price_cny": 3019.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD120-144-16A-12D",
+      "normalized_sku": "ICD12014416A12D",
+      "price_rub": 37552,
+      "price_cny": 3129.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD125-150-16A-12D",
+      "normalized_sku": "ICD12515016A12D",
+      "price_rub": 37552,
+      "price_cny": 3129.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD130-156-16A-12D",
+      "normalized_sku": "ICD13015616A12D",
+      "price_rub": 38869,
+      "price_cny": 3239.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD135-162-16A-12D",
+      "normalized_sku": "ICD13516216A12D",
+      "price_rub": 38869,
+      "price_cny": 3239.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD140-168-16A-12D",
+      "normalized_sku": "ICD14016816A12D",
+      "price_rub": 40187,
+      "price_cny": 3348.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD145-174-16A-12D",
+      "normalized_sku": "ICD14517416A12D",
+      "price_rub": 40187,
+      "price_cny": 3348.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD150-180-20A-12D",
+      "normalized_sku": "ICD15018020A12D",
+      "price_rub": 41504,
+      "price_cny": 3458.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD160-192-20A-12D",
+      "normalized_sku": "ICD16019220A12D",
+      "price_rub": 41504,
+      "price_cny": 3458.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD170-204-20A-12D",
+      "normalized_sku": "ICD17020420A12D",
+      "price_rub": 45457,
+      "price_cny": 3788.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD180-216-25A-12D",
+      "normalized_sku": "ICD18021625A12D",
+      "price_rub": 45457,
+      "price_cny": 3788.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD190-228-25A-12D",
+      "normalized_sku": "ICD19022825A12D",
+      "price_rub": 46775,
+      "price_cny": 3897.92
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD200-240-25A-12D",
+      "normalized_sku": "ICD20024025A12D",
+      "price_rub": 49410,
+      "price_cny": 4117.5
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD210-252-25A-12D",
+      "normalized_sku": "ICD21025225A12D",
+      "price_rub": 52045,
+      "price_cny": 4337.08
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD220-264-25A-12D",
+      "normalized_sku": "ICD22026425A12D",
+      "price_rub": 54680,
+      "price_cny": 4556.67
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD230-276-32A-12D",
+      "normalized_sku": "ICD23027632A12D",
+      "price_rub": 57316,
+      "price_cny": 4776.33
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD240-288-32A-12D",
+      "normalized_sku": "ICD24028832A12D",
+      "price_rub": 64562,
+      "price_cny": 5380.17
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD250-300-32A-12D",
+      "normalized_sku": "ICD25030032A12D",
+      "price_rub": 69833,
+      "price_cny": 5819.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD260-312-32A-12D",
+      "normalized_sku": "ICD26031232A12D",
+      "price_rub": 76421,
+      "price_cny": 6368.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD270-324-32A-12D",
+      "normalized_sku": "ICD27032432A12D",
+      "price_rub": 83009,
+      "price_cny": 6917.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD280-336-32A-12D",
+      "normalized_sku": "ICD28033632A12D",
+      "price_rub": 89597,
+      "price_cny": 7466.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD290-384-32A-12D",
+      "normalized_sku": "ICD29038432A12D",
+      "price_rub": 96185,
+      "price_cny": 8015.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD300-360-32A-12D",
+      "normalized_sku": "ICD30036032A12D",
+      "price_rub": 102773,
+      "price_cny": 8564.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD310-372-32A-12D",
+      "normalized_sku": "ICD31037232A12D",
+      "price_rub": 109361,
+      "price_cny": 9113.42
+    },
+    {
+      "sheet": "ICD корпус",
+      "sku": "ICD320-384-32A-12D",
+      "normalized_sku": "ICD32038432A12D",
+      "price_rub": 114631,
+      "price_cny": 9552.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC40-50L-C32",
+      "normalized_sku": "LWC4050LC32",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC45-50L-C40",
+      "normalized_sku": "LWC4550LC40",
+      "price_rub": 50069,
+      "price_cny": 4172.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC50-50L-C40",
+      "normalized_sku": "LWC5050LC40",
+      "price_rub": 55339,
+      "price_cny": 4611.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC55-50L-C40",
+      "normalized_sku": "LWC5550LC40",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC60-50L-C40",
+      "normalized_sku": "LWC6050LC40",
+      "price_rub": 63245,
+      "price_cny": 5270.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC65-50L-C40",
+      "normalized_sku": "LWC6550LC40",
+      "price_rub": 67198,
+      "price_cny": 5599.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC70-50L-C50",
+      "normalized_sku": "LWC7050LC50",
+      "price_rub": 71150,
+      "price_cny": 5929.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC75-50L-C50",
+      "normalized_sku": "LWC7550LC50",
+      "price_rub": 75103,
+      "price_cny": 6258.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC80-50L-C50",
+      "normalized_sku": "LWC8050LC50",
+      "price_rub": 79056,
+      "price_cny": 6588.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC85-50L-C50",
+      "normalized_sku": "LWC8550LC50",
+      "price_rub": 83009,
+      "price_cny": 6917.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC90-50L-C50",
+      "normalized_sku": "LWC9050LC50",
+      "price_rub": 86962,
+      "price_cny": 7246.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC95-50L-C50",
+      "normalized_sku": "LWC9550LC50",
+      "price_rub": 90914,
+      "price_cny": 7576.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC100-50L-C50",
+      "normalized_sku": "LWC10050LC50",
+      "price_rub": 94867,
+      "price_cny": 7905.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC40-100L-C32",
+      "normalized_sku": "LWC40100LC32",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC45-100L-C40",
+      "normalized_sku": "LWC45100LC40",
+      "price_rub": 57974,
+      "price_cny": 4831.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC50-100L-C40",
+      "normalized_sku": "LWC50100LC40",
+      "price_rub": 63245,
+      "price_cny": 5270.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC55-100L-C40",
+      "normalized_sku": "LWC55100LC40",
+      "price_rub": 68515,
+      "price_cny": 5709.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC60-100L-C40",
+      "normalized_sku": "LWC60100LC40",
+      "price_rub": 73786,
+      "price_cny": 6148.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC65-100L-C40",
+      "normalized_sku": "LWC65100LC40",
+      "price_rub": 79056,
+      "price_cny": 6588.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC70-100L-C40",
+      "normalized_sku": "LWC70100LC40",
+      "price_rub": 84326,
+      "price_cny": 7027.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC75-100L-C40",
+      "normalized_sku": "LWC75100LC40",
+      "price_rub": 89597,
+      "price_cny": 7466.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC80-100L-C50",
+      "normalized_sku": "LWC80100LC50",
+      "price_rub": 94867,
+      "price_cny": 7905.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC85-100L-C50",
+      "normalized_sku": "LWC85100LC50",
+      "price_rub": 100138,
+      "price_cny": 8344.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC90-100L-C50",
+      "normalized_sku": "LWC90100LC50",
+      "price_rub": 105408,
+      "price_cny": 8784.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC95-100L-C50",
+      "normalized_sku": "LWC95100LC50",
+      "price_rub": 110678,
+      "price_cny": 9223.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC100-100L-C50",
+      "normalized_sku": "LWC100100LC50",
+      "price_rub": 115949,
+      "price_cny": 9662.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC105-100L-C50",
+      "normalized_sku": "LWC105100LC50",
+      "price_rub": 121219,
+      "price_cny": 10101.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC110-100L-C50",
+      "normalized_sku": "LWC110100LC50",
+      "price_rub": 126490,
+      "price_cny": 10540.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC115-100L-C50",
+      "normalized_sku": "LWC115100LC50",
+      "price_rub": 131760,
+      "price_cny": 10980.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC120-100L-C50",
+      "normalized_sku": "LWC120100LC50",
+      "price_rub": 137030,
+      "price_cny": 11419.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC125-100L-C50",
+      "normalized_sku": "LWC125100LC50",
+      "price_rub": 142301,
+      "price_cny": 11858.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC130-100L-C50",
+      "normalized_sku": "LWC130100LC50",
+      "price_rub": 147571,
+      "price_cny": 12297.58
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC135-100L-C50",
+      "normalized_sku": "LWC135100LC50",
+      "price_rub": 152842,
+      "price_cny": 12736.83
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC140-100L-C50",
+      "normalized_sku": "LWC140100LC50",
+      "price_rub": 158112,
+      "price_cny": 13176.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC145-100L-C50",
+      "normalized_sku": "LWC145100LC50",
+      "price_rub": 163382,
+      "price_cny": 13615.17
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC150-100L-C50",
+      "normalized_sku": "LWC150100LC50",
+      "price_rub": 168653,
+      "price_cny": 14054.42
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC40-150L-C32",
+      "normalized_sku": "LWC40150LC32",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC45-150L-C40",
+      "normalized_sku": "LWC45150LC40",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC50-150L-C40",
+      "normalized_sku": "LWC50150LC40",
+      "price_rub": 72468,
+      "price_cny": 6039.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC55-150L-C40",
+      "normalized_sku": "LWC55150LC40",
+      "price_rub": 79056,
+      "price_cny": 6588.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC60-150L-C40",
+      "normalized_sku": "LWC60150LC40",
+      "price_rub": 85644,
+      "price_cny": 7137.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC65-150L-C40",
+      "normalized_sku": "LWC65150LC40",
+      "price_rub": 92232,
+      "price_cny": 7686.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC70-150L-C40",
+      "normalized_sku": "LWC70150LC40",
+      "price_rub": 98820,
+      "price_cny": 8235.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC75-150L-C40",
+      "normalized_sku": "LWC75150LC40",
+      "price_rub": 105408,
+      "price_cny": 8784.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC80-150L-C50",
+      "normalized_sku": "LWC80150LC50",
+      "price_rub": 111996,
+      "price_cny": 9333.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC85-150L-C50",
+      "normalized_sku": "LWC85150LC50",
+      "price_rub": 118584,
+      "price_cny": 9882.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC90-150L-C50",
+      "normalized_sku": "LWC90150LC50",
+      "price_rub": 125172,
+      "price_cny": 10431.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC95-150L-C50",
+      "normalized_sku": "LWC95150LC50",
+      "price_rub": 131760,
+      "price_cny": 10980.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC100-150L-C50",
+      "normalized_sku": "LWC100150LC50",
+      "price_rub": 138348,
+      "price_cny": 11529.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC105-150L-C50",
+      "normalized_sku": "LWC105150LC50",
+      "price_rub": 144936,
+      "price_cny": 12078.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC110-150L-C50",
+      "normalized_sku": "LWC110150LC50",
+      "price_rub": 151524,
+      "price_cny": 12627.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC115-150L-C50",
+      "normalized_sku": "LWC115150LC50",
+      "price_rub": 158112,
+      "price_cny": 13176.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC120-150L-C50",
+      "normalized_sku": "LWC120150LC50",
+      "price_rub": 164700,
+      "price_cny": 13725.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC125-150L-C50",
+      "normalized_sku": "LWC125150LC50",
+      "price_rub": 171288,
+      "price_cny": 14274.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC130-150L-C50",
+      "normalized_sku": "LWC130150LC50",
+      "price_rub": 177876,
+      "price_cny": 14823.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC135-150L-C50",
+      "normalized_sku": "LWC135150LC50",
+      "price_rub": 184464,
+      "price_cny": 15372.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC140-150L-C50",
+      "normalized_sku": "LWC140150LC50",
+      "price_rub": 191052,
+      "price_cny": 15921.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC145-150L-C50",
+      "normalized_sku": "LWC145150LC50",
+      "price_rub": 197640,
+      "price_cny": 16470.0
+    },
+    {
+      "sheet": "LWC корпус",
+      "sku": "LWC150-150L-C50",
+      "normalized_sku": "LWC150150LC50",
+      "price_rub": 204228,
+      "price_cny": 17019.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB100-16A-3D",
+      "normalized_sku": "TPDB10016A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB105-16A-3D",
+      "normalized_sku": "TPDB10516A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB110-16A-3D",
+      "normalized_sku": "TPDB11016A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB115-16A-3D",
+      "normalized_sku": "TPDB11516A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB120-16A-3D",
+      "normalized_sku": "TPDB12016A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB125-16A-3D",
+      "normalized_sku": "TPDB12516A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB130-16A-3D",
+      "normalized_sku": "TPDB13016A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB135-16A-3D",
+      "normalized_sku": "TPDB13516A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB140-16A-3D",
+      "normalized_sku": "TPDB14016A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB145-16A-3D",
+      "normalized_sku": "TPDB14516A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB150-20A-3D",
+      "normalized_sku": "TPDB15020A3D",
+      "price_rub": 7247,
+      "price_cny": 603.92
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB155-20A-3D",
+      "normalized_sku": "TPDB15520A3D",
+      "price_rub": 7247,
+      "price_cny": 603.92
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB160-20A-3D",
+      "normalized_sku": "TPDB16020A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB165-20A-3D",
+      "normalized_sku": "TPDB16520A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB170-20A-3D",
+      "normalized_sku": "TPDB17020A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB175-20A-3D",
+      "normalized_sku": "TPDB17520A3D",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB180-25A-3D",
+      "normalized_sku": "TPDB18025A3D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB185-25A-3D",
+      "normalized_sku": "TPDB18525A3D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB190-25A-3D",
+      "normalized_sku": "TPDB19025A3D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB195-25A-3D",
+      "normalized_sku": "TPDB19525A3D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB200-25A-3D",
+      "normalized_sku": "TPDB20025A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB205-25A-3D",
+      "normalized_sku": "TPDB20525A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB210-25A-3D",
+      "normalized_sku": "TPDB21025A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB215-25A-3D",
+      "normalized_sku": "TPDB21525A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB220-25A-3D",
+      "normalized_sku": "TPDB22025A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB225-25A-3D",
+      "normalized_sku": "TPDB22525A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB230-25A-3D",
+      "normalized_sku": "TPDB23025A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB235-25A-3D",
+      "normalized_sku": "TPDB23525A3D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB240-32A-3D",
+      "normalized_sku": "TPDB24032A3D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB245-32A-3D",
+      "normalized_sku": "TPDB24532A3D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB250-32A-3D",
+      "normalized_sku": "TPDB25032A3D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB255-32A-3D",
+      "normalized_sku": "TPDB25532A3D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB260-32A-3D",
+      "normalized_sku": "TPDB26032A3D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB270-32A-3D",
+      "normalized_sku": "TPDB27032A3D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB280-32A-3D",
+      "normalized_sku": "TPDB28032A3D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB290-32A-3D",
+      "normalized_sku": "TPDB29032A3D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB300-32A-3D",
+      "normalized_sku": "TPDB30032A3D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB310-32A-3D",
+      "normalized_sku": "TPDB31032A3D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB320-32A-3D",
+      "normalized_sku": "TPDB32032A3D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB100-16A-5D",
+      "normalized_sku": "TPDB10016A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB105-16A-5D",
+      "normalized_sku": "TPDB10516A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB110-16A-5D",
+      "normalized_sku": "TPDB11016A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB115-16A-5D",
+      "normalized_sku": "TPDB11516A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB120-16A-5D",
+      "normalized_sku": "TPDB12016A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB125-16A-5D",
+      "normalized_sku": "TPDB12516A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB130-16A-5D",
+      "normalized_sku": "TPDB13016A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB135-16A-5D",
+      "normalized_sku": "TPDB13516A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB140-16A-5D",
+      "normalized_sku": "TPDB14016A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB145-16A-5D",
+      "normalized_sku": "TPDB14516A5D",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB150-20A-5D",
+      "normalized_sku": "TPDB15020A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB155-20A-5D",
+      "normalized_sku": "TPDB15520A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB160-20A-5D",
+      "normalized_sku": "TPDB16020A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB165-20A-5D",
+      "normalized_sku": "TPDB16520A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB170-20A-5D",
+      "normalized_sku": "TPDB17020A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB175-20A-5D",
+      "normalized_sku": "TPDB17520A5D",
+      "price_rub": 8564,
+      "price_cny": 713.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB180-25A-5D",
+      "normalized_sku": "TPDB18025A5D",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB185-25A-5D",
+      "normalized_sku": "TPDB18525A5D",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB190-25A-5D",
+      "normalized_sku": "TPDB19025A5D",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB195-25A-5D",
+      "normalized_sku": "TPDB19525A5D",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB200-25A-5D",
+      "normalized_sku": "TPDB20025A5D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB205-25A-5D",
+      "normalized_sku": "TPDB20525A5D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB210-25A-5D",
+      "normalized_sku": "TPDB21025A5D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB215-25A-5D",
+      "normalized_sku": "TPDB21525A5D",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB220-25A-5D",
+      "normalized_sku": "TPDB22025A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB225-25A-5D",
+      "normalized_sku": "TPDB22525A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB230-25A-5D",
+      "normalized_sku": "TPDB23025A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB235-25A-5D",
+      "normalized_sku": "TPDB23525A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB240-32A-5D",
+      "normalized_sku": "TPDB24032A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB245-32A-5D",
+      "normalized_sku": "TPDB24532A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB250-32A-5D",
+      "normalized_sku": "TPDB25032A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB255-32A-5D",
+      "normalized_sku": "TPDB25532A5D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB260-32A-5D",
+      "normalized_sku": "TPDB26032A5D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB270-32A-5D",
+      "normalized_sku": "TPDB27032A5D",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB280-32A-5D",
+      "normalized_sku": "TPDB28032A5D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB290-32A-5D",
+      "normalized_sku": "TPDB29032A5D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB300-32A-5D",
+      "normalized_sku": "TPDB30032A5D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB310-32A-5D",
+      "normalized_sku": "TPDB31032A5D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB320-32A-5D",
+      "normalized_sku": "TPDB32032A5D",
+      "price_rub": 36893,
+      "price_cny": 3074.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB100-16A-8D",
+      "normalized_sku": "TPDB10016A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB105-16A-8D",
+      "normalized_sku": "TPDB10516A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB110-16A-8D",
+      "normalized_sku": "TPDB11016A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB115-16A-8D",
+      "normalized_sku": "TPDB11516A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB120-16A-8D",
+      "normalized_sku": "TPDB12016A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB125-16A-8D",
+      "normalized_sku": "TPDB12516A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB130-16A-8D",
+      "normalized_sku": "TPDB13016A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB135-16A-8D",
+      "normalized_sku": "TPDB13516A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB140-16A-8D",
+      "normalized_sku": "TPDB14016A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB145-16A-8D",
+      "normalized_sku": "TPDB14516A8D",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB150-20A-8D",
+      "normalized_sku": "TPDB15020A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB155-20A-8D",
+      "normalized_sku": "TPDB15520A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB160-20A-8D",
+      "normalized_sku": "TPDB16020A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB165-20A-8D",
+      "normalized_sku": "TPDB16520A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB170-20A-8D",
+      "normalized_sku": "TPDB17020A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB175-20A-8D",
+      "normalized_sku": "TPDB17520A8D",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB180-25A-8D",
+      "normalized_sku": "TPDB18025A8D",
+      "price_rub": 14494,
+      "price_cny": 1207.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB185-25A-8D",
+      "normalized_sku": "TPDB18525A8D",
+      "price_rub": 14494,
+      "price_cny": 1207.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB190-25A-8D",
+      "normalized_sku": "TPDB19025A8D",
+      "price_rub": 14494,
+      "price_cny": 1207.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB195-25A-8D",
+      "normalized_sku": "TPDB19525A8D",
+      "price_rub": 14494,
+      "price_cny": 1207.83
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB200-25A-8D",
+      "normalized_sku": "TPDB20025A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB205-25A-8D",
+      "normalized_sku": "TPDB20525A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB210-25A-8D",
+      "normalized_sku": "TPDB21025A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB215-25A-8D",
+      "normalized_sku": "TPDB21525A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB220-25A-8D",
+      "normalized_sku": "TPDB22025A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB225-25A-8D",
+      "normalized_sku": "TPDB22525A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB230-25A-8D",
+      "normalized_sku": "TPDB23025A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB235-25A-8D",
+      "normalized_sku": "TPDB23525A8D",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB240-32A-8D",
+      "normalized_sku": "TPDB24032A8D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB245-32A-8D",
+      "normalized_sku": "TPDB24532A8D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB250-32A-8D",
+      "normalized_sku": "TPDB25032A8D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB255-32A-8D",
+      "normalized_sku": "TPDB25532A8D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB260-32A-8D",
+      "normalized_sku": "TPDB26032A8D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB270-32A-8D",
+      "normalized_sku": "TPDB27032A8D",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB280-32A-8D",
+      "normalized_sku": "TPDB28032A8D",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB290-32A-8D",
+      "normalized_sku": "TPDB29032A8D",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB300-32A-8D",
+      "normalized_sku": "TPDB30032A8D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB310-32A-8D",
+      "normalized_sku": "TPDB31032A8D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB320-32A-8D",
+      "normalized_sku": "TPDB32032A8D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB100-16A-10D",
+      "normalized_sku": "TPDB10016A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB105-16A-10D",
+      "normalized_sku": "TPDB10516A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB110-16A-10D",
+      "normalized_sku": "TPDB11016A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB115-16A-10D",
+      "normalized_sku": "TPDB11516A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB120-16A-10D",
+      "normalized_sku": "TPDB12016A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB125-16A-10D",
+      "normalized_sku": "TPDB12516A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB130-16A-10D",
+      "normalized_sku": "TPDB13016A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB135-16A-10D",
+      "normalized_sku": "TPDB13516A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB140-16A-10D",
+      "normalized_sku": "TPDB14016A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB145-16A-10D",
+      "normalized_sku": "TPDB14516A10D",
+      "price_rub": 17788,
+      "price_cny": 1482.33
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB150-20A-10D",
+      "normalized_sku": "TPDB15020A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB155-20A-10D",
+      "normalized_sku": "TPDB15520A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB160-20A-10D",
+      "normalized_sku": "TPDB16020A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB165-20A-10D",
+      "normalized_sku": "TPDB16520A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB170-20A-10D",
+      "normalized_sku": "TPDB17020A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB175-20A-10D",
+      "normalized_sku": "TPDB17520A10D",
+      "price_rub": 19764,
+      "price_cny": 1647.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB180-25A-10D",
+      "normalized_sku": "TPDB18025A10D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB185-25A-10D",
+      "normalized_sku": "TPDB18525A10D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB190-25A-10D",
+      "normalized_sku": "TPDB19025A10D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB195-25A-10D",
+      "normalized_sku": "TPDB19525A10D",
+      "price_rub": 21740,
+      "price_cny": 1811.67
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB200-25A-10D",
+      "normalized_sku": "TPDB20025A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB205-25A-10D",
+      "normalized_sku": "TPDB20525A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB210-25A-10D",
+      "normalized_sku": "TPDB21025A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB215-25A-10D",
+      "normalized_sku": "TPDB21525A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB220-25A-10D",
+      "normalized_sku": "TPDB22025A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB225-25A-10D",
+      "normalized_sku": "TPDB22525A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB230-25A-10D",
+      "normalized_sku": "TPDB23025A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB235-25A-10D",
+      "normalized_sku": "TPDB23525A10D",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB240-32A-10D",
+      "normalized_sku": "TPDB24032A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB245-32A-10D",
+      "normalized_sku": "TPDB24532A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB250-32A-10D",
+      "normalized_sku": "TPDB25032A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB255-32A-10D",
+      "normalized_sku": "TPDB25532A10D",
+      "price_rub": 29646,
+      "price_cny": 2470.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB260-32A-10D",
+      "normalized_sku": "TPDB26032A10D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB270-32A-10D",
+      "normalized_sku": "TPDB27032A10D",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB280-32A-10D",
+      "normalized_sku": "TPDB28032A10D",
+      "price_rub": 49410,
+      "price_cny": 4117.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB290-32A-10D",
+      "normalized_sku": "TPDB29032A10D",
+      "price_rub": 49410,
+      "price_cny": 4117.5
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB300-32A-10D",
+      "normalized_sku": "TPDB30032A10D",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB310-32A-10D",
+      "normalized_sku": "TPDB31032A10D",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "TPDB корпус",
+      "sku": "TPDB320-32A-10D",
+      "normalized_sku": "TPDB32032A10D",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP8.0~9.5",
+      "normalized_sku": "SP8095",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP10.0~12",
+      "normalized_sku": "SP10012",
+      "price_rub": 3162,
+      "price_cny": 263.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "WC10.5~13.5",
+      "normalized_sku": "WC105135",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25/25柄",
+      "normalized_sku": "2052525",
+      "price_rub": 3637,
+      "price_cny": 303.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 4348,
+      "price_cny": 362.33
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 5797,
+      "price_cny": 483.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 7247,
+      "price_cny": 603.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 9882,
+      "price_cny": 823.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 12912,
+      "price_cny": 1076.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP8.0~9.5",
+      "normalized_sku": "SP8095",
+      "price_rub": 4743,
+      "price_cny": 395.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP10.0~12",
+      "normalized_sku": "SP10012",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "WC10.5~13.5",
+      "normalized_sku": "WC105135",
+      "price_rub": 4743,
+      "price_cny": 395.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 3162,
+      "price_cny": 263.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 3162,
+      "price_cny": 263.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25/25柄",
+      "normalized_sku": "2052525",
+      "price_rub": 4216,
+      "price_cny": 351.33
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 4743,
+      "price_cny": 395.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 6324,
+      "price_cny": 527.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 7247,
+      "price_cny": 603.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 8696,
+      "price_cny": 724.67
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 11595,
+      "price_cny": 966.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 15021,
+      "price_cny": 1251.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP8.0~9.5",
+      "normalized_sku": "SP8095",
+      "price_rub": 5797,
+      "price_cny": 483.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP10.0~12",
+      "normalized_sku": "SP10012",
+      "price_rub": 4743,
+      "price_cny": 395.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "WC10.5~13.5",
+      "normalized_sku": "WC105135",
+      "price_rub": 5797,
+      "price_cny": 483.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 3689,
+      "price_cny": 307.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 3689,
+      "price_cny": 307.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25/25柄",
+      "normalized_sku": "2052525",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 7247,
+      "price_cny": 603.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 8696,
+      "price_cny": 724.67
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 14230,
+      "price_cny": 1185.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 6852,
+      "price_cny": 571.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 6852,
+      "price_cny": 571.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25",
+      "normalized_sku": "20525",
+      "price_rub": 7379,
+      "price_cny": 614.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 8433,
+      "price_cny": 702.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 9487,
+      "price_cny": 790.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 10277,
+      "price_cny": 856.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 12649,
+      "price_cny": 1054.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 13703,
+      "price_cny": 1141.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 16203,
+      "price_cny": 1350.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 18703,
+      "price_cny": 1558.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 6851,
+      "price_cny": 570.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 6852,
+      "price_cny": 571.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25",
+      "normalized_sku": "20525",
+      "price_rub": 7379,
+      "price_cny": 614.92
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 8169,
+      "price_cny": 680.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 10277,
+      "price_cny": 856.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 12517,
+      "price_cny": 1043.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 16602,
+      "price_cny": 1383.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 20028,
+      "price_cny": 1669.0
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP8.0~9.5",
+      "normalized_sku": "SP8095",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "SP10.0~12",
+      "normalized_sku": "SP10012",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "WC10.5~13.5",
+      "normalized_sku": "WC105135",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "12.5～14",
+      "normalized_sku": "12514",
+      "price_rub": 8433,
+      "price_cny": 702.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "14.5～20",
+      "normalized_sku": "14520",
+      "price_rub": 8433,
+      "price_cny": 702.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25",
+      "normalized_sku": "20525",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 10277,
+      "price_cny": 856.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 11595,
+      "price_cny": 966.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 12649,
+      "price_cny": 1054.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 15548,
+      "price_cny": 1295.67
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 16075,
+      "price_cny": 1339.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "51～55",
+      "normalized_sku": "5155",
+      "price_rub": 21775,
+      "price_cny": 1814.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "56～60",
+      "normalized_sku": "5660",
+      "price_rub": 25275,
+      "price_cny": 2106.25
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "16～20",
+      "normalized_sku": "1620",
+      "price_rub": 17129,
+      "price_cny": 1427.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25",
+      "normalized_sku": "20525",
+      "price_rub": 18973,
+      "price_cny": 1581.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 21082,
+      "price_cny": 1756.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 23058,
+      "price_cny": 1921.5
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 23717,
+      "price_cny": 1976.42
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 34916,
+      "price_cny": 2909.67
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "18～20",
+      "normalized_sku": "1820",
+      "price_rub": 25693,
+      "price_cny": 2141.08
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "20.5～25",
+      "normalized_sku": "20525",
+      "price_rub": 28460,
+      "price_cny": 2371.67
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "25.5～30",
+      "normalized_sku": "25530",
+      "price_rub": 31622,
+      "price_cny": 2635.17
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "30.5～35",
+      "normalized_sku": "30535",
+      "price_rub": 34653,
+      "price_cny": 2887.75
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "36～40",
+      "normalized_sku": "3640",
+      "price_rub": 35575,
+      "price_cny": 2964.58
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "41～45",
+      "normalized_sku": "4145",
+      "price_rub": 47434,
+      "price_cny": 3952.83
+    },
+    {
+      "sheet": "U-Drill корпус",
+      "sku": "46～50",
+      "normalized_sku": "4650",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-8R-2.5D",
+      "normalized_sku": "SF8R25D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-8R-3D",
+      "normalized_sku": "SF8R3D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-10R-2.5D",
+      "normalized_sku": "SF10R25D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-10R-3D",
+      "normalized_sku": "SF10R3D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-12R-2.5D",
+      "normalized_sku": "SF12R25D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-12R-3D",
+      "normalized_sku": "SF12R3D",
+      "price_rub": 2635,
+      "price_cny": 219.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-14R-2.5D",
+      "normalized_sku": "SF14R25D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-14R-3D",
+      "normalized_sku": "SF14R3D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-16R-2.5D",
+      "normalized_sku": "SF16R25D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-16R-3D",
+      "normalized_sku": "SF16R3D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-18R-2.5D",
+      "normalized_sku": "SF18R25D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-18R-3D",
+      "normalized_sku": "SF18R3D",
+      "price_rub": 3294,
+      "price_cny": 274.5
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-20R-2.5D",
+      "normalized_sku": "SF20R25D",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-20R-3D",
+      "normalized_sku": "SF20R3D",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-25R-2.5D",
+      "normalized_sku": "SF25R25D",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "SF-25R-3D",
+      "normalized_sku": "SF25R3D",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M8-D9-14-35L-C20",
+      "normalized_sku": "M8D91435LC20",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M10-D11-18-35L-C20",
+      "normalized_sku": "M10D111835LC20",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M12-D14-20-35L-C25",
+      "normalized_sku": "M12D142035LC25",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M14-D16-23-35L-C25",
+      "normalized_sku": "M14D162335LC25",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M16-D18-26-35L-C25",
+      "normalized_sku": "M16D182635LC25",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M20-D22-32-65L-C25",
+      "normalized_sku": "M20D223265LC25",
+      "price_rub": 11858,
+      "price_cny": 988.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "M24-D26-32-70L-C32",
+      "normalized_sku": "M24D263270LC32",
+      "price_rub": 13176,
+      "price_cny": 1098.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "COR-06-11-C10-100L",
+      "normalized_sku": "COR0611C10100L",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "COR-11-17-C10-100L",
+      "normalized_sku": "COR1117C10100L",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-ERO25-165L",
+      "normalized_sku": "BT40ERO25165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-ERO32-165L",
+      "normalized_sku": "BT40ERO32165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-ERO25-170L",
+      "normalized_sku": "BT50ERO25170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-ERO32-170L",
+      "normalized_sku": "BT50ERO32170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-ERO40-170L",
+      "normalized_sku": "BT50ERO40170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-SLO16-165L",
+      "normalized_sku": "BT40SLO16165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-SLO20-165L",
+      "normalized_sku": "BT40SLO20165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-SLO25-165L",
+      "normalized_sku": "BT40SLO25165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT40-SLO32-165L",
+      "normalized_sku": "BT40SLO32165L",
+      "price_rub": 52704,
+      "price_cny": 4392.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-SLO16-170L",
+      "normalized_sku": "BT50SLO16170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-SLO20-170L",
+      "normalized_sku": "BT50SLO20170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-SLO25-170L",
+      "normalized_sku": "BT50SLO25170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-SLO32-170L",
+      "normalized_sku": "BT50SLO32170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "BT50-SLO40-170L",
+      "normalized_sku": "BT50SLO40170L",
+      "price_rub": 65880,
+      "price_cny": 5490.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM1004-095L-2T",
+      "normalized_sku": "STM1004095L2T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM1205-095L-3T",
+      "normalized_sku": "STM1205095L3T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM1405-095L-3T",
+      "normalized_sku": "STM1405095L3T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM1606-095L-4T",
+      "normalized_sku": "STM1606095L4T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM1908-095L-4T",
+      "normalized_sku": "STM1908095L4T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM2109-100L-4T",
+      "normalized_sku": "STM2109100L4T",
+      "price_rub": 5402,
+      "price_cny": 450.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM2511-110L-4T",
+      "normalized_sku": "STM2511110L4T",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM3214-110L-4T",
+      "normalized_sku": "STM3214110L4T",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM4018-125L-4T",
+      "normalized_sku": "STM4018125L4T",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "STM5022-130L-4T",
+      "normalized_sku": "STM5022130L4T",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D50.C20.120L.Z2.12T.3N",
+      "normalized_sku": "DKTD50C20120LZ212T3N",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D50.C20.120L.Z2.12T.4N",
+      "normalized_sku": "DKTD50C20120LZ212T4N",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D50.C20.120L.Z2.12T.5N",
+      "normalized_sku": "DKTD50C20120LZ212T5N",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D50.C20.120L.Z2.12T.6N",
+      "normalized_sku": "DKTD50C20120LZ212T6N",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D50.C20.120L.Z2.12T.8N",
+      "normalized_sku": "DKTD50C20120LZ212T8N",
+      "price_rub": 5007,
+      "price_cny": 417.25
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D63.C25.120L.Z2.17T.3N",
+      "normalized_sku": "DKTD63C25120LZ217T3N",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D63.C25.120L.Z2.17T.4N",
+      "normalized_sku": "DKTD63C25120LZ217T4N",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D63.C25.120L.Z2.17T.5N",
+      "normalized_sku": "DKTD63C25120LZ217T5N",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D63.C25.120L.Z2.17T.6N",
+      "normalized_sku": "DKTD63C25120LZ217T6N",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D63.C25.120L.Z2.17T.8N",
+      "normalized_sku": "DKTD63C25120LZ217T8N",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D80.C32.120L.Z2.21T.3N",
+      "normalized_sku": "DKTD80C32120LZ221T3N",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D80.C32.120L.Z2.21T.4N",
+      "normalized_sku": "DKTD80C32120LZ221T4N",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D80.C32.120L.Z2.21T.5N",
+      "normalized_sku": "DKTD80C32120LZ221T5N",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D80.C32.120L.Z2.21T.6N",
+      "normalized_sku": "DKTD80C32120LZ221T6N",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DKT.D80.C32.120L.Z2.21T.8N",
+      "normalized_sku": "DKTD80C32120LZ221T8N",
+      "price_rub": 9223,
+      "price_cny": 768.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.120.VB1003",
+      "normalized_sku": "CR120VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.125.VB1003",
+      "normalized_sku": "CR125VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.130.VB1003",
+      "normalized_sku": "CR130VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.135.VB1003",
+      "normalized_sku": "CR135VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.140.VB1003",
+      "normalized_sku": "CR140VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.145.VB1003",
+      "normalized_sku": "CR145VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.150.VB1003",
+      "normalized_sku": "CR150VB1003",
+      "price_rub": 3953,
+      "price_cny": 329.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.155.VB1003",
+      "normalized_sku": "CR155VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.160.VB1003",
+      "normalized_sku": "CR160VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.165.VB1003",
+      "normalized_sku": "CR165VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.170.VB1003",
+      "normalized_sku": "CR170VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.175.VB1003",
+      "normalized_sku": "CR175VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.180.VB1003",
+      "normalized_sku": "CR180VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.185.VB1003",
+      "normalized_sku": "CR185VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.190.VB1003",
+      "normalized_sku": "CR190VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.195.VB1003",
+      "normalized_sku": "CR195VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.200.VB1003",
+      "normalized_sku": "CR200VB1003",
+      "price_rub": 4612,
+      "price_cny": 384.33
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.205.VB1003",
+      "normalized_sku": "CR205VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.210.VB1003",
+      "normalized_sku": "CR210VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.215.VB1003",
+      "normalized_sku": "CR215VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.220.VB1003",
+      "normalized_sku": "CR220VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.225.VB1003",
+      "normalized_sku": "CR225VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.230.VB1003",
+      "normalized_sku": "CR230VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.235.VB1003",
+      "normalized_sku": "CR235VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.240.VB1003",
+      "normalized_sku": "CR240VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.245.VB1003",
+      "normalized_sku": "CR245VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.250.VB1003",
+      "normalized_sku": "CR250VB1003",
+      "price_rub": 5270,
+      "price_cny": 439.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.255.VB1003",
+      "normalized_sku": "CR255VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.260.VB1003",
+      "normalized_sku": "CR260VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.265.VB1003",
+      "normalized_sku": "CR265VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.270.VB1003",
+      "normalized_sku": "CR270VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.275.VB1003",
+      "normalized_sku": "CR275VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.280.VB1003",
+      "normalized_sku": "CR280VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.285.VB1003",
+      "normalized_sku": "CR285VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.290.VB1003",
+      "normalized_sku": "CR290VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.295.VB1003",
+      "normalized_sku": "CR295VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.300.VB1003",
+      "normalized_sku": "CR300VB1003",
+      "price_rub": 6588,
+      "price_cny": 549.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.310.VB1003",
+      "normalized_sku": "CR310VB1003",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.320.VB1003",
+      "normalized_sku": "CR320VB1003",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.330.VB1003",
+      "normalized_sku": "CR330VB1003",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.340.VB1003",
+      "normalized_sku": "CR340VB1003",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.350.VB1003",
+      "normalized_sku": "CR350VB1003",
+      "price_rub": 7906,
+      "price_cny": 658.83
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.360.VB1003",
+      "normalized_sku": "CR360VB1003",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.370.VB1003",
+      "normalized_sku": "CR370VB1003",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.380.VB1003",
+      "normalized_sku": "CR380VB1003",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.390.VB1003",
+      "normalized_sku": "CR390VB1003",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.400.VB1003",
+      "normalized_sku": "CR400VB1003",
+      "price_rub": 10541,
+      "price_cny": 878.42
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.450.VB1003",
+      "normalized_sku": "CR450VB1003",
+      "price_rub": 15811,
+      "price_cny": 1317.58
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "CR.500.VB1003",
+      "normalized_sku": "CR500VB1003",
+      "price_rub": 18446,
+      "price_cny": 1537.17
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.06.22",
+      "normalized_sku": "DFCB080Z080622",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.07.22",
+      "normalized_sku": "DFCB080Z080722",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.08.22",
+      "normalized_sku": "DFCB080Z080822",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.09.22",
+      "normalized_sku": "DFCB080Z080922",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.10.22",
+      "normalized_sku": "DFCB080Z081022",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.080.Z08.11.22",
+      "normalized_sku": "DFCB080Z081122",
+      "price_rub": 26352,
+      "price_cny": 2196.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.06.27",
+      "normalized_sku": "DFCB100Z100627",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.07.27",
+      "normalized_sku": "DFCB100Z100727",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.08.27",
+      "normalized_sku": "DFCB100Z100827",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.09.27",
+      "normalized_sku": "DFCB100Z100927",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.10.27",
+      "normalized_sku": "DFCB100Z101027",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.11.27",
+      "normalized_sku": "DFCB100Z101127",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.12.27",
+      "normalized_sku": "DFCB100Z101227",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.14.27",
+      "normalized_sku": "DFCB100Z101427",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.100.Z10.16.27",
+      "normalized_sku": "DFCB100Z101627",
+      "price_rub": 32940,
+      "price_cny": 2745.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.06.32",
+      "normalized_sku": "DFCB125Z120632",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.07.32",
+      "normalized_sku": "DFCB125Z120732",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.08.32",
+      "normalized_sku": "DFCB125Z120832",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.09.32",
+      "normalized_sku": "DFCB125Z120932",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.10.32",
+      "normalized_sku": "DFCB125Z121032",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.11.32",
+      "normalized_sku": "DFCB125Z121132",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.12.32",
+      "normalized_sku": "DFCB125Z121232",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.14.32",
+      "normalized_sku": "DFCB125Z121432",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.16.32",
+      "normalized_sku": "DFCB125Z121632",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.18.32",
+      "normalized_sku": "DFCB125Z121832",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.20.32",
+      "normalized_sku": "DFCB125Z122032",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.125.Z12.25.32",
+      "normalized_sku": "DFCB125Z122532",
+      "price_rub": 39528,
+      "price_cny": 3294.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.11.40",
+      "normalized_sku": "DFCB160Z161140",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.12.40",
+      "normalized_sku": "DFCB160Z161240",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.14.40",
+      "normalized_sku": "DFCB160Z161440",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.16.40",
+      "normalized_sku": "DFCB160Z161640",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.18.40",
+      "normalized_sku": "DFCB160Z161840",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.20.40",
+      "normalized_sku": "DFCB160Z162040",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.160.Z16.25.40",
+      "normalized_sku": "DFCB160Z162540",
+      "price_rub": 46116,
+      "price_cny": 3843.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.200.Z18.14.40",
+      "normalized_sku": "DFCB200Z181440",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.200.Z18.16.40",
+      "normalized_sku": "DFCB200Z181640",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.200.Z18.18.40",
+      "normalized_sku": "DFCB200Z181840",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.200.Z18.20.40",
+      "normalized_sku": "DFCB200Z182040",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    },
+    {
+      "sheet": "Доп оборуд",
+      "sku": "DFC.B.200.Z18.25.40",
+      "normalized_sku": "DFCB200Z182540",
+      "price_rub": 59292,
+      "price_cny": 4941.0
+    }
+  ]
+}

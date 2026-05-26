@@ -1,0 +1,477 @@
+[
+  {
+    "id": 4681,
+    "sku": "TPD320B~329B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4677,
+    "sku": "TPD310B~319B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4673,
+    "sku": "TPD300B~309B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4669,
+    "sku": "TPD290B~299B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4665,
+    "sku": "TPD280B~289B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4661,
+    "sku": "TPD270B~279B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4657,
+    "sku": "TPD260B~269B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4653,
+    "sku": "TPD250B~259B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4649,
+    "sku": "TPD240B~249B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4645,
+    "sku": "TPD230B~239B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4641,
+    "sku": "TPD220B~229B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4637,
+    "sku": "TPD210B~219B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4633,
+    "sku": "TPD200B~209B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4629,
+    "sku": "TPD190B~199B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4625,
+    "sku": "TPD180B~189B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4621,
+    "sku": "TPD170B~179B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4617,
+    "sku": "TPD160B~169B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4613,
+    "sku": "TPD150B~159B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4609,
+    "sku": "TPD140B~149B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4605,
+    "sku": "TPD130B~139B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4601,
+    "sku": "TPD120B~129B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4597,
+    "sku": "TPD110B~119B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4593,
+    "sku": "TPD100B~109B",
+    "action": "skip-already-updated"
+  },
+  {
+    "id": 4552,
+    "sku": "HLD-SPECIAL-SCREWS",
+    "action": "hld-variable-recreated",
+    "variations": 0
+  },
+  {
+    "id": 4526,
+    "sku": "HLD-SPARE-WRENCH",
+    "action": "hld-variable-recreated",
+    "variations": 0
+  },
+  {
+    "id": 4511,
+    "sku": "HLC-DRILL-10xD",
+    "action": "hlc-drill-updated",
+    "variations": 8
+  },
+  {
+    "id": 4502,
+    "sku": "HLC-DRILL-8xD",
+    "action": "hlc-drill-updated",
+    "variations": 8
+  },
+  {
+    "id": 4493,
+    "sku": "HLC-DRILL-5xD",
+    "action": "hlc-drill-updated",
+    "variations": 8
+  },
+  {
+    "id": 4484,
+    "sku": "HLC-DRILL-3xD",
+    "action": "hlc-drill-updated",
+    "variations": 8
+  },
+  {
+    "id": 4476,
+    "sku": "HLC-DS63",
+    "action": "hlc-ds-updated",
+    "variations": 7
+  },
+  {
+    "id": 4467,
+    "sku": "HLC-DS56",
+    "action": "hlc-ds-updated",
+    "variations": 8
+  },
+  {
+    "id": 4454,
+    "sku": "HLC-DS50",
+    "action": "hlc-ds-updated",
+    "variations": 12
+  },
+  {
+    "id": 4443,
+    "sku": "HLC-DS45",
+    "action": "hlc-ds-updated",
+    "variations": 10
+  },
+  {
+    "id": 4425,
+    "sku": "HLC-DS40",
+    "action": "hlc-ds-updated",
+    "variations": 10
+  },
+  {
+    "id": 4416,
+    "sku": "HLC-DS36",
+    "action": "hlc-ds-updated",
+    "variations": 8
+  },
+  {
+    "id": 4407,
+    "sku": "HLC-DS32",
+    "action": "hlc-ds-updated",
+    "variations": 8
+  },
+  {
+    "id": 4398,
+    "sku": "HLC-DS28",
+    "action": "hlc-ds-updated",
+    "variations": 8
+  },
+  {
+    "id": 4397,
+    "sku": "HLD370-400-40A-10D-10",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4396,
+    "sku": "HLD325-360-40A-10D-9",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4395,
+    "sku": "HLD302-320-32A-10D-8",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4394,
+    "sku": "HLD281-300-32A-10D-7",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4393,
+    "sku": "HLD262-280-32A-10D-6",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4392,
+    "sku": "HLD245-260-32A-10D-5",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4391,
+    "sku": "HLD222-240-25A-10D-4",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4390,
+    "sku": "HLD200-220-25A-10D-3",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4389,
+    "sku": "HLD183-198-25A-10D-2",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4388,
+    "sku": "HLD159-180-20A-10D-1",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4387,
+    "sku": "HLD146-156-16A-10D-A",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4386,
+    "sku": "HLD136-145-16A-10D-B",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4385,
+    "sku": "HLD125-135-16A-10D-C",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4384,
+    "sku": "HLD370-400-40A-7D-10",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4383,
+    "sku": "HLD325-360-40A-7D-9",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4382,
+    "sku": "HLD302-320-32A-7D-8",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4381,
+    "sku": "HLD281-300-32A-7D-7",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4380,
+    "sku": "HLD262-280-32A-7D-6",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4379,
+    "sku": "HLD245-260-32A-7D-5",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4378,
+    "sku": "HLD222-240-25A-7D-4",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4377,
+    "sku": "HLD200-220-25A-7D-3",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4376,
+    "sku": "HLD183-198-25A-7D-2",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4375,
+    "sku": "HLD159-180-20A-7D-1",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4374,
+    "sku": "HLD146-156-16A-7D-A",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4373,
+    "sku": "HLD136-145-16A-7D-B",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4372,
+    "sku": "HLD125-135-16A-7D-C",
+    "action": "hld-simple-updated",
+    "inserts": 0
+  },
+  {
+    "id": 4368,
+    "sku": "HLD370-400-40A-10",
+    "action": "hld-variable-recreated",
+    "variations": 24
+  },
+  {
+    "id": 4364,
+    "sku": "HLD325-360-40A-9",
+    "action": "hld-variable-recreated",
+    "variations": 27
+  },
+  {
+    "id": 4360,
+    "sku": "HLD302-320-32A-8",
+    "action": "hld-variable-recreated",
+    "variations": 12
+  },
+  {
+    "id": 4356,
+    "sku": "HLD281-300-32A-7",
+    "action": "hld-variable-recreated",
+    "variations": 15
+  },
+  {
+    "id": 4352,
+    "sku": "HLD262-280-32A-6",
+    "action": "hld-variable-recreated",
+    "variations": 15
+  },
+  {
+    "id": 4348,
+    "sku": "HLD245-260-32A-5",
+    "action": "hld-variable-recreated",
+    "variations": 15
+  },
+  {
+    "id": 4344,
+    "sku": "HLD222-240-25A-4",
+    "action": "hld-variable-recreated",
+    "variations": 21
+  },
+  {
+    "id": 4340,
+    "sku": "HLD200-220-25A-3",
+    "action": "hld-variable-recreated",
+    "variations": 24
+  },
+  {
+    "id": 4336,
+    "sku": "HLD183-198-25A-2",
+    "action": "hld-variable-recreated",
+    "variations": 18
+  },
+  {
+    "id": 4332,
+    "sku": "HLD159-180-20A-1",
+    "action": "hld-variable-recreated",
+    "variations": 30
+  },
+  {
+    "id": 4188,
+    "sku": "TE16.5-20-2D-C25",
+    "action": "te-updated",
+    "variations": 8
+  },
+  {
+    "id": 4180,
+    "sku": "TE13-16-2D-C20",
+    "action": "te-updated",
+    "variations": 7
+  },
+  {
+    "id": 4126,
+    "sku": "HLD146-156-16A-A",
+    "action": "hld-variable-recreated",
+    "variations": 15
+  },
+  {
+    "id": 4122,
+    "sku": "HLD136-145-16A-B",
+    "action": "hld-variable-recreated",
+    "variations": 12
+  },
+  {
+    "id": 4118,
+    "sku": "HLD125-135-16A-C",
+    "action": "hld-variable-recreated",
+    "variations": 18
+  },
+  {
+    "id": 3992,
+    "sku": "",
+    "action": "tpdb-updated",
+    "variations": 11
+  },
+  {
+    "id": 3991,
+    "sku": "",
+    "action": "tpdb-updated",
+    "variations": 12
+  },
+  {
+    "id": 3990,
+    "sku": "",
+    "action": "tpdb-updated",
+    "variations": 6
+  },
+  {
+    "id": 3989,
+    "sku": "",
+    "action": "tpdb-updated",
+    "variations": 10
+  },
+  {
+    "id": 3940,
+    "sku": "",
+    "action": "sf-br-updated",
+    "variations": 1
+  }
+]

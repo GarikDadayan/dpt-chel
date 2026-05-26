@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<methodCall>
+  <methodName>wp.getPostTypes</methodName>
+  <params>
+    <param><value><int>1</int></value></param>
+    <param><value><string>codex</string></value></param>
+    <param><value><string>bbsv 7PzO O3Zz Uury Jbv5 Dd60</string></value></param>
+  </params>
+</methodCall>

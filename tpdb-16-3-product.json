@@ -1,0 +1,31 @@
+{
+  "name": "TPDB-16-3 Crown Drill",
+  "type": "variable",
+  "status": "publish",
+  "description": "<p>TPDB-16-3 Crown Drill — корпусное сверло со сменной режущей пластиной для промышленного сверления. Все размеры этой группы собраны в одной карточке, а нужный вариант выбирается по диаметру D.</p><ul class=\"product-advantages\"><li>Сменная режущая пластина Crown Drill</li><li>Выбор размера по диаметру D</li><li>Подходит для станков с ЧПУ и серийного производства</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной пластиной</td></tr><tr><td>Серия</td><td>TPDB-16-3 Crown Drill</td></tr><tr><td>Глубина сверления</td><td>3D</td></tr><tr><td>Диапазон D</td><td>10.0-14.9 мм</td></tr><tr><td>Хвостовик / группа</td><td>16-3</td></tr></tbody></table><h2>Размеры и варианты</h2><table class=\"spec-table\"><thead><tr><th>Cat.No</th><th>Диаметр (D)</th><th>d1</th><th>d2</th><th>L1</th><th>L2</th><th>L</th><th>Insert</th></tr></thead><tbody><tr><td>TPDB 100-16-3</td><td>10.0~10.4</td><td>16</td><td>20</td><td>30.0</td><td>48</td><td>95</td><td>TPD100B-104B</td></tr><tr><td>TPDB 105-16-3</td><td>10.5~10.9</td><td>16</td><td>20</td><td>31.5</td><td>48</td><td>96</td><td>TPD105B-109B</td></tr><tr><td>TPDB 110-16-3</td><td>11.0~11.4</td><td>16</td><td>20</td><td>33.0</td><td>48</td><td>98</td><td>TPD110B-114B</td></tr><tr><td>TPDB 115-16-3</td><td>11.5~11.9</td><td>16</td><td>20</td><td>34.5</td><td>48</td><td>99</td><td>TPD115B-119B</td></tr><tr><td>TPDB 120-16-3</td><td>12.0~12.4</td><td>16</td><td>20</td><td>36.0</td><td>48</td><td>102</td><td>TPD120B-124B</td></tr><tr><td>TPDB 125-16-3</td><td>12.5~12.9</td><td>16</td><td>20</td><td>37.5</td><td>48</td><td>104</td><td>TPD125B-129B</td></tr><tr><td>TPDB 130-16-3</td><td>13.0~13.4</td><td>16</td><td>20</td><td>39.0</td><td>48</td><td>107</td><td>TPD130B-134B</td></tr><tr><td>TPDB 135-16-3</td><td>13.5~13.9</td><td>16</td><td>20</td><td>40.5</td><td>48</td><td>109</td><td>TPD135B-139B</td></tr><tr><td>TPDB 140-16-3</td><td>14.0~14.4</td><td>16</td><td>20</td><td>42.0</td><td>48</td><td>111</td><td>TPD140B-144B</td></tr><tr><td>TPDB 145-16-3</td><td>14.5~14.9</td><td>16</td><td>20</td><td>43.5</td><td>48</td><td>114</td><td>TPD145B-149B</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+  "short_description": "<p>TPDB-16-3 Crown Drill — сверло со сменной пластиной. Выбор размера по диаметру D.</p>",
+  "categories": [
+    {
+      "id": 27
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Диаметр (D)",
+      "visible": true,
+      "variation": true,
+      "options": [
+        "10.0~10.4",
+        "10.5~10.9",
+        "11.0~11.4",
+        "11.5~11.9",
+        "12.0~12.4",
+        "12.5~12.9",
+        "13.0~13.4",
+        "13.5~13.9",
+        "14.0~14.4",
+        "14.5~14.9"
+      ]
+    }
+  ]
+}

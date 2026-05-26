@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreightFlow | Logistics Marketplace SaaS</title>
+  <style>
+    :root {
+      --ink: #17202a;
+      --text: #344054;
+      --muted: #667085;
+      --line: #d9e0e8;
+      --soft: #f4f7fa;
+      --panel: #ffffff;
+      --teal: #087f8c;
+      --teal-dark: #075e68;
+      --amber: #f59f00;
+      --red: #d94841;
+      --green: #1f8a5b;
+      --blue: #2864b4;
+      --shadow: 0 16px 50px rgba(17, 24, 39, 0.1);
+      --font: Inter, "Segoe UI", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: var(--font);
+      background: #eef3f7;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .app {
+      min-height: 100vh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+    }
+
+    .topbar__inner {
+      display: flex;
+      width: min(100%, 1240px);
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand__mark {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      color: #fff;
+      background: var(--teal);
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav button,
+    .link-button {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 8px;
+    }
+
+    .nav button:hover,
+    .nav button.is-active,
+    .link-button:hover {
+      color: var(--ink);
+      background: var(--soft);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .role-select {
+      min-height: 38px;
+      padding: 0 34px 0 12px;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      min-height: 42px;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      color: #fff;
+      background: var(--teal);
+      border: 1px solid var(--teal);
+      border-radius: 8px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--teal-dark);
+      border-color: var(--teal-dark);
+    }
+
+    .btn--light {
+      color: var(--ink);
+      background: #fff;
+      border-color: var(--line);
+    }
+
+    .btn--light:hover {
+      background: var(--soft);
+      border-color: #c7d1dc;
+    }
+
+    .btn--ghost {
+      color: var(--teal);
+      background: transparent;
+      border-color: transparent;
+    }
+
+    .btn--ghost:hover {
+      color: var(--teal-dark);
+      background: #e7f5f7;
+      border-color: #ccebee;
+    }
+
+    .screen {
+      display: none;
+    }
+
+    .screen.is-active {
+      display: block;
+    }
+
+    .shell {
+      width: min(100%, 1240px);
+      margin: 0 auto;
+      padding: 28px 24px 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
+      gap: 30px;
+      align-items: stretch;
+      min-height: calc(100vh - 168px);
+      padding-top: 18px;
+    }
+
+    .hero__copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      color: var(--teal-dark);
+      background: #e7f5f7;
+      border: 1px solid #ccebee;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin-bottom: 0;
+      color: var(--ink);
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: var(--ink);
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin-bottom: 8px;
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .lead {
+      max-width: 620px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .hero__visual {
+      position: relative;
+      min-height: 560px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(8, 127, 140, 0.78), rgba(23, 32, 42, 0.74)),
+        url("https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=1200&q=82");
+      background-position: center;
+      background-size: cover;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .ops-panel {
+      position: absolute;
+      right: 22px;
+      bottom: 22px;
+      left: 22px;
+      padding: 18px;
+      color: #fff;
+      background: rgba(11, 18, 26, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      backdrop-filter: blur(12px);
+    }
+
+    .ops-panel__grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .metric {
+      padding: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+    }
+
+    .metric strong {
+      display: block;
+      color: #fff;
+      font-size: 24px;
+    }
+
+    .metric span {
+      color: rgba(255, 255, 255, 0.76);
+      font-size: 12px;
+    }
+
+    .search-panel {
+      width: min(100%, 760px);
+      padding: 16px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .quote-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .field--wide {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.14);
+    }
+
+    .form-actions {
+      display: flex;
+      grid-column: 1 / -1;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 30px;
+      padding: 5px 10px;
+      color: var(--muted);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .tag--green {
+      color: var(--green);
+      background: #edf8f2;
+      border-color: #c9ead8;
+    }
+
+    .tag--amber {
+      color: #9b6500;
+      background: #fff5db;
+      border-color: #ffe1a3;
+    }
+
+    .tag--blue {
+      color: var(--blue);
+      background: #edf4ff;
+      border-color: #cfe0fb;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 8px 0 18px;
+    }
+
+    .toolbar__left,
+    .toolbar__right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      padding: 3px;
+      background: #e8eef4;
+      border-radius: 8px;
+    }
+
+    .segmented button {
+      min-height: 34px;
+      padding: 7px 11px;
+      color: var(--muted);
+      background: transparent;
+      border: 0;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .segmented button.is-selected {
+      color: var(--ink);
+      background: #fff;
+      box-shadow: 0 1px 4px rgba(17, 24, 39, 0.12);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .filter-panel,
+    .side-panel {
+      position: sticky;
+      top: 88px;
+      padding: 16px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .filter-panel .field + .field {
+      margin-top: 12px;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .rate-card,
+    .shipment-row,
+    .doc-row,
+    .summary-band,
+    .empty-state,
+    .notice,
+    .settings-section,
+    .booking-step {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .rate-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(110px, 0.55fr)) 150px;
+      gap: 14px;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .provider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .provider__logo {
+      display: grid;
+      flex: 0 0 auto;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      color: #fff;
+      background: var(--ink);
+      border-radius: 8px;
+      font-weight: 800;
+    }
+
+    .provider__name {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .price {
+      color: var(--ink);
+      font-size: 24px;
+      font-weight: 850;
+      white-space: nowrap;
+    }
+
+    .stat-label {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .page-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .page-head p {
+      max-width: 720px;
+      margin-bottom: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .booking {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .booking-step {
+      padding: 18px;
+    }
+
+    .booking-step + .booking-step {
+      margin-top: 12px;
+    }
+
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .summary-band {
+      padding: 16px;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .summary-line:last-child {
+      border-bottom: 0;
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 88px;
+      display: grid;
+      gap: 6px;
+      padding: 12px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .sidebar button {
+      display: flex;
+      width: 100%;
+      min-height: 40px;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      color: var(--text);
+      background: transparent;
+      border: 0;
+      border-radius: 8px;
+      text-align: left;
+    }
+
+    .sidebar button:hover,
+    .sidebar button.is-active {
+      color: var(--ink);
+      background: var(--soft);
+      font-weight: 750;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .kpi {
+      padding: 14px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .kpi strong {
+      display: block;
+      color: var(--ink);
+      font-size: 26px;
+    }
+
+    .shipment-row {
+      display: grid;
+      grid-template-columns: minmax(180px, 1fr) minmax(160px, 0.8fr) 130px 150px 120px;
+      gap: 12px;
+      align-items: center;
+      padding: 14px 16px;
+    }
+
+    .status {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .status--ok {
+      color: var(--green);
+      background: #edf8f2;
+    }
+
+    .status--warn {
+      color: #9b6500;
+      background: #fff5db;
+    }
+
+    .status--info {
+      color: var(--blue);
+      background: #edf4ff;
+    }
+
+    .status--danger {
+      color: var(--red);
+      background: #fff0ef;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 0;
+      padding: 18px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .timeline__item {
+      position: relative;
+      padding: 0 0 18px 28px;
+      border-left: 2px solid #d8e4ee;
+    }
+
+    .timeline__item:last-child {
+      padding-bottom: 0;
+      border-left-color: transparent;
+    }
+
+    .timeline__item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -7px;
+      width: 12px;
+      height: 12px;
+      background: #fff;
+      border: 3px solid var(--teal);
+      border-radius: 50%;
+    }
+
+    .timeline__item.is-muted::before {
+      border-color: #b7c4cf;
+    }
+
+    .doc-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 150px 130px 110px;
+      gap: 12px;
+      align-items: center;
+      padding: 14px 16px;
+    }
+
+    .empty-state,
+    .notice {
+      padding: 20px;
+    }
+
+    .empty-state {
+      display: grid;
+      min-height: 240px;
+      place-items: center;
+      text-align: center;
+    }
+
+    .empty-state div {
+      max-width: 420px;
+    }
+
+    .settings-section {
+      padding: 18px;
+    }
+
+    .settings-section + .settings-section {
+      margin-top: 12px;
+    }
+
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .role-card {
+      padding: 12px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .role-card strong {
+      color: var(--ink);
+    }
+
+    .loading {
+      display: none;
+      gap: 12px;
+      align-items: center;
+      padding: 16px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .loading.is-visible {
+      display: flex;
+    }
+
+    .spinner {
+      width: 24px;
+      height: 24px;
+      border: 3px solid #d8e4ee;
+      border-top-color: var(--teal);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .footer__inner {
+      display: flex;
+      width: min(100%, 1240px);
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 0 auto;
+      padding: 22px 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 1040px) {
+      .hero,
+      .layout,
+      .booking,
+      .dashboard,
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero__visual {
+        min-height: 420px;
+      }
+
+      .filter-panel,
+      .side-panel,
+      .sidebar {
+        position: static;
+      }
+
+      .rate-card {
+        grid-template-columns: minmax(0, 1fr) repeat(2, minmax(120px, 0.5fr));
+      }
+
+      .rate-card .btn {
+        grid-column: 1 / -1;
+      }
+
+      .kpi-grid,
+      .role-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .topbar__inner {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 14px;
+      }
+
+      .nav,
+      .actions {
+        width: 100%;
+        overflow-x: auto;
+      }
+
+      .shell {
+        padding: 18px 14px 42px;
+      }
+
+      .quote-form,
+      .checkout-grid,
+      .ops-panel__grid,
+      .kpi-grid,
+      .role-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero__visual {
+        min-height: 360px;
+      }
+
+      .rate-card,
+      .shipment-row,
+      .doc-row {
+        grid-template-columns: 1fr;
+      }
+
+      .page-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="#home" data-go="home" aria-label="FreightFlow home">
+          <span class="brand__mark">F</span>
+          <span>FreightFlow</span>
+        </a>
+        <nav class="nav" aria-label="Основная навигация">
+          <button type="button" data-go="home" class="is-active">Search</button>
+          <button type="button" data-go="results">Rates</button>
+          <button type="button" data-go="dashboard">Dashboard</button>
+          <button type="button" data-go="documents">Documents</button>
+          <button type="button" data-go="settings">Settings</button>
+        </nav>
+        <div class="actions">
+          <select class="role-select" id="roleSelect" aria-label="Роль пользователя">
+            <option value="owner">Owner</option>
+            <option value="manager">Manager</option>
+            <option value="operator">Operator</option>
+            <option value="client">Client</option>
+          </select>
+          <button class="btn btn--light" type="button" data-go="dashboard">Login</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="screen is-active" id="home">
+        <div class="shell">
+          <div class="hero">
+            <div class="hero__copy">
+              <span class="eyebrow">Instant freight rates and shipment control</span>
+              <h1>Сравните ставки и оформите перевозку без лишней логистической рутины</h1>
+              <p class="lead">Маркетплейс объединяет поиск ставок, бронирование, документы и трекинг в одном кабинете. UX построен вокруг короткого сценария: данные груза, сравнение, выбор, оформление, контроль.</p>
+
+              <form class="search-panel quote-form" id="quoteForm">
+                <div class="field">
+                  <label for="origin">Origin</label>
+                  <input id="origin" name="origin" value="Shanghai, CN" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="destination">Destination</label>
+                  <input id="destination" name="destination" value="Almaty, KZ" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="load">Load</label>
+                  <select id="load" name="load">
+                    <option>1 x 40' container</option>
+                    <option>4 pallets, 1200 kg</option>
+                    <option>Air cargo, 350 kg</option>
+                    <option>Truckload, 18 t</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="goods">Goods</label>
+                  <input id="goods" name="goods" value="Electronics, non-hazardous" autocomplete="off">
+                </div>
+                <div class="form-actions">
+                  <div class="trust-row">
+                    <span class="tag tag--green">Verified forwarders</span>
+                    <span class="tag tag--blue">Live comparison</span>
+                    <span class="tag">Door-to-door</span>
+                  </div>
+                  <button class="btn" type="submit">Получить ставки</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="hero__visual" aria-label="Container terminal operations">
+              <div class="ops-panel">
+                <h3>Operations snapshot</h3>
+                <p class="small">A single workspace for quote comparison, booking, tracking, documents, and role-based actions.</p>
+                <div class="ops-panel__grid">
+                  <div class="metric"><strong>18</strong><span>active shipments</span></div>
+                  <div class="metric"><strong>7 min</strong><span>avg quote time</span></div>
+                  <div class="metric"><strong>96%</strong><span>docs ready</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="results">
+        <div class="shell">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Step 2: compare rates</span>
+              <h2>Ставки по маршруту Shanghai -> Almaty</h2>
+              <p>Пользователь видит цену, срок, тип доставки, рейтинг провайдера и понятный следующий шаг. Фильтры меняют состояние прототипа, включая пустую выдачу.</p>
+            </div>
+            <button class="btn btn--light" type="button" data-go="home">Изменить поиск</button>
+          </div>
+
+          <div class="toolbar">
+            <div class="toolbar__left">
+              <div class="segmented" aria-label="Delivery type">
+                <button type="button" class="is-selected" data-filter="all">All</button>
+                <button type="button" data-filter="ocean">Ocean</button>
+                <button type="button" data-filter="air">Air</button>
+                <button type="button" data-filter="truck">Truck</button>
+              </div>
+              <button class="btn btn--light" type="button" id="emptyToggle">No results state</button>
+            </div>
+            <div class="toolbar__right">
+              <select id="sortRates" aria-label="Сортировка ставок">
+                <option value="price">Sort: Lowest price</option>
+                <option value="time">Sort: Fastest</option>
+                <option value="rating">Sort: Best rating</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="loading" id="resultsLoading">
+            <span class="spinner" aria-hidden="true"></span>
+            <span>Searching verified providers and checking live surcharges...</span>
+          </div>
+
+          <div class="layout" id="resultsContent">
+            <aside class="filter-panel">
+              <h3>Filters</h3>
+              <div class="field">
+                <label for="maxPrice">Max price</label>
+                <select id="maxPrice">
+                  <option>Any</option>
+                  <option>$3,000</option>
+                  <option>$4,000</option>
+                  <option>$5,000</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="service">Service level</label>
+                <select id="service">
+                  <option>Door-to-door</option>
+                  <option>Port-to-door</option>
+                  <option>Port-to-port</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="customs">Customs</label>
+                <select id="customs">
+                  <option>Include brokerage</option>
+                  <option>Exclude brokerage</option>
+                </select>
+              </div>
+            </aside>
+
+            <div>
+              <div class="list" id="rateList">
+                <article class="rate-card" data-mode="ocean" data-price="2840" data-time="29" data-rating="4.8">
+                  <div class="provider">
+                    <span class="provider__logo">NL</span>
+                    <div>
+                      <div class="provider__name">NorthLine Forwarding</div>
+                      <div class="small">Ocean + rail, door-to-door, customs included</div>
+                    </div>
+                  </div>
+                  <div><span class="stat-label">Price</span><span class="price">$2,840</span></div>
+                  <div><span class="stat-label">Transit</span><strong>29 days</strong></div>
+                  <div><span class="stat-label">Rating</span><strong>4.8 / 5</strong></div>
+                  <button class="btn" type="button" data-rate="NorthLine Forwarding" data-go="checkout">Выбрать</button>
+                </article>
+
+                <article class="rate-card" data-mode="air" data-price="4210" data-time="7" data-rating="4.7">
+                  <div class="provider">
+                    <span class="provider__logo" style="background:#2864b4;">AT</span>
+                    <div>
+                      <div class="provider__name">AeroTrade Logistics</div>
+                      <div class="small">Air freight, fastest route, priority handling</div>
+                    </div>
+                  </div>
+                  <div><span class="stat-label">Price</span><span class="price">$4,210</span></div>
+                  <div><span class="stat-label">Transit</span><strong>7 days</strong></div>
+                  <div><span class="stat-label">Rating</span><strong>4.7 / 5</strong></div>
+                  <button class="btn" type="button" data-rate="AeroTrade Logistics" data-go="checkout">Выбрать</button>
+                </article>
+
+                <article class="rate-card" data-mode="truck" data-price="3180" data-time="18" data-rating="4.5">
+                  <div class="provider">
+                    <span class="provider__logo" style="background:#1f8a5b;">RT</span>
+                    <div>
+                      <div class="provider__name">RoadTransit Eurasia</div>
+                      <div class="small">Truck + border support, weekly departures</div>
+                    </div>
+                  </div>
+                  <div><span class="stat-label">Price</span><span class="price">$3,180</span></div>
+                  <div><span class="stat-label">Transit</span><strong>18 days</strong></div>
+                  <div><span class="stat-label">Rating</span><strong>4.5 / 5</strong></div>
+                  <button class="btn" type="button" data-rate="RoadTransit Eurasia" data-go="checkout">Выбрать</button>
+                </article>
+              </div>
+
+              <div class="empty-state hidden" id="noResults">
+                <div>
+                  <h3>Ставок по этим условиям нет</h3>
+                  <p class="small">Предложите пользователю изменить тип доставки, убрать ограничение по цене или создать ручной RFQ для менеджера.</p>
+                  <button class="btn" type="button" id="restoreResults">Показать доступные ставки</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="checkout">
+        <div class="shell">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Step 3: booking</span>
+              <h2>Оформление заявки</h2>
+              <p>Оформление разделено на понятные блоки: груз, контакты, документы, подтверждение. После подтверждения пользователь попадает в личный кабинет.</p>
+            </div>
+            <button class="btn btn--light" type="button" data-go="results">Назад к ставкам</button>
+          </div>
+
+          <div class="booking">
+            <div>
+              <section class="booking-step">
+                <h3>Shipment details</h3>
+                <div class="checkout-grid">
+                  <div class="field"><label>Pickup date</label><input type="date" value="2026-05-04"></div>
+                  <div class="field"><label>Incoterms</label><select><option>FOB</option><option>EXW</option><option>DAP</option><option>DDP</option></select></div>
+                  <div class="field"><label>HS code</label><input value="8517.62"></div>
+                  <div class="field"><label>Cargo value</label><input value="$48,000"></div>
+                  <div class="field field--wide"><label>Special instructions</label><textarea>Non-hazardous electronics. Keep dry. Notify consignee 24h before delivery.</textarea></div>
+                </div>
+              </section>
+
+              <section class="booking-step">
+                <h3>Contacts and access</h3>
+                <div class="checkout-grid">
+                  <div class="field"><label>Shipper</label><input value="Shenzhen Bright Tech Co."></div>
+                  <div class="field"><label>Consignee</label><input value="Alma Distribution LLP"></div>
+                  <div class="field"><label>Responsible manager</label><input value="Aigerim S., Logistics Manager"></div>
+                  <div class="field"><label>Client visibility</label><select><option>Tracking + documents</option><option>Tracking only</option><option>No external access</option></select></div>
+                </div>
+              </section>
+            </div>
+
+            <aside class="summary-band">
+              <h3>Booking summary</h3>
+              <div class="summary-line"><span>Provider</span><strong id="selectedProvider">NorthLine Forwarding</strong></div>
+              <div class="summary-line"><span>Route</span><strong>Shanghai -> Almaty</strong></div>
+              <div class="summary-line"><span>Service</span><strong>Door-to-door</strong></div>
+              <div class="summary-line"><span>Total</span><strong>$2,840</strong></div>
+              <p class="small">Owner can approve payment terms. Manager can book. Operator can edit operational data. Client sees limited tracking and documents.</p>
+              <button class="btn" type="button" id="confirmBooking">Confirm booking</button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="dashboard">
+        <div class="shell">
+          <div class="dashboard">
+            <aside class="sidebar">
+              <button type="button" class="is-active" data-go="dashboard">Overview</button>
+              <button type="button" data-go="shipment">Shipment details</button>
+              <button type="button" data-go="documents">Documents</button>
+              <button type="button" data-go="settings">Profile & access</button>
+            </aside>
+
+            <div>
+              <div class="page-head">
+                <div>
+                  <span class="eyebrow" id="roleBadge">Owner workspace</span>
+                  <h2>Личный кабинет</h2>
+                  <p id="roleDescription">Владелец видит финансы, команду, одобрения и все активные перевозки компании.</p>
+                </div>
+                <button class="btn" type="button" data-go="home">New shipment</button>
+              </div>
+
+              <div class="kpi-grid">
+                <div class="kpi"><span class="small">Active shipments</span><strong>18</strong></div>
+                <div class="kpi"><span class="small">Awaiting approval</span><strong id="approvalKpi">4</strong></div>
+                <div class="kpi" data-owner-only><span class="small">Monthly spend</span><strong>$84.2k</strong></div>
+                <div class="kpi"><span class="small">Docs missing</span><strong>3</strong></div>
+              </div>
+
+              <div class="toolbar">
+                <div class="toolbar__left">
+                  <div class="segmented">
+                    <button class="is-selected" type="button">All</button>
+                    <button type="button">In transit</button>
+                    <button type="button">Attention</button>
+                  </div>
+                </div>
+                <div class="toolbar__right">
+                  <button class="btn btn--light" type="button" data-manager-action>Assign operator</button>
+                  <button class="btn btn--light" type="button" data-owner-only>Approve payments</button>
+                </div>
+              </div>
+
+              <div class="list">
+                <article class="shipment-row">
+                  <div><strong>FF-24018</strong><div class="small">Shanghai -> Almaty</div></div>
+                  <div><strong>Electronics</strong><div class="small">NorthLine Forwarding</div></div>
+                  <span class="status status--info">In transit</span>
+                  <div><strong>ETA May 21</strong><div class="small">Aktau rail terminal</div></div>
+                  <button class="btn btn--ghost" type="button" data-go="shipment">Open</button>
+                </article>
+                <article class="shipment-row">
+                  <div><strong>FF-24019</strong><div class="small">Istanbul -> Astana</div></div>
+                  <div><strong>Machinery parts</strong><div class="small">RoadTransit Eurasia</div></div>
+                  <span class="status status--warn">Docs needed</span>
+                  <div><strong>ETA May 12</strong><div class="small">Border clearance</div></div>
+                  <button class="btn btn--ghost" type="button" data-go="documents">Docs</button>
+                </article>
+                <article class="shipment-row">
+                  <div><strong>FF-24020</strong><div class="small">Frankfurt -> Almaty</div></div>
+                  <div><strong>Medical devices</strong><div class="small">AeroTrade Logistics</div></div>
+                  <span class="status status--ok">Delivered</span>
+                  <div><strong>Closed Apr 18</strong><div class="small">Invoice issued</div></div>
+                  <button class="btn btn--ghost" type="button" data-go="shipment">Open</button>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="shipment">
+        <div class="shell">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Shipment FF-24018</span>
+              <h2>Shanghai -> Almaty</h2>
+              <p>Детальная страница соединяет трекинг, документы, участников, задачи и финансовую часть. Набор действий зависит от роли пользователя.</p>
+            </div>
+            <button class="btn btn--light" type="button" data-go="dashboard">Back to dashboard</button>
+          </div>
+
+          <div class="detail-grid">
+            <section class="timeline">
+              <div class="timeline__item">
+                <h3>Booking confirmed</h3>
+                <p class="small">Provider accepted the shipment. Payment terms approved by Owner.</p>
+              </div>
+              <div class="timeline__item">
+                <h3>Departed Shanghai</h3>
+                <p class="small">Container loaded and departed port. BL draft available.</p>
+              </div>
+              <div class="timeline__item">
+                <h3>Rail terminal scan</h3>
+                <p class="small">Latest event: Aktau rail terminal, Apr 23, 2026, 09:20.</p>
+              </div>
+              <div class="timeline__item is-muted">
+                <h3>Customs clearance</h3>
+                <p class="small">Expected May 17. Operator can upload final invoice before arrival.</p>
+              </div>
+              <div class="timeline__item is-muted">
+                <h3>Final delivery</h3>
+                <p class="small">ETA May 21, Almaty warehouse.</p>
+              </div>
+            </section>
+
+            <aside class="summary-band">
+              <h3>Actions</h3>
+              <div class="list">
+                <button class="btn" type="button" data-manager-action>Update status</button>
+                <button class="btn btn--light" type="button" data-go="documents">Manage documents</button>
+                <button class="btn btn--light" type="button" data-owner-only>Approve extra charge</button>
+                <button class="btn btn--light" type="button" data-client-only>Message manager</button>
+              </div>
+              <div class="notice" style="margin-top:12px;">
+                <strong>Exception state</strong>
+                <p class="small">If customs data is missing, the page highlights the required document and routes the task to the responsible role.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="documents">
+        <div class="shell">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Documents</span>
+              <h2>Документы по перевозкам</h2>
+              <p>Документы сгруппированы по поставкам и статусам. Клиент видит только разрешенные файлы, операторы получают задачи на загрузку.</p>
+            </div>
+            <button class="btn" type="button" data-manager-action>Upload document</button>
+          </div>
+
+          <div class="list">
+            <article class="doc-row">
+              <div><strong>Commercial invoice</strong><div class="small">FF-24018 - required for customs</div></div>
+              <span class="status status--ok">Approved</span>
+              <span class="small">PDF, 280 KB</span>
+              <button class="btn btn--ghost" type="button">View</button>
+            </article>
+            <article class="doc-row">
+              <div><strong>Packing list</strong><div class="small">FF-24018 - uploaded by operator</div></div>
+              <span class="status status--info">In review</span>
+              <span class="small">XLSX, 140 KB</span>
+              <button class="btn btn--ghost" type="button">View</button>
+            </article>
+            <article class="doc-row">
+              <div><strong>Bill of lading draft</strong><div class="small">FF-24018 - provider document</div></div>
+              <span class="status status--warn">Needs check</span>
+              <span class="small">PDF, 410 KB</span>
+              <button class="btn btn--ghost" type="button">Review</button>
+            </article>
+          </div>
+
+          <div class="empty-state" style="margin-top:12px;">
+            <div>
+              <h3>Empty folder state</h3>
+              <p class="small">Для новых заявок показываем пустое состояние с одним основным действием: загрузить документ или запросить его у провайдера.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="settings">
+        <div class="shell">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Profile and access model</span>
+              <h2>Настройки компании и ролей</h2>
+              <p>Архитектура интерфейса заранее учитывает несколько ролей, разные права доступа и частично разные рабочие сценарии.</p>
+            </div>
+          </div>
+
+          <section class="settings-section">
+            <h3>Company profile</h3>
+            <div class="checkout-grid">
+              <div class="field"><label>Company name</label><input value="Alma Distribution LLP"></div>
+              <div class="field"><label>Billing country</label><input value="Kazakhstan"></div>
+              <div class="field"><label>Default Incoterms</label><select><option>FOB</option><option>DAP</option><option>DDP</option></select></div>
+              <div class="field"><label>Approval threshold</label><input value="$5,000"></div>
+            </div>
+          </section>
+
+          <section class="settings-section">
+            <h3>Role matrix</h3>
+            <div class="role-grid">
+              <div class="role-card"><strong>Owner</strong><p class="small">Finance, approvals, all shipments, team access, company settings.</p></div>
+              <div class="role-card"><strong>Manager</strong><p class="small">Create bookings, compare rates, assign operators, communicate with clients.</p></div>
+              <div class="role-card"><strong>Operator</strong><p class="small">Update statuses, upload documents, edit operational shipment data.</p></div>
+              <div class="role-card"><strong>Client</strong><p class="small">Limited tracking, approved documents, messages, no internal finance.</p></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <span>FreightFlow prototype</span>
+        <nav aria-label="Footer">
+          <a href="#">Справочник</a>
+          <a href="#">INCOTERMS</a>
+          <a href="#">Оферта</a>
+          <a href="#">Support</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const screens = Array.from(document.querySelectorAll(".screen"));
+    const navButtons = Array.from(document.querySelectorAll("[data-go]"));
+    const roleSelect = document.getElementById("roleSelect");
+    const roleBadge = document.getElementById("roleBadge");
+    const roleDescription = document.getElementById("roleDescription");
+    const approvalKpi = document.getElementById("approvalKpi");
+    const selectedProvider = document.getElementById("selectedProvider");
+    const rateList = document.getElementById("rateList");
+    const noResults = document.getElementById("noResults");
+    const resultsLoading = document.getElementById("resultsLoading");
+    const resultsContent = document.getElementById("resultsContent");
+
+    const roleCopy = {
+      owner: {
+        badge: "Owner workspace",
+        description: "Владелец видит финансы, команду, одобрения и все активные перевозки компании.",
+        approvals: "4"
+      },
+      manager: {
+        badge: "Manager workspace",
+        description: "Менеджер управляет ставками, заявками, назначениями и коммуникацией с клиентами.",
+        approvals: "2"
+      },
+      operator: {
+        badge: "Operator workspace",
+        description: "Оператор фокусируется на статусах, документах и операционных задачах без финансовых настроек.",
+        approvals: "0"
+      },
+      client: {
+        badge: "Client portal",
+        description: "Клиент видит свои поставки, трекинг, согласованные документы и сообщения по заявке.",
+        approvals: "0"
+      }
+    };
+
+    function go(screenId) {
+      screens.forEach((screen) => screen.classList.toggle("is-active", screen.id === screenId));
+      navButtons.forEach((button) => button.classList.toggle("is-active", button.dataset.go === screenId));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function applyRole() {
+      const role = roleSelect.value;
+      const copy = roleCopy[role];
+      if (roleBadge) roleBadge.textContent = copy.badge;
+      if (roleDescription) roleDescription.textContent = copy.description;
+      if (approvalKpi) approvalKpi.textContent = copy.approvals;
+
+      document.querySelectorAll("[data-owner-only]").forEach((el) => {
+        el.classList.toggle("hidden", role !== "owner");
+      });
+      document.querySelectorAll("[data-manager-action]").forEach((el) => {
+        el.classList.toggle("hidden", role === "client");
+      });
+      document.querySelectorAll("[data-client-only]").forEach((el) => {
+        el.classList.toggle("hidden", role !== "client");
+      });
+    }
+
+    function setRateFilter(mode) {
+      const cards = Array.from(rateList.querySelectorAll(".rate-card"));
+      cards.forEach((card) => {
+        card.classList.toggle("hidden", mode !== "all" && card.dataset.mode !== mode);
+      });
+      noResults.classList.add("hidden");
+      rateList.classList.remove("hidden");
+    }
+
+    function sortRates(type) {
+      const cards = Array.from(rateList.querySelectorAll(".rate-card"));
+      const key = type === "time" ? "time" : type === "rating" ? "rating" : "price";
+      cards.sort((a, b) => {
+        const av = Number(a.dataset[key]);
+        const bv = Number(b.dataset[key]);
+        return type === "rating" ? bv - av : av - bv;
+      });
+      cards.forEach((card) => rateList.appendChild(card));
+    }
+
+    navButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        if (button.dataset.rate) selectedProvider.textContent = button.dataset.rate;
+        go(button.dataset.go);
+      });
+    });
+
+    document.getElementById("quoteForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      go("results");
+      resultsContent.classList.add("hidden");
+      resultsLoading.classList.add("is-visible");
+      window.setTimeout(() => {
+        resultsLoading.classList.remove("is-visible");
+        resultsContent.classList.remove("hidden");
+      }, 900);
+    });
+
+    document.querySelectorAll("[data-filter]").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach((item) => item.classList.remove("is-selected"));
+        button.classList.add("is-selected");
+        setRateFilter(button.dataset.filter);
+      });
+    });
+
+    document.getElementById("sortRates").addEventListener("change", (event) => {
+      sortRates(event.target.value);
+    });
+
+    document.getElementById("emptyToggle").addEventListener("click", () => {
+      rateList.classList.add("hidden");
+      noResults.classList.remove("hidden");
+    });
+
+    document.getElementById("restoreResults").addEventListener("click", () => {
+      noResults.classList.add("hidden");
+      rateList.classList.remove("hidden");
+    });
+
+    document.getElementById("confirmBooking").addEventListener("click", () => {
+      go("dashboard");
+    });
+
+    roleSelect.addEventListener("change", applyRole);
+    applyRole();
+  </script>
+</body>
+</html>

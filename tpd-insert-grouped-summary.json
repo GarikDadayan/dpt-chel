@@ -1,0 +1,257 @@
+[
+  {
+    "sku": "TPD100B~109B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 100-16-3 3D",
+      "TPDB 105-16-3 3D",
+      "TPDB 100-16-5 5D",
+      "TPDB 105-16-5 5D",
+      "TPDB 100-16-8 8D",
+      "TPDB 105-16-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD110B~119B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 110-16-3 3D",
+      "TPDB 115-16-3 3D",
+      "TPDB 110-16-5 5D",
+      "TPDB 115-16-5 5D",
+      "TPDB 110-16-8 8D",
+      "TPDB 115-16-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD120B~129B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 120-16-3 3D",
+      "TPDB 125-16-3 3D",
+      "TPDB 120-16-5 5D",
+      "TPDB 125-16-5 5D",
+      "TPDB 120-16-8 8D",
+      "TPDB 125-16-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD130B~139B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 130-16-3 3D",
+      "TPDB 135-16-3 3D",
+      "TPDB 130-16-5 5D",
+      "TPDB 135-16-5 5D",
+      "TPDB 130-16-8 8D",
+      "TPDB 135-16-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD140B~149B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 140-16-3 3D",
+      "TPDB 145-16-3 3D",
+      "TPDB 140-16-5 5D",
+      "TPDB 145-16-5 5D",
+      "TPDB 140-16-8 8D",
+      "TPDB 145-16-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD150B~159B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 150-20-3 3D",
+      "TPDB 155-20-3 3D",
+      "TPDB 150-20-5 5D",
+      "TPDB 155-20-5 5D",
+      "TPDB 150-20-8 8D",
+      "TPDB 155-20-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD160B~169B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 160-20-3 3D",
+      "TPDB 165-20-3 3D",
+      "TPDB 160-20-5 5D",
+      "TPDB 165-20-5 5D",
+      "TPDB 160-20-8 8D",
+      "TPDB 165-20-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD170B~179B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 170-20-3 3D",
+      "TPDB 175-20-3 3D",
+      "TPDB 170-20-5 5D",
+      "TPDB 175-20-5 5D",
+      "TPDB 170-20-8 8D",
+      "TPDB 175-20-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD180B~189B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 180-25-3 3D",
+      "TPDB 185-25-3 3D",
+      "TPDB 180-25-5 5D",
+      "TPDB 185-25-5 5D",
+      "TPDB 180-25-8 8D",
+      "TPDB 185-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD190B~199B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 190-25-3 3D",
+      "TPDB 195-25-3 3D",
+      "TPDB 190-25-5 5D",
+      "TPDB 195-25-5 5D",
+      "TPDB 190-25-8 8D",
+      "TPDB 195-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD200B~209B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 200-25-3 3D",
+      "TPDB 205-25-3 3D",
+      "TPDB 200-25-5 5D",
+      "TPDB 205-25-5 5D",
+      "TPDB 200-25-8 8D",
+      "TPDB 205-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD210B~219B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 210-25-3 3D",
+      "TPDB 215-25-3 3D",
+      "TPDB 210-25-5 5D",
+      "TPDB 215-25-5 5D",
+      "TPDB 210-25-8 8D",
+      "TPDB 215-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD220B~229B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 220-25-3 3D",
+      "TPDB 225-25-3 3D",
+      "TPDB 220-25-5 5D",
+      "TPDB 225-25-5 5D",
+      "TPDB 220-25-8 8D",
+      "TPDB 225-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD230B~239B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 230-25-3 3D",
+      "TPDB 235-25-3 3D",
+      "TPDB 230-25-5 5D",
+      "TPDB 235-25-5 5D",
+      "TPDB 230-25-8 8D",
+      "TPDB 235-25-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD240B~249B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 240-32-3 3D",
+      "TPDB 245-32-3 3D",
+      "TPDB 240-32-5 5D",
+      "TPDB 245-32-5 5D",
+      "TPDB 240-32-8 8D",
+      "TPDB 245-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD250B~259B",
+    "variations": 6,
+    "variation_labels": [
+      "TPDB 250-32-3 3D",
+      "TPDB 255-32-3 3D",
+      "TPDB 250-32-5 5D",
+      "TPDB 255-32-5 5D",
+      "TPDB 250-32-8 8D",
+      "TPDB 255-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD260B~269B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 260-32-3 3D",
+      "TPDB 260-32-5 5D",
+      "TPDB 260-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD270B~279B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 270-32-3 3D",
+      "TPDB 270-32-5 5D",
+      "TPDB 270-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD280B~289B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 280-32-3 3D",
+      "TPDB 280-32-5 5D",
+      "TPDB 280-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD290B~299B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 290-32-3 3D",
+      "TPDB 290-32-5 5D",
+      "TPDB 290-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD300B~309B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 300-32-3 3D",
+      "TPDB 300-32-5 5D",
+      "TPDB 300-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD310B~319B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 310-32-3 3D",
+      "TPDB 310-32-5 5D",
+      "TPDB 310-32-8 8D"
+    ]
+  },
+  {
+    "sku": "TPD320B~329B",
+    "variations": 3,
+    "variation_labels": [
+      "TPDB 320-32-3 3D",
+      "TPDB 320-32-5 5D",
+      "TPDB 320-32-8 8D"
+    ]
+  }
+]

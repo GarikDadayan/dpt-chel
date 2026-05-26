@@ -1,0 +1,58 @@
+[
+  {
+    "id": 4398,
+    "sku": "HLC-DS28",
+    "oldVariations": 8,
+    "newVariations": 16,
+    "insert": "880-040305-H-P"
+  },
+  {
+    "id": 4407,
+    "sku": "HLC-DS32",
+    "oldVariations": 8,
+    "newVariations": 16,
+    "insert": "880-050305-H-P"
+  },
+  {
+    "id": 4416,
+    "sku": "HLC-DS36",
+    "oldVariations": 8,
+    "newVariations": 16,
+    "insert": "880-060406-H-P"
+  },
+  {
+    "id": 4425,
+    "sku": "HLC-DS40",
+    "oldVariations": 10,
+    "newVariations": 20,
+    "insert": "880-070406-H-P"
+  },
+  {
+    "id": 4443,
+    "sku": "HLC-DS45",
+    "oldVariations": 10,
+    "newVariations": 20,
+    "insert": "880-070406-H-P"
+  },
+  {
+    "id": 4454,
+    "sku": "HLC-DS50",
+    "oldVariations": 12,
+    "newVariations": 24,
+    "insert": "880-080508-H-P"
+  },
+  {
+    "id": 4467,
+    "sku": "HLC-DS56",
+    "oldVariations": 8,
+    "newVariations": 16,
+    "insert": "880-090608-H-P"
+  },
+  {
+    "id": 4476,
+    "sku": "HLC-DS63",
+    "oldVariations": 7,
+    "newVariations": 14,
+    "insert": "880-090608-H-P"
+  }
+]

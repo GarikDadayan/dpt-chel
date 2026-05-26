@@ -1,0 +1,96 @@
+{
+  "id": 4526,
+  "sku": "HLD-SPARE-WRENCH",
+  "name": "HLD Запасной ключ",
+  "permalink": "https://dpt-chel.ru/product/hld-%d0%b7%d0%b0%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d0%b9-%d0%ba%d0%bb%d1%8e%d1%87/",
+  "variations": [
+    {
+      "id": 4527,
+      "sku": "HLD-SPARE-WRENCH-1_5MM-7"
+    },
+    {
+      "id": 4528,
+      "sku": "HLD-SPARE-WRENCH-1_5MM-9"
+    },
+    {
+      "id": 4529,
+      "sku": "HLD-SPARE-WRENCH-1_5MM-12"
+    },
+    {
+      "id": 4530,
+      "sku": "HLD-SPARE-WRENCH-1_5MM-14"
+    },
+    {
+      "id": 4531,
+      "sku": "HLD-SPARE-WRENCH-2MM-8"
+    },
+    {
+      "id": 4532,
+      "sku": "HLD-SPARE-WRENCH-2MM-10"
+    },
+    {
+      "id": 4533,
+      "sku": "HLD-SPARE-WRENCH-2MM-14"
+    },
+    {
+      "id": 4534,
+      "sku": "HLD-SPARE-WRENCH-2MM-16"
+    },
+    {
+      "id": 4535,
+      "sku": "HLD-SPARE-WRENCH-2_5MM-9"
+    },
+    {
+      "id": 4536,
+      "sku": "HLD-SPARE-WRENCH-2_5MM-12"
+    },
+    {
+      "id": 4537,
+      "sku": "HLD-SPARE-WRENCH-2_5MM-15"
+    },
+    {
+      "id": 4538,
+      "sku": "HLD-SPARE-WRENCH-2_5MM-18"
+    },
+    {
+      "id": 4539,
+      "sku": "HLD-SPARE-WRENCH-3MM-10"
+    },
+    {
+      "id": 4540,
+      "sku": "HLD-SPARE-WRENCH-3MM-13"
+    },
+    {
+      "id": 4541,
+      "sku": "HLD-SPARE-WRENCH-3MM-17"
+    },
+    {
+      "id": 4542,
+      "sku": "HLD-SPARE-WRENCH-3MM-20"
+    },
+    {
+      "id": 4543,
+      "sku": "HLD-SPARE-WRENCH-T5-6"
+    },
+    {
+      "id": 4544,
+      "sku": "HLD-SPARE-WRENCH-T5-7"
+    },
+    {
+      "id": 4545,
+      "sku": "HLD-SPARE-WRENCH-T5-11"
+    },
+    {
+      "id": 4546,
+      "sku": "HLD-SPARE-WRENCH-T6-6"
+    },
+    {
+      "id": 4547,
+      "sku": "HLD-SPARE-WRENCH-T6-7"
+    },
+    {
+      "id": 4548,
+      "sku": "HLD-SPARE-WRENCH-T6-11"
+    }
+  ]
+}

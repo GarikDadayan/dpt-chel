@@ -1,0 +1,59 @@
+[
+  {
+    "id": 4118,
+    "sku": "HLD125-135-16A-C",
+    "name": "HLD125-135-16A-C Crown Drill",
+    "variations": [
+      {
+        "id": 4119,
+        "sku": "HLD125-135-16A-1.5D-C"
+      },
+      {
+        "id": 4120,
+        "sku": "HLD125-135-16A-3D-C"
+      },
+      {
+        "id": 4121,
+        "sku": "HLD125-135-16A-5D-C"
+      }
+    ]
+  },
+  {
+    "id": 4122,
+    "sku": "HLD136-145-16A-B",
+    "name": "HLD136-145-16A-B Crown Drill",
+    "variations": [
+      {
+        "id": 4123,
+        "sku": "HLD136-145-16A-1.5D-B"
+      },
+      {
+        "id": 4124,
+        "sku": "HLD136-145-16A-3D-B"
+      },
+      {
+        "id": 4125,
+        "sku": "HLD136-145-16A-5D-B"
+      }
+    ]
+  },
+  {
+    "id": 4126,
+    "sku": "HLD146-156-16A-A",
+    "name": "HLD146-156-16A-A Crown Drill",
+    "variations": [
+      {
+        "id": 4127,
+        "sku": "HLD146-156-16A-1.5D-A"
+      },
+      {
+        "id": 4128,
+        "sku": "HLD146-156-16A-3D-A"
+      },
+      {
+        "id": 4129,
+        "sku": "HLD146-156-16A-5D-A"
+      }
+    ]
+  }
+]

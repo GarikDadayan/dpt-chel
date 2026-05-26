@@ -1,0 +1,454 @@
+{
+  "create": [
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 100-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "10.0~10.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 100-16-3; D: 10.0~10.4; d1: 16; d2: 20; L1: 30.0; L2: 48; L: 95; Insert: TPD100B-104B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 100-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "10.0~10.4"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "30.0"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "95"
+        },
+        {
+          "key": "insert",
+          "value": "TPD100B-104B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 105-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "10.5~10.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 105-16-3; D: 10.5~10.9; d1: 16; d2: 20; L1: 31.5; L2: 48; L: 96; Insert: TPD105B-109B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 105-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "10.5~10.9"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "31.5"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "96"
+        },
+        {
+          "key": "insert",
+          "value": "TPD105B-109B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 110-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "11.0~11.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 110-16-3; D: 11.0~11.4; d1: 16; d2: 20; L1: 33.0; L2: 48; L: 98; Insert: TPD110B-114B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 110-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "11.0~11.4"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "33.0"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "98"
+        },
+        {
+          "key": "insert",
+          "value": "TPD110B-114B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 115-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "11.5~11.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 115-16-3; D: 11.5~11.9; d1: 16; d2: 20; L1: 34.5; L2: 48; L: 99; Insert: TPD115B-119B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 115-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "11.5~11.9"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "34.5"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "99"
+        },
+        {
+          "key": "insert",
+          "value": "TPD115B-119B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 120-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "12.0~12.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 120-16-3; D: 12.0~12.4; d1: 16; d2: 20; L1: 36.0; L2: 48; L: 102; Insert: TPD120B-124B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 120-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "12.0~12.4"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "36.0"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "102"
+        },
+        {
+          "key": "insert",
+          "value": "TPD120B-124B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 125-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "12.5~12.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 125-16-3; D: 12.5~12.9; d1: 16; d2: 20; L1: 37.5; L2: 48; L: 104; Insert: TPD125B-129B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 125-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "12.5~12.9"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "37.5"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "104"
+        },
+        {
+          "key": "insert",
+          "value": "TPD125B-129B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 130-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "13.0~13.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 130-16-3; D: 13.0~13.4; d1: 16; d2: 20; L1: 39.0; L2: 48; L: 107; Insert: TPD130B-134B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 130-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "13.0~13.4"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "39.0"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "107"
+        },
+        {
+          "key": "insert",
+          "value": "TPD130B-134B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 135-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "13.5~13.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 135-16-3; D: 13.5~13.9; d1: 16; d2: 20; L1: 40.5; L2: 48; L: 109; Insert: TPD135B-139B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 135-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "13.5~13.9"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "40.5"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "109"
+        },
+        {
+          "key": "insert",
+          "value": "TPD135B-139B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 140-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "14.0~14.4"
+        }
+      ],
+      "description": "Cat.No: TPDB 140-16-3; D: 14.0~14.4; d1: 16; d2: 20; L1: 42.0; L2: 48; L: 111; Insert: TPD140B-144B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 140-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "14.0~14.4"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "42.0"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "111"
+        },
+        {
+          "key": "insert",
+          "value": "TPD140B-144B"
+        }
+      ]
+    },
+    {
+      "regular_price": "1680",
+      "sku": "TPDB 145-16-3",
+      "attributes": [
+        {
+          "name": "Диаметр (D)",
+          "option": "14.5~14.9"
+        }
+      ],
+      "description": "Cat.No: TPDB 145-16-3; D: 14.5~14.9; d1: 16; d2: 20; L1: 43.5; L2: 48; L: 114; Insert: TPD145B-149B",
+      "meta_data": [
+        {
+          "key": "cat_no",
+          "value": "TPDB 145-16-3"
+        },
+        {
+          "key": "diameter_d",
+          "value": "14.5~14.9"
+        },
+        {
+          "key": "d1",
+          "value": "16"
+        },
+        {
+          "key": "d2",
+          "value": "20"
+        },
+        {
+          "key": "L1",
+          "value": "43.5"
+        },
+        {
+          "key": "L2",
+          "value": "48"
+        },
+        {
+          "key": "L",
+          "value": "114"
+        },
+        {
+          "key": "insert",
+          "value": "TPD145B-149B"
+        }
+      ]
+    }
+  ]
+}

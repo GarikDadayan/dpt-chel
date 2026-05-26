@@ -1,0 +1,37 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "id": 7241,
+      "sku": "WC-DX2-TEMPLATE",
+      "name": "WC W Insert Fast Drill Bit Корпус сверла",
+      "action": "created",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл для сменных пластин"
+        },
+        {
+          "id": 27,
+          "name": "Сверла"
+        }
+      ]
+    },
+    {
+      "id": 7242,
+      "sku": "SP-DX2-TEMPLATE",
+      "name": "SP S Insert Fast Drill Bit Корпус сверла",
+      "action": "created",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл для сменных пластин"
+        },
+        {
+          "id": 27,
+          "name": "Сверла"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "apply": true,
+  "templateId": 7349,
+  "report": [
+    {
+      "action": "updated",
+      "id": 7897,
+      "name": "WC31.0-41.0-5D-C32 — Корпуса сверл со сменными пластинами",
+      "rows": 11,
+      "variations": 22
+    },
+    {
+      "action": "created",
+      "id": 7939,
+      "name": "WC42.0-60.0-5D-C40 — Корпуса сверл со сменными пластинами",
+      "rows": 19,
+      "variations": 38
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": 4398,
+    "sku": "HLC-DS28",
+    "name": "HLC DS28 Фреза со сменными пластинами",
+    "permalink": "https://dpt-chel.ru/product/hlc-ds28-%d1%84%d1%80%d0%b5%d0%b7%d0%b0-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8/",
+    "variations": [
+      {
+        "id": 4399,
+        "sku": "HLC28.0"
+      },
+      {
+        "id": 4400,
+        "sku": "HLC28.5"
+      },
+      {
+        "id": 4401,
+        "sku": "HLC29.0"
+      },
+      {
+        "id": 4402,
+        "sku": "HLC29.5"
+      },
+      {
+        "id": 4403,
+        "sku": "HLC30.0"
+      },
+      {
+        "id": 4404,
+        "sku": "HLC30.5"
+      },
+      {
+        "id": 4405,
+        "sku": "HLC31.0"
+      },
+      {
+        "id": 4406,
+        "sku": "HLC31.5"
+      }
+    ]
+  },
+  {
+    "id": 4407,
+    "sku": "HLC-DS32",
+    "name": "HLC DS32 Фреза со сменными пластинами",
+    "permalink": "https://dpt-chel.ru/product/hlc-ds32-%d1%84%d1%80%d0%b5%d0%b7%d0%b0-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8/",
+    "variations": [
+      {
+        "id": 4408,
+        "sku": "HLC32.0"
+      },
+      {
+        "id": 4409,
+        "sku": "HLC32.5"
+      },
+      {
+        "id": 4410,
+        "sku": "HLC33.0"
+      },
+      {
+        "id": 4411,
+        "sku": "HLC33.5"
+      },
+      {
+        "id": 4412,
+        "sku": "HLC34.0"
+      },
+      {
+        "id": 4413,
+        "sku": "HLC34.5"
+      },
+      {
+        "id": 4414,
+        "sku": "HLC35.0"
+      },
+      {
+        "id": 4415,
+        "sku": "HLC35.5"
+      }
+    ]
+  },
+  {
+    "id": 4416,
+    "sku": "HLC-DS36",
+    "name": "HLC DS36 Фреза со сменными пластинами",
+    "permalink": "https://dpt-chel.ru/product/hlc-ds36-%d1%84%d1%80%d0%b5%d0%b7%d0%b0-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8/",
+    "variations": [
+      {
+        "id": 4417,
+        "sku": "HLC36.0"
+      },
+      {
+        "id": 4418,
+        "sku": "HLC36.5"
+      },
+      {
+        "id": 4419,
+        "sku": "HLC37.0"
+      },
+      {
+        "id": 4420,
+        "sku": "HLC37.5"
+      },
+      {
+        "id": 4421,
+        "sku": "HLC38.0"
+      },
+      {
+        "id": 4422,
+        "sku": "HLC38.5"
+      },
+      {
+        "id": 4423,
+        "sku": "HLC39.0"
+      },
+      {
+        "id": 4424,
+        "sku": "HLC39.5"
+      }
+    ]
+  },
+  {
+    "id": 4425,
+    "sku": "HLC-DS40",
+    "name": "HLC DS40 Фреза со сменными пластинами",
+    "permalink": "https://dpt-chel.ru/product/hlc-ds40-%d1%84%d1%80%d0%b5%d0%b7%d0%b0-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8/",
+    "variations": [
+      {
+        "id": 4426,
+        "sku": "HLC40.0"
+      },
+      {
+        "id": 4427,
+        "sku": "HLC40.5"
+      },
+      {
+        "id": 4428,
+        "sku": "HLC41.0"
+      },
+      {
+        "id": 4429,
+        "sku": "HLC41.5"
+      },
+      {
+        "id": 4430,
+        "sku": "HLC42.0"
+      },
+      {
+        "id": 4431,
+        "sku": "HLC42.5"
+      },
+      {
+        "id": 4432,
+        "sku": "HLC43.0"
+      },
+      {
+        "id": 4433,
+        "sku": "HLC43.5"
+      },
+      {
+        "id": 4434,
+        "sku": "HLC44.0"
+      },
+      {
+        "id": 4435,
+        "sku": "HLC44.5"
+      }
+    ]
+  }
+]

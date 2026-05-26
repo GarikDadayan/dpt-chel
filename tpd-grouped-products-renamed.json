@@ -1,0 +1,748 @@
+[
+  {
+    "id": 4593,
+    "sku": "TPD100B~109B",
+    "name": "TPD100B~109B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4923,
+        "sku": "TPD100B~109B-TPDB-105-16-8-8D",
+        "option": "TPDB 105-16-8 8D"
+      },
+      {
+        "id": 4924,
+        "sku": "TPD100B~109B-TPDB-100-16-8-8D",
+        "option": "TPDB 100-16-8 8D"
+      },
+      {
+        "id": 4925,
+        "sku": "TPD100B~109B-TPDB-105-16-5-5D",
+        "option": "TPDB 105-16-5 5D"
+      },
+      {
+        "id": 4926,
+        "sku": "TPD100B~109B-TPDB-100-16-5-5D",
+        "option": "TPDB 100-16-5 5D"
+      },
+      {
+        "id": 4927,
+        "sku": "TPD100B~109B-TPDB-105-16-3-3D",
+        "option": "TPDB 105-16-3 3D"
+      },
+      {
+        "id": 4928,
+        "sku": "TPD100B~109B-TPDB-100-16-3-3D",
+        "option": "TPDB 100-16-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4597,
+    "sku": "TPD110B~119B",
+    "name": "TPD110B~119B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4929,
+        "sku": "TPD110B~119B-TPDB-115-16-8-8D",
+        "option": "TPDB 115-16-8 8D"
+      },
+      {
+        "id": 4930,
+        "sku": "TPD110B~119B-TPDB-110-16-8-8D",
+        "option": "TPDB 110-16-8 8D"
+      },
+      {
+        "id": 4931,
+        "sku": "TPD110B~119B-TPDB-115-16-5-5D",
+        "option": "TPDB 115-16-5 5D"
+      },
+      {
+        "id": 4932,
+        "sku": "TPD110B~119B-TPDB-110-16-5-5D",
+        "option": "TPDB 110-16-5 5D"
+      },
+      {
+        "id": 4933,
+        "sku": "TPD110B~119B-TPDB-115-16-3-3D",
+        "option": "TPDB 115-16-3 3D"
+      },
+      {
+        "id": 4934,
+        "sku": "TPD110B~119B-TPDB-110-16-3-3D",
+        "option": "TPDB 110-16-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4601,
+    "sku": "TPD120B~129B",
+    "name": "TPD120B~129B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4935,
+        "sku": "TPD120B~129B-TPDB-125-16-8-8D",
+        "option": "TPDB 125-16-8 8D"
+      },
+      {
+        "id": 4936,
+        "sku": "TPD120B~129B-TPDB-120-16-8-8D",
+        "option": "TPDB 120-16-8 8D"
+      },
+      {
+        "id": 4937,
+        "sku": "TPD120B~129B-TPDB-125-16-5-5D",
+        "option": "TPDB 125-16-5 5D"
+      },
+      {
+        "id": 4938,
+        "sku": "TPD120B~129B-TPDB-120-16-5-5D",
+        "option": "TPDB 120-16-5 5D"
+      },
+      {
+        "id": 4939,
+        "sku": "TPD120B~129B-TPDB-125-16-3-3D",
+        "option": "TPDB 125-16-3 3D"
+      },
+      {
+        "id": 4940,
+        "sku": "TPD120B~129B-TPDB-120-16-3-3D",
+        "option": "TPDB 120-16-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4605,
+    "sku": "TPD130B~139B",
+    "name": "TPD130B~139B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4941,
+        "sku": "TPD130B~139B-TPDB-135-16-8-8D",
+        "option": "TPDB 135-16-8 8D"
+      },
+      {
+        "id": 4942,
+        "sku": "TPD130B~139B-TPDB-130-16-8-8D",
+        "option": "TPDB 130-16-8 8D"
+      },
+      {
+        "id": 4943,
+        "sku": "TPD130B~139B-TPDB-135-16-5-5D",
+        "option": "TPDB 135-16-5 5D"
+      },
+      {
+        "id": 4944,
+        "sku": "TPD130B~139B-TPDB-130-16-5-5D",
+        "option": "TPDB 130-16-5 5D"
+      },
+      {
+        "id": 4945,
+        "sku": "TPD130B~139B-TPDB-135-16-3-3D",
+        "option": "TPDB 135-16-3 3D"
+      },
+      {
+        "id": 4946,
+        "sku": "TPD130B~139B-TPDB-130-16-3-3D",
+        "option": "TPDB 130-16-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4609,
+    "sku": "TPD140B~149B",
+    "name": "TPD140B~149B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4947,
+        "sku": "TPD140B~149B-TPDB-145-16-8-8D",
+        "option": "TPDB 145-16-8 8D"
+      },
+      {
+        "id": 4948,
+        "sku": "TPD140B~149B-TPDB-140-16-8-8D",
+        "option": "TPDB 140-16-8 8D"
+      },
+      {
+        "id": 4949,
+        "sku": "TPD140B~149B-TPDB-145-16-5-5D",
+        "option": "TPDB 145-16-5 5D"
+      },
+      {
+        "id": 4950,
+        "sku": "TPD140B~149B-TPDB-140-16-5-5D",
+        "option": "TPDB 140-16-5 5D"
+      },
+      {
+        "id": 4951,
+        "sku": "TPD140B~149B-TPDB-145-16-3-3D",
+        "option": "TPDB 145-16-3 3D"
+      },
+      {
+        "id": 4952,
+        "sku": "TPD140B~149B-TPDB-140-16-3-3D",
+        "option": "TPDB 140-16-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4613,
+    "sku": "TPD150B~159B",
+    "name": "TPD150B~159B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4953,
+        "sku": "TPD150B~159B-TPDB-155-20-8-8D",
+        "option": "TPDB 155-20-8 8D"
+      },
+      {
+        "id": 4954,
+        "sku": "TPD150B~159B-TPDB-150-20-8-8D",
+        "option": "TPDB 150-20-8 8D"
+      },
+      {
+        "id": 4955,
+        "sku": "TPD150B~159B-TPDB-155-20-5-5D",
+        "option": "TPDB 155-20-5 5D"
+      },
+      {
+        "id": 4956,
+        "sku": "TPD150B~159B-TPDB-150-20-5-5D",
+        "option": "TPDB 150-20-5 5D"
+      },
+      {
+        "id": 4957,
+        "sku": "TPD150B~159B-TPDB-155-20-3-3D",
+        "option": "TPDB 155-20-3 3D"
+      },
+      {
+        "id": 4958,
+        "sku": "TPD150B~159B-TPDB-150-20-3-3D",
+        "option": "TPDB 150-20-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4617,
+    "sku": "TPD160B~169B",
+    "name": "TPD160B~169B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4959,
+        "sku": "TPD160B~169B-TPDB-165-20-8-8D",
+        "option": "TPDB 165-20-8 8D"
+      },
+      {
+        "id": 4960,
+        "sku": "TPD160B~169B-TPDB-160-20-8-8D",
+        "option": "TPDB 160-20-8 8D"
+      },
+      {
+        "id": 4961,
+        "sku": "TPD160B~169B-TPDB-165-20-5-5D",
+        "option": "TPDB 165-20-5 5D"
+      },
+      {
+        "id": 4962,
+        "sku": "TPD160B~169B-TPDB-160-20-5-5D",
+        "option": "TPDB 160-20-5 5D"
+      },
+      {
+        "id": 4963,
+        "sku": "TPD160B~169B-TPDB-165-20-3-3D",
+        "option": "TPDB 165-20-3 3D"
+      },
+      {
+        "id": 4964,
+        "sku": "TPD160B~169B-TPDB-160-20-3-3D",
+        "option": "TPDB 160-20-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4621,
+    "sku": "TPD170B~179B",
+    "name": "TPD170B~179B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4965,
+        "sku": "TPD170B~179B-TPDB-175-20-8-8D",
+        "option": "TPDB 175-20-8 8D"
+      },
+      {
+        "id": 4966,
+        "sku": "TPD170B~179B-TPDB-170-20-8-8D",
+        "option": "TPDB 170-20-8 8D"
+      },
+      {
+        "id": 4967,
+        "sku": "TPD170B~179B-TPDB-175-20-5-5D",
+        "option": "TPDB 175-20-5 5D"
+      },
+      {
+        "id": 4968,
+        "sku": "TPD170B~179B-TPDB-170-20-5-5D",
+        "option": "TPDB 170-20-5 5D"
+      },
+      {
+        "id": 4969,
+        "sku": "TPD170B~179B-TPDB-175-20-3-3D",
+        "option": "TPDB 175-20-3 3D"
+      },
+      {
+        "id": 4970,
+        "sku": "TPD170B~179B-TPDB-170-20-3-3D",
+        "option": "TPDB 170-20-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4625,
+    "sku": "TPD180B~189B",
+    "name": "TPD180B~189B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4971,
+        "sku": "TPD180B~189B-TPDB-185-25-8-8D",
+        "option": "TPDB 185-25-8 8D"
+      },
+      {
+        "id": 4972,
+        "sku": "TPD180B~189B-TPDB-180-25-8-8D",
+        "option": "TPDB 180-25-8 8D"
+      },
+      {
+        "id": 4973,
+        "sku": "TPD180B~189B-TPDB-185-25-5-5D",
+        "option": "TPDB 185-25-5 5D"
+      },
+      {
+        "id": 4974,
+        "sku": "TPD180B~189B-TPDB-180-25-5-5D",
+        "option": "TPDB 180-25-5 5D"
+      },
+      {
+        "id": 4975,
+        "sku": "TPD180B~189B-TPDB-185-25-3-3D",
+        "option": "TPDB 185-25-3 3D"
+      },
+      {
+        "id": 4976,
+        "sku": "TPD180B~189B-TPDB-180-25-3-3D",
+        "option": "TPDB 180-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4629,
+    "sku": "TPD190B~199B",
+    "name": "TPD190B~199B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4977,
+        "sku": "TPD190B~199B-TPDB-195-25-8-8D",
+        "option": "TPDB 195-25-8 8D"
+      },
+      {
+        "id": 4978,
+        "sku": "TPD190B~199B-TPDB-190-25-8-8D",
+        "option": "TPDB 190-25-8 8D"
+      },
+      {
+        "id": 4979,
+        "sku": "TPD190B~199B-TPDB-195-25-5-5D",
+        "option": "TPDB 195-25-5 5D"
+      },
+      {
+        "id": 4980,
+        "sku": "TPD190B~199B-TPDB-190-25-5-5D",
+        "option": "TPDB 190-25-5 5D"
+      },
+      {
+        "id": 4981,
+        "sku": "TPD190B~199B-TPDB-195-25-3-3D",
+        "option": "TPDB 195-25-3 3D"
+      },
+      {
+        "id": 4982,
+        "sku": "TPD190B~199B-TPDB-190-25-3-3D",
+        "option": "TPDB 190-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4633,
+    "sku": "TPD200B~209B",
+    "name": "TPD200B~209B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4983,
+        "sku": "TPD200B~209B-TPDB-205-25-8-8D",
+        "option": "TPDB 205-25-8 8D"
+      },
+      {
+        "id": 4984,
+        "sku": "TPD200B~209B-TPDB-200-25-8-8D",
+        "option": "TPDB 200-25-8 8D"
+      },
+      {
+        "id": 4985,
+        "sku": "TPD200B~209B-TPDB-205-25-5-5D",
+        "option": "TPDB 205-25-5 5D"
+      },
+      {
+        "id": 4986,
+        "sku": "TPD200B~209B-TPDB-200-25-5-5D",
+        "option": "TPDB 200-25-5 5D"
+      },
+      {
+        "id": 4987,
+        "sku": "TPD200B~209B-TPDB-205-25-3-3D",
+        "option": "TPDB 205-25-3 3D"
+      },
+      {
+        "id": 4988,
+        "sku": "TPD200B~209B-TPDB-200-25-3-3D",
+        "option": "TPDB 200-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4637,
+    "sku": "TPD210B~219B",
+    "name": "TPD210B~219B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4989,
+        "sku": "TPD210B~219B-TPDB-215-25-8-8D",
+        "option": "TPDB 215-25-8 8D"
+      },
+      {
+        "id": 4990,
+        "sku": "TPD210B~219B-TPDB-210-25-8-8D",
+        "option": "TPDB 210-25-8 8D"
+      },
+      {
+        "id": 4991,
+        "sku": "TPD210B~219B-TPDB-215-25-5-5D",
+        "option": "TPDB 215-25-5 5D"
+      },
+      {
+        "id": 4992,
+        "sku": "TPD210B~219B-TPDB-210-25-5-5D",
+        "option": "TPDB 210-25-5 5D"
+      },
+      {
+        "id": 4993,
+        "sku": "TPD210B~219B-TPDB-215-25-3-3D",
+        "option": "TPDB 215-25-3 3D"
+      },
+      {
+        "id": 4994,
+        "sku": "TPD210B~219B-TPDB-210-25-3-3D",
+        "option": "TPDB 210-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4641,
+    "sku": "TPD220B~229B",
+    "name": "TPD220B~229B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 4995,
+        "sku": "TPD220B~229B-TPDB-225-25-8-8D",
+        "option": "TPDB 225-25-8 8D"
+      },
+      {
+        "id": 4996,
+        "sku": "TPD220B~229B-TPDB-220-25-8-8D",
+        "option": "TPDB 220-25-8 8D"
+      },
+      {
+        "id": 4997,
+        "sku": "TPD220B~229B-TPDB-225-25-5-5D",
+        "option": "TPDB 225-25-5 5D"
+      },
+      {
+        "id": 4998,
+        "sku": "TPD220B~229B-TPDB-220-25-5-5D",
+        "option": "TPDB 220-25-5 5D"
+      },
+      {
+        "id": 4999,
+        "sku": "TPD220B~229B-TPDB-225-25-3-3D",
+        "option": "TPDB 225-25-3 3D"
+      },
+      {
+        "id": 5000,
+        "sku": "TPD220B~229B-TPDB-220-25-3-3D",
+        "option": "TPDB 220-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4645,
+    "sku": "TPD230B~239B",
+    "name": "TPD230B~239B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5001,
+        "sku": "TPD230B~239B-TPDB-235-25-8-8D",
+        "option": "TPDB 235-25-8 8D"
+      },
+      {
+        "id": 5002,
+        "sku": "TPD230B~239B-TPDB-230-25-8-8D",
+        "option": "TPDB 230-25-8 8D"
+      },
+      {
+        "id": 5003,
+        "sku": "TPD230B~239B-TPDB-235-25-5-5D",
+        "option": "TPDB 235-25-5 5D"
+      },
+      {
+        "id": 5004,
+        "sku": "TPD230B~239B-TPDB-230-25-5-5D",
+        "option": "TPDB 230-25-5 5D"
+      },
+      {
+        "id": 5005,
+        "sku": "TPD230B~239B-TPDB-235-25-3-3D",
+        "option": "TPDB 235-25-3 3D"
+      },
+      {
+        "id": 5006,
+        "sku": "TPD230B~239B-TPDB-230-25-3-3D",
+        "option": "TPDB 230-25-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4649,
+    "sku": "TPD240B~249B",
+    "name": "TPD240B~249B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5007,
+        "sku": "TPD240B~249B-TPDB-245-32-8-8D",
+        "option": "TPDB 245-32-8 8D"
+      },
+      {
+        "id": 5008,
+        "sku": "TPD240B~249B-TPDB-240-32-8-8D",
+        "option": "TPDB 240-32-8 8D"
+      },
+      {
+        "id": 5009,
+        "sku": "TPD240B~249B-TPDB-245-32-5-5D",
+        "option": "TPDB 245-32-5 5D"
+      },
+      {
+        "id": 5010,
+        "sku": "TPD240B~249B-TPDB-240-32-5-5D",
+        "option": "TPDB 240-32-5 5D"
+      },
+      {
+        "id": 5011,
+        "sku": "TPD240B~249B-TPDB-245-32-3-3D",
+        "option": "TPDB 245-32-3 3D"
+      },
+      {
+        "id": 5012,
+        "sku": "TPD240B~249B-TPDB-240-32-3-3D",
+        "option": "TPDB 240-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4653,
+    "sku": "TPD250B~259B",
+    "name": "TPD250B~259B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5013,
+        "sku": "TPD250B~259B-TPDB-255-32-8-8D",
+        "option": "TPDB 255-32-8 8D"
+      },
+      {
+        "id": 5014,
+        "sku": "TPD250B~259B-TPDB-250-32-8-8D",
+        "option": "TPDB 250-32-8 8D"
+      },
+      {
+        "id": 5015,
+        "sku": "TPD250B~259B-TPDB-255-32-5-5D",
+        "option": "TPDB 255-32-5 5D"
+      },
+      {
+        "id": 5016,
+        "sku": "TPD250B~259B-TPDB-250-32-5-5D",
+        "option": "TPDB 250-32-5 5D"
+      },
+      {
+        "id": 5017,
+        "sku": "TPD250B~259B-TPDB-255-32-3-3D",
+        "option": "TPDB 255-32-3 3D"
+      },
+      {
+        "id": 5018,
+        "sku": "TPD250B~259B-TPDB-250-32-3-3D",
+        "option": "TPDB 250-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4657,
+    "sku": "TPD260B~269B",
+    "name": "TPD260B~269B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5019,
+        "sku": "TPD260B~269B-TPDB-260-32-8-8D",
+        "option": "TPDB 260-32-8 8D"
+      },
+      {
+        "id": 5020,
+        "sku": "TPD260B~269B-TPDB-260-32-5-5D",
+        "option": "TPDB 260-32-5 5D"
+      },
+      {
+        "id": 5021,
+        "sku": "TPD260B~269B-TPDB-260-32-3-3D",
+        "option": "TPDB 260-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4661,
+    "sku": "TPD270B~279B",
+    "name": "TPD270B~279B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5022,
+        "sku": "TPD270B~279B-TPDB-270-32-8-8D",
+        "option": "TPDB 270-32-8 8D"
+      },
+      {
+        "id": 5023,
+        "sku": "TPD270B~279B-TPDB-270-32-5-5D",
+        "option": "TPDB 270-32-5 5D"
+      },
+      {
+        "id": 5024,
+        "sku": "TPD270B~279B-TPDB-270-32-3-3D",
+        "option": "TPDB 270-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4665,
+    "sku": "TPD280B~289B",
+    "name": "TPD280B~289B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5025,
+        "sku": "TPD280B~289B-TPDB-280-32-8-8D",
+        "option": "TPDB 280-32-8 8D"
+      },
+      {
+        "id": 5026,
+        "sku": "TPD280B~289B-TPDB-280-32-5-5D",
+        "option": "TPDB 280-32-5 5D"
+      },
+      {
+        "id": 5027,
+        "sku": "TPD280B~289B-TPDB-280-32-3-3D",
+        "option": "TPDB 280-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4669,
+    "sku": "TPD290B~299B",
+    "name": "TPD290B~299B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5028,
+        "sku": "TPD290B~299B-TPDB-290-32-8-8D",
+        "option": "TPDB 290-32-8 8D"
+      },
+      {
+        "id": 5029,
+        "sku": "TPD290B~299B-TPDB-290-32-5-5D",
+        "option": "TPDB 290-32-5 5D"
+      },
+      {
+        "id": 5030,
+        "sku": "TPD290B~299B-TPDB-290-32-3-3D",
+        "option": "TPDB 290-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4673,
+    "sku": "TPD300B~309B",
+    "name": "TPD300B~309B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5031,
+        "sku": "TPD300B~309B-TPDB-300-32-8-8D",
+        "option": "TPDB 300-32-8 8D"
+      },
+      {
+        "id": 5032,
+        "sku": "TPD300B~309B-TPDB-300-32-5-5D",
+        "option": "TPDB 300-32-5 5D"
+      },
+      {
+        "id": 5033,
+        "sku": "TPD300B~309B-TPDB-300-32-3-3D",
+        "option": "TPDB 300-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4677,
+    "sku": "TPD310B~319B",
+    "name": "TPD310B~319B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5034,
+        "sku": "TPD310B~319B-TPDB-310-32-8-8D",
+        "option": "TPDB 310-32-8 8D"
+      },
+      {
+        "id": 5035,
+        "sku": "TPD310B~319B-TPDB-310-32-5-5D",
+        "option": "TPDB 310-32-5 5D"
+      },
+      {
+        "id": 5036,
+        "sku": "TPD310B~319B-TPDB-310-32-3-3D",
+        "option": "TPDB 310-32-3 3D"
+      }
+    ]
+  },
+  {
+    "id": 4681,
+    "sku": "TPD320B~329B",
+    "name": "TPD320B~329B Сверло со сменными пластинами",
+    "variations": [
+      {
+        "id": 5037,
+        "sku": "TPD320B~329B-TPDB-320-32-8-8D",
+        "option": "TPDB 320-32-8 8D"
+      },
+      {
+        "id": 5038,
+        "sku": "TPD320B~329B-TPDB-320-32-5-5D",
+        "option": "TPDB 320-32-5 5D"
+      },
+      {
+        "id": 5039,
+        "sku": "TPD320B~329B-TPDB-320-32-3-3D",
+        "option": "TPDB 320-32-3 3D"
+      }
+    ]
+  }
+]

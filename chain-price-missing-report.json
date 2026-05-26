@@ -1,0 +1,1166 @@
+{
+  "checked": 602,
+  "missingCount": 563,
+  "byFamily": {
+    "BT": {
+      "total": 238,
+      "products": 15,
+      "variations": 223,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "BT40.SF05.00001290",
+          "id": 3402,
+          "name": "BT40-SF05 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT40.SF04.00001289",
+          "id": 3400,
+          "name": "BT40-SF04 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT40.SF03.00001288",
+          "id": 3398,
+          "name": "BT40-SF03 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF20.00001286-1",
+          "id": 3396,
+          "name": "BT30-SF20 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF20.00001286",
+          "id": 3394,
+          "name": "BT30-SF20 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF18.00001285",
+          "id": 3392,
+          "name": "BT30-SF18 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF16.00001284",
+          "id": 3390,
+          "name": "BT30-SF16 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF14.00001283",
+          "id": 3388,
+          "name": "BT30-SF14 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF12.00001277",
+          "id": 3386,
+          "name": "BT30-SF12 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF10.00001278",
+          "id": 3384,
+          "name": "BT30-SF10 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF08.00001279",
+          "id": 3382,
+          "name": "BT30-SF08 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF06.00001280",
+          "id": 3380,
+          "name": "BT30-SF06 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF05.00001281",
+          "id": 3378,
+          "name": "BT30-SF05 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF04.00001282",
+          "id": 3376,
+          "name": "BT30-SF04 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "product",
+          "sku": "BT30.SF03.00001287",
+          "id": 2001,
+          "name": "BT30-SF03 Термозажимной патрон 4.5°"
+        },
+        {
+          "kind": "variation",
+          "sku": "BT50.ER50.00001494-3",
+          "id": 4053,
+          "parentSku": "",
+          "name": "BT50.ER50.00001494-3"
+        },
+        {
+          "kind": "variation",
+          "sku": "BT50.ER50.00001494-2",
+          "id": 4052,
+          "parentSku": "",
+          "name": "BT50.ER50.00001494-2"
+        },
+        {
+          "kind": "variation",
+          "sku": "BT50.ER50.00001494-1",
+          "id": 4051,
+          "parentSku": "",
+          "name": "BT50.ER50.00001494-1"
+        },
+        {
+          "kind": "variation",
+          "sku": "BT50.ER50.00001494",
+          "id": 4050,
+          "parentSku": "",
+          "name": "BT50.ER50.00001494"
+        },
+        {
+          "kind": "variation",
+          "sku": "BT50.ER40.00001489-4",
+          "id": 4047,
+          "parentSku": "",
+          "name": "BT50.ER40.00001489-4"
+        }
+      ]
+    },
+    "HLD": {
+      "total": 78,
+      "products": 39,
+      "variations": 39,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "HLD370-400-40A-10D-10",
+          "id": 4397,
+          "name": "HLD370-400-40A-10D-10 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD325-360-40A-10D-9",
+          "id": 4396,
+          "name": "HLD325-360-40A-10D-9 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD302-320-32A-10D-8",
+          "id": 4395,
+          "name": "HLD302-320-32A-10D-8 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD281-300-32A-10D-7",
+          "id": 4394,
+          "name": "HLD281-300-32A-10D-7 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD262-280-32A-10D-6",
+          "id": 4393,
+          "name": "HLD262-280-32A-10D-6 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD245-260-32A-10D-5",
+          "id": 4392,
+          "name": "HLD245-260-32A-10D-5 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD222-240-25A-10D-4",
+          "id": 4391,
+          "name": "HLD222-240-25A-10D-4 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD200-220-25A-10D-3",
+          "id": 4390,
+          "name": "HLD200-220-25A-10D-3 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD183-198-25A-10D-2",
+          "id": 4389,
+          "name": "HLD183-198-25A-10D-2 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD159-180-20A-10D-1",
+          "id": 4388,
+          "name": "HLD159-180-20A-10D-1 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD146-156-16A-10D-A",
+          "id": 4387,
+          "name": "HLD146-156-16A-10D-A Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD136-145-16A-10D-B",
+          "id": 4386,
+          "name": "HLD136-145-16A-10D-B Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD125-135-16A-10D-C",
+          "id": 4385,
+          "name": "HLD125-135-16A-10D-C Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD370-400-40A-7D-10",
+          "id": 4384,
+          "name": "HLD370-400-40A-7D-10 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD325-360-40A-7D-9",
+          "id": 4383,
+          "name": "HLD325-360-40A-7D-9 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD302-320-32A-7D-8",
+          "id": 4382,
+          "name": "HLD302-320-32A-7D-8 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD281-300-32A-7D-7",
+          "id": 4381,
+          "name": "HLD281-300-32A-7D-7 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD262-280-32A-7D-6",
+          "id": 4380,
+          "name": "HLD262-280-32A-7D-6 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD245-260-32A-7D-5",
+          "id": 4379,
+          "name": "HLD245-260-32A-7D-5 Корончатое сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLD222-240-25A-7D-4",
+          "id": 4378,
+          "name": "HLD222-240-25A-7D-4 Корончатое сверло"
+        }
+      ]
+    },
+    "OTHER": {
+      "total": 78,
+      "products": 0,
+      "variations": 78,
+      "sample": [
+        {
+          "kind": "variation",
+          "sku": "00001572-1573",
+          "id": 4331,
+          "parentSku": "",
+          "name": "00001572-1573"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001571-1572",
+          "id": 4330,
+          "parentSku": "",
+          "name": "00001571-1572"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001570-1571",
+          "id": 4329,
+          "parentSku": "",
+          "name": "00001570-1571"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001572",
+          "id": 4327,
+          "parentSku": "",
+          "name": "00001572"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001571",
+          "id": 4326,
+          "parentSku": "",
+          "name": "00001571"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001570",
+          "id": 4325,
+          "parentSku": "",
+          "name": "00001570"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001569",
+          "id": 4322,
+          "parentSku": "",
+          "name": "00001569"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001568",
+          "id": 4321,
+          "parentSku": "",
+          "name": "00001568"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001567",
+          "id": 4320,
+          "parentSku": "",
+          "name": "00001567"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001566",
+          "id": 4319,
+          "parentSku": "",
+          "name": "00001566"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001565",
+          "id": 4317,
+          "parentSku": "",
+          "name": "00001565"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001564",
+          "id": 4316,
+          "parentSku": "",
+          "name": "00001564"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001563",
+          "id": 4315,
+          "parentSku": "",
+          "name": "00001563"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001562",
+          "id": 4314,
+          "parentSku": "",
+          "name": "00001562"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001561",
+          "id": 4312,
+          "parentSku": "",
+          "name": "00001561"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001560",
+          "id": 4311,
+          "parentSku": "",
+          "name": "00001560"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001559",
+          "id": 4310,
+          "parentSku": "",
+          "name": "00001559"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001558",
+          "id": 4309,
+          "parentSku": "",
+          "name": "00001558"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001557",
+          "id": 4307,
+          "parentSku": "",
+          "name": "00001557"
+        },
+        {
+          "kind": "variation",
+          "sku": "00001556",
+          "id": 4304,
+          "parentSku": "",
+          "name": "00001556"
+        }
+      ]
+    },
+    "HLC": {
+      "total": 71,
+      "products": 0,
+      "variations": 71,
+      "sample": [
+        {
+          "kind": "variation",
+          "sku": "HLC70.0",
+          "id": 4483,
+          "parentSku": "HLC-DS63",
+          "name": "HLC70.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC69.0",
+          "id": 4482,
+          "parentSku": "HLC-DS63",
+          "name": "HLC69.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC68.0",
+          "id": 4481,
+          "parentSku": "HLC-DS63",
+          "name": "HLC68.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC67.0",
+          "id": 4480,
+          "parentSku": "HLC-DS63",
+          "name": "HLC67.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC66.0",
+          "id": 4479,
+          "parentSku": "HLC-DS63",
+          "name": "HLC66.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC65.0",
+          "id": 4478,
+          "parentSku": "HLC-DS63",
+          "name": "HLC65.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC64.0",
+          "id": 4477,
+          "parentSku": "HLC-DS63",
+          "name": "HLC64.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC63.0",
+          "id": 4475,
+          "parentSku": "HLC-DS56",
+          "name": "HLC63.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC62.0",
+          "id": 4474,
+          "parentSku": "HLC-DS56",
+          "name": "HLC62.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC61.0",
+          "id": 4473,
+          "parentSku": "HLC-DS56",
+          "name": "HLC61.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC60.0",
+          "id": 4472,
+          "parentSku": "HLC-DS56",
+          "name": "HLC60.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC59.0",
+          "id": 4471,
+          "parentSku": "HLC-DS56",
+          "name": "HLC59.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC58.0",
+          "id": 4470,
+          "parentSku": "HLC-DS56",
+          "name": "HLC58.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC57.0",
+          "id": 4469,
+          "parentSku": "HLC-DS56",
+          "name": "HLC57.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC56.0",
+          "id": 4468,
+          "parentSku": "HLC-DS56",
+          "name": "HLC56.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC55.5",
+          "id": 4466,
+          "parentSku": "HLC-DS50",
+          "name": "HLC55.5"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC55.0",
+          "id": 4465,
+          "parentSku": "HLC-DS50",
+          "name": "HLC55.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC54.5",
+          "id": 4464,
+          "parentSku": "HLC-DS50",
+          "name": "HLC54.5"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC54.0",
+          "id": 4463,
+          "parentSku": "HLC-DS50",
+          "name": "HLC54.0"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC53.5",
+          "id": 4462,
+          "parentSku": "HLC-DS50",
+          "name": "HLC53.5"
+        }
+      ]
+    },
+    "HLCDRILL": {
+      "total": 36,
+      "products": 4,
+      "variations": 32,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "HLC-DRILL-10xD",
+          "id": 4511,
+          "name": "HLC drill 10xD Сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DRILL-8xD",
+          "id": 4502,
+          "name": "HLC drill 8xD Сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DRILL-5xD",
+          "id": 4493,
+          "name": "HLC drill 5xD Сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DRILL-3xD",
+          "id": 4484,
+          "name": "HLC drill 3xD Сверло"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS63",
+          "id": 4519,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS63"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS56",
+          "id": 4518,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS56"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS50",
+          "id": 4517,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS50"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS45",
+          "id": 4516,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS45"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS40",
+          "id": 4515,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS40"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS36",
+          "id": 4514,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS36"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS32",
+          "id": 4513,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS32"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-10xD-DS28",
+          "id": 4512,
+          "parentSku": "HLC-DRILL-10xD",
+          "name": "HLC-DRILL-10xD-DS28"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS63",
+          "id": 4510,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS63"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS56",
+          "id": 4509,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS56"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS50",
+          "id": 4508,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS50"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS45",
+          "id": 4507,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS45"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS40",
+          "id": 4506,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS40"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS36",
+          "id": 4505,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS36"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS32",
+          "id": 4504,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS32"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLC-DRILL-8xD-DS28",
+          "id": 4503,
+          "parentSku": "HLC-DRILL-8xD",
+          "name": "HLC-DRILL-8xD-DS28"
+        }
+      ]
+    },
+    "HLDSPAREWRENCH": {
+      "total": 17,
+      "products": 1,
+      "variations": 16,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "HLD-SPARE-WRENCH",
+          "id": 4526,
+          "name": "HLD Запасной ключ"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-3MM-20",
+          "id": 4542,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-3MM-20"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-3MM-17",
+          "id": 4541,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-3MM-17"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-3MM-13",
+          "id": 4540,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-3MM-13"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-3MM-10",
+          "id": 4539,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-3MM-10"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2_5MM-18",
+          "id": 4538,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2_5MM-18"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2_5MM-15",
+          "id": 4537,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2_5MM-15"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2_5MM-12",
+          "id": 4536,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2_5MM-12"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2_5MM-9",
+          "id": 4535,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2_5MM-9"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2MM-16",
+          "id": 4534,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2MM-16"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2MM-14",
+          "id": 4533,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2MM-14"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2MM-10",
+          "id": 4532,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2MM-10"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-2MM-8",
+          "id": 4531,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-2MM-8"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-1_5MM-14",
+          "id": 4530,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-1_5MM-14"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-1_5MM-12",
+          "id": 4529,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-1_5MM-12"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-1_5MM-9",
+          "id": 4528,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-1_5MM-9"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-1_5MM-7",
+          "id": 4527,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-1_5MM-7"
+        }
+      ]
+    },
+    "TE": {
+      "total": 17,
+      "products": 2,
+      "variations": 15,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "TE16.5-20-2D-C25",
+          "id": 4188,
+          "name": "TE 16.5-20 Dx2 Быстросменное сверло"
+        },
+        {
+          "kind": "product",
+          "sku": "TE13-16-2D-C20",
+          "id": 4180,
+          "name": "TE 13-16 Dx2 Быстросменное сверло"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE20-2D-C25",
+          "id": 4196,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE20-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE19.5-2D-C25",
+          "id": 4195,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE19.5-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE19-2D-C25",
+          "id": 4194,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE19-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE18.5-2D-C25",
+          "id": 4193,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE18.5-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE18-2D-C25",
+          "id": 4192,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE18-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE17.5-2D-C25",
+          "id": 4191,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE17.5-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE17-2D-C25",
+          "id": 4190,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE17-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE16.5-2D-C25",
+          "id": 4189,
+          "parentSku": "TE16.5-20-2D-C25",
+          "name": "TE16.5-2D-C25"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE16-2D-C20",
+          "id": 4187,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE16-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE15.5-2D-C20",
+          "id": 4186,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE15.5-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE15-2D-C20",
+          "id": 4185,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE15-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE14.5-2D-C20",
+          "id": 4184,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE14.5-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE14-2D-C20",
+          "id": 4183,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE14-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE13.5-2D-C20",
+          "id": 4182,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE13.5-2D-C20"
+        },
+        {
+          "kind": "variation",
+          "sku": "TE13-2D-C20",
+          "id": 4181,
+          "parentSku": "TE13-16-2D-C20",
+          "name": "TE13-2D-C20"
+        }
+      ]
+    },
+    "HLDSCREWCR": {
+      "total": 13,
+      "products": 0,
+      "variations": 13,
+      "sample": [
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR6060-10",
+          "id": 4565,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR6060-10"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR6060-9",
+          "id": 4564,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR6060-9"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR5060-8",
+          "id": 4563,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR5060-8"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR5060-7",
+          "id": 4562,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR5060-7"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR4050-6",
+          "id": 4561,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR4050-6"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR4050-5",
+          "id": 4560,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR4050-5"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR3040-4",
+          "id": 4559,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR3040-4"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR3040-3",
+          "id": 4558,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR3040-3"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR3040-2",
+          "id": 4557,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR3040-2"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR2535-1",
+          "id": 4556,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR2535-1"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR2530-A",
+          "id": 4555,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR2530-A"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR2530-B",
+          "id": 4554,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR2530-B"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SCREW-CR2530-C",
+          "id": 4553,
+          "parentSku": "HLD-SPECIAL-SCREWS",
+          "name": "HLD-SCREW-CR2530-C"
+        }
+      ]
+    },
+    "HLCDS": {
+      "total": 8,
+      "products": 8,
+      "variations": 0,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "HLC-DS63",
+          "id": 4476,
+          "name": "HLC DS63 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS56",
+          "id": 4467,
+          "name": "HLC DS56 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS50",
+          "id": 4454,
+          "name": "HLC DS50 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS45",
+          "id": 4443,
+          "name": "HLC DS45 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS40",
+          "id": 4425,
+          "name": "HLC DS40 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS36",
+          "id": 4416,
+          "name": "HLC DS36 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS32",
+          "id": 4407,
+          "name": "HLC DS32 Сверло со сменными пластинами"
+        },
+        {
+          "kind": "product",
+          "sku": "HLC-DS28",
+          "id": 4398,
+          "name": "HLC DS28 Сверло со сменными пластинами"
+        }
+      ]
+    },
+    "HLDSPAREWRENCHT": {
+      "total": 6,
+      "products": 0,
+      "variations": 6,
+      "sample": [
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T6-11",
+          "id": 4548,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T6-11"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T6-7",
+          "id": 4547,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T6-7"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T6-6",
+          "id": 4546,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T6-6"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T5-11",
+          "id": 4545,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T5-11"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T5-7",
+          "id": 4544,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T5-7"
+        },
+        {
+          "kind": "variation",
+          "sku": "HLD-SPARE-WRENCH-T5-6",
+          "id": 4543,
+          "parentSku": "HLD-SPARE-WRENCH",
+          "name": "HLD-SPARE-WRENCH-T5-6"
+        }
+      ]
+    },
+    "HLDSPECIALSCREWS": {
+      "total": 1,
+      "products": 1,
+      "variations": 0,
+      "sample": [
+        {
+          "kind": "product",
+          "sku": "HLD-SPECIAL-SCREWS",
+          "id": 4552,
+          "name": "HLD Специальные винты с двойной резьбой"
+        }
+      ]
+    }
+  }
+}

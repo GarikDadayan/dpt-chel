@@ -1,0 +1,72 @@
+{
+  "apply": true,
+  "updatedCatalogProducts": [
+    {
+      "id": 6919,
+      "sku": "TPD-PLATES",
+      "name": "TPD Сменные пластины для корпусов TPDB",
+      "addedCategoryIds": [
+        27,
+        48
+      ],
+      "catalog_visibility": "visible"
+    },
+    {
+      "id": 6943,
+      "sku": "HLD-PLATES",
+      "name": "HLD Сменные корончатые пластины",
+      "addedCategoryIds": [
+        27,
+        44
+      ],
+      "catalog_visibility": "visible"
+    },
+    {
+      "id": 7033,
+      "sku": "TE-PLATES",
+      "name": "TE Сменные пластины XOMT/SPMT",
+      "addedCategoryIds": [
+        27,
+        44
+      ],
+      "catalog_visibility": "visible"
+    }
+  ],
+  "upsertedComponents": [
+    {
+      "id": 6919,
+      "sku": "TPD-PLATES",
+      "name": "TPD Сменные пластины для корпусов TPDB",
+      "action": "updated",
+      "variations": 23
+    },
+    {
+      "id": 6943,
+      "sku": "HLD-PLATES",
+      "name": "HLD Сменные корончатые пластины",
+      "action": "updated",
+      "variations": 89
+    },
+    {
+      "id": 7033,
+      "sku": "TE-PLATES",
+      "name": "TE Сменные пластины XOMT/SPMT",
+      "action": "updated",
+      "variations": 18
+    },
+    {
+      "id": 7052,
+      "sku": "HLC-PLATES",
+      "name": "HLC Сменные пластины",
+      "action": "updated",
+      "variations": 6
+    },
+    {
+      "id": 7059,
+      "sku": "DRILL-SCREWS-TOOLS",
+      "name": "Комплектующие для сверл: винты и ключи",
+      "action": "updated",
+      "variations": 26
+    }
+  ]
+}

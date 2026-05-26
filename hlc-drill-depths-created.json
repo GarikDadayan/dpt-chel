@@ -1,0 +1,162 @@
+[
+  {
+    "id": 4484,
+    "sku": "HLC-DRILL-3xD",
+    "name": "HLC drill 3xD Сверло",
+    "permalink": "https://dpt-chel.ru/product/hlc-drill-3xd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%be/",
+    "variations": [
+      {
+        "id": 4485,
+        "sku": "HLC-DRILL-3xD-DS28"
+      },
+      {
+        "id": 4486,
+        "sku": "HLC-DRILL-3xD-DS32"
+      },
+      {
+        "id": 4487,
+        "sku": "HLC-DRILL-3xD-DS36"
+      },
+      {
+        "id": 4488,
+        "sku": "HLC-DRILL-3xD-DS40"
+      },
+      {
+        "id": 4489,
+        "sku": "HLC-DRILL-3xD-DS45"
+      },
+      {
+        "id": 4490,
+        "sku": "HLC-DRILL-3xD-DS50"
+      },
+      {
+        "id": 4491,
+        "sku": "HLC-DRILL-3xD-DS56"
+      },
+      {
+        "id": 4492,
+        "sku": "HLC-DRILL-3xD-DS63"
+      }
+    ]
+  },
+  {
+    "id": 4493,
+    "sku": "HLC-DRILL-5xD",
+    "name": "HLC drill 5xD Сверло",
+    "permalink": "https://dpt-chel.ru/product/hlc-drill-5xd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%be/",
+    "variations": [
+      {
+        "id": 4494,
+        "sku": "HLC-DRILL-5xD-DS28"
+      },
+      {
+        "id": 4495,
+        "sku": "HLC-DRILL-5xD-DS32"
+      },
+      {
+        "id": 4496,
+        "sku": "HLC-DRILL-5xD-DS36"
+      },
+      {
+        "id": 4497,
+        "sku": "HLC-DRILL-5xD-DS40"
+      },
+      {
+        "id": 4498,
+        "sku": "HLC-DRILL-5xD-DS45"
+      },
+      {
+        "id": 4499,
+        "sku": "HLC-DRILL-5xD-DS50"
+      },
+      {
+        "id": 4500,
+        "sku": "HLC-DRILL-5xD-DS56"
+      },
+      {
+        "id": 4501,
+        "sku": "HLC-DRILL-5xD-DS63"
+      }
+    ]
+  },
+  {
+    "id": 4502,
+    "sku": "HLC-DRILL-8xD",
+    "name": "HLC drill 8xD Сверло",
+    "permalink": "https://dpt-chel.ru/product/hlc-drill-8xd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%be/",
+    "variations": [
+      {
+        "id": 4503,
+        "sku": "HLC-DRILL-8xD-DS28"
+      },
+      {
+        "id": 4504,
+        "sku": "HLC-DRILL-8xD-DS32"
+      },
+      {
+        "id": 4505,
+        "sku": "HLC-DRILL-8xD-DS36"
+      },
+      {
+        "id": 4506,
+        "sku": "HLC-DRILL-8xD-DS40"
+      },
+      {
+        "id": 4507,
+        "sku": "HLC-DRILL-8xD-DS45"
+      },
+      {
+        "id": 4508,
+        "sku": "HLC-DRILL-8xD-DS50"
+      },
+      {
+        "id": 4509,
+        "sku": "HLC-DRILL-8xD-DS56"
+      },
+      {
+        "id": 4510,
+        "sku": "HLC-DRILL-8xD-DS63"
+      }
+    ]
+  },
+  {
+    "id": 4511,
+    "sku": "HLC-DRILL-10xD",
+    "name": "HLC drill 10xD Сверло",
+    "permalink": "https://dpt-chel.ru/product/hlc-drill-10xd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%be/",
+    "variations": [
+      {
+        "id": 4512,
+        "sku": "HLC-DRILL-10xD-DS28"
+      },
+      {
+        "id": 4513,
+        "sku": "HLC-DRILL-10xD-DS32"
+      },
+      {
+        "id": 4514,
+        "sku": "HLC-DRILL-10xD-DS36"
+      },
+      {
+        "id": 4515,
+        "sku": "HLC-DRILL-10xD-DS40"
+      },
+      {
+        "id": 4516,
+        "sku": "HLC-DRILL-10xD-DS45"
+      },
+      {
+        "id": 4517,
+        "sku": "HLC-DRILL-10xD-DS50"
+      },
+      {
+        "id": 4518,
+        "sku": "HLC-DRILL-10xD-DS56"
+      },
+      {
+        "id": 4519,
+        "sku": "HLC-DRILL-10xD-DS63"
+      }
+    ]
+  }
+]

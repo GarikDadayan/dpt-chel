@@ -1,0 +1,27 @@
+{
+  "apply": true,
+  "templateId": 8340,
+  "report": [
+    {
+      "action": "updated",
+      "id": 8071,
+      "name": "SPMG Сменные пластины",
+      "variations": 8,
+      "images": 0
+    },
+    {
+      "action": "updated",
+      "id": 8080,
+      "name": "SP8.5-10.0-C20-SP03 — Корпуса сверл со сменными пластинами",
+      "variations": 8,
+      "images": 3
+    },
+    {
+      "action": "updated",
+      "id": 8089,
+      "name": "SP10.0-12.0-C20-SP04 — Корпуса сверл со сменными пластинами",
+      "variations": 40,
+      "images": 3
+    }
+  ]
+}

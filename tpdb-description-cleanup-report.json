@@ -1,0 +1,296 @@
+{
+  "apply": true,
+  "checkedProducts": 29,
+  "report": [
+    {
+      "id": 3989,
+      "sku": "",
+      "name": "TPDB-16-3 Корончатое сверло",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 10,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 3990,
+      "sku": "",
+      "name": "TPDB-20-3 Корончатое сверло",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 3991,
+      "sku": "",
+      "name": "TPDB-25-3 Корончатое сверло",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 3992,
+      "sku": "",
+      "name": "TPDB240-320-32-3 Корпус сверла 3D",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 11,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4593,
+      "sku": "TPD100B~109B",
+      "name": "TPDB 100-16-3 / TPDB 105-16-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4597,
+      "sku": "TPD110B~119B",
+      "name": "TPDB 110-16-3 / TPDB 115-16-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4601,
+      "sku": "TPD120B~129B",
+      "name": "TPDB 120-16-3 / TPDB 125-16-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4605,
+      "sku": "TPD130B~139B",
+      "name": "TPDB 130-16-3 / TPDB 135-16-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4609,
+      "sku": "TPD140B~149B",
+      "name": "TPDB 140-16-3 / TPDB 145-16-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4613,
+      "sku": "TPD150B~159B",
+      "name": "TPDB 150-20-3 / TPDB 155-20-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4617,
+      "sku": "TPD160B~169B",
+      "name": "TPDB 160-20-3 / TPDB 165-20-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4621,
+      "sku": "TPD170B~179B",
+      "name": "TPDB 170-20-3 / TPDB 175-20-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4625,
+      "sku": "TPD180B~189B",
+      "name": "TPDB 180-25-3 / TPDB 185-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4629,
+      "sku": "TPD190B~199B",
+      "name": "TPDB 190-25-3 / TPDB 195-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4633,
+      "sku": "TPD200B~209B",
+      "name": "TPDB 200-25-3 / TPDB 205-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4637,
+      "sku": "TPD210B~219B",
+      "name": "TPDB 210-25-3 / TPDB 215-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4641,
+      "sku": "TPD220B~229B",
+      "name": "TPDB 220-25-3 / TPDB 225-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4645,
+      "sku": "TPD230B~239B",
+      "name": "TPDB 230-25-3 / TPDB 235-25-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4649,
+      "sku": "TPD240B~249B",
+      "name": "TPDB 240-32-3 / TPDB 245-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4653,
+      "sku": "TPD250B~259B",
+      "name": "TPDB 250-32-3 / TPDB 255-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 12,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4657,
+      "sku": "TPD260B~269B",
+      "name": "TPDB 260-32-3 / TPDB 260-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4661,
+      "sku": "TPD270B~279B",
+      "name": "TPDB 270-32-3 / TPDB 270-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4665,
+      "sku": "TPD280B~289B",
+      "name": "TPDB 280-32-3 / TPDB 280-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4669,
+      "sku": "TPD290B~299B",
+      "name": "TPDB 290-32-3 / TPDB 290-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4673,
+      "sku": "TPD300B~309B",
+      "name": "TPDB 300-32-8 / TPDB 300-32-3 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4677,
+      "sku": "TPD310B~319B",
+      "name": "TPDB320-32 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 4681,
+      "sku": "TPD320B~329B",
+      "name": "TPDB 320-32-3 / TPDB 320-32-8 Корпус сверла",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 6,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 7241,
+      "sku": "WC-DX2-TEMPLATE",
+      "name": "WC14.0-19.5-2D-C25 — Корпуса сверл со сменными пластинами",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 0,
+      "variationsStillBad": 0
+    },
+    {
+      "id": 7261,
+      "sku": "WC-DX2-TEMPLATE-1",
+      "name": "WC20.0-23.5-2D-C25 — Корпуса сверл со сменными пластинами",
+      "productChanged": true,
+      "productStillBad": false,
+      "remainingText": "",
+      "variationsChanged": 0,
+      "variationsStillBad": 0
+    }
+  ]
+}

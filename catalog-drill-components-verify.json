@@ -1,0 +1,148 @@
+[
+  {
+    "sku": "TPD-PLATES",
+    "found": true,
+    "id": 6919,
+    "name": "TPD Сменные пластины для корпусов TPDB",
+    "catalog_visibility": "visible",
+    "categories": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл"
+      },
+      {
+        "id": 16,
+        "name": "Твердосплавные пластины"
+      }
+    ],
+    "variations": 23,
+    "firstVariation": {
+      "sku": "TPD-PLATES-001-TPD100B109B",
+      "price": "1111",
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Пластина",
+          "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0",
+          "option": "TPD100B~109B"
+        }
+      ]
+    }
+  },
+  {
+    "sku": "HLD-PLATES",
+    "found": true,
+    "id": 6943,
+    "name": "HLD Сменные корончатые пластины",
+    "catalog_visibility": "visible",
+    "categories": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл"
+      },
+      {
+        "id": 16,
+        "name": "Твердосплавные пластины"
+      }
+    ],
+    "variations": 89,
+    "firstVariation": {
+      "sku": "HLD-PLATES-001-HLD1250",
+      "price": "1111",
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Пластина",
+          "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0",
+          "option": "HLD12,50"
+        }
+      ]
+    }
+  },
+  {
+    "sku": "TE-PLATES",
+    "found": true,
+    "id": 7033,
+    "name": "TE Сменные пластины XOMT/SPMT",
+    "catalog_visibility": "visible",
+    "categories": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл"
+      },
+      {
+        "id": 16,
+        "name": "Твердосплавные пластины"
+      }
+    ],
+    "variations": 18,
+    "firstVariation": {
+      "sku": "TE-PLATES-001-XOMT040204PD",
+      "price": "1111",
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Пластина",
+          "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0",
+          "option": "XOMT040204 PD"
+        }
+      ]
+    }
+  },
+  {
+    "sku": "HLC-PLATES",
+    "found": true,
+    "id": 7052,
+    "name": "HLC Сменные пластины",
+    "catalog_visibility": "visible",
+    "categories": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл"
+      },
+      {
+        "id": 16,
+        "name": "Твердосплавные пластины"
+      }
+    ],
+    "variations": 6,
+    "firstVariation": {
+      "sku": "HLC-PLATES-001-880040305HP",
+      "price": "1111",
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Пластина",
+          "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0",
+          "option": "880-040305-H-P"
+        }
+      ]
+    }
+  },
+  {
+    "sku": "DRILL-SCREWS-TOOLS",
+    "found": true,
+    "id": 7059,
+    "name": "Комплектующие для сверл: винты и ключи",
+    "catalog_visibility": "visible",
+    "categories": [
+      {
+        "id": 30,
+        "name": "Специальный инструмент"
+      }
+    ],
+    "variations": 26,
+    "firstVariation": {
+      "sku": "DRILL-SCREWS-TOOLS-001-FTNB0209",
+      "price": "1111",
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Комплектующая",
+          "slug": "%d0%ba%d0%be%d0%bc%d0%bf%d0%bb%d0%b5%d0%ba%d1%82%d1%83%d1%8e%d1%89%d0%b0%d1%8f",
+          "option": "FTNB0209"
+        }
+      ]
+    }
+  }
+]

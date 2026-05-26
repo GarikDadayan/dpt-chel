@@ -1,0 +1,41 @@
+{
+  "apply": true,
+  "templateId": 8340,
+  "report": [
+    {
+      "action": "created",
+      "id": 8380,
+      "name": "SP16.5-22.0-3D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 24,
+      "images": 3
+    },
+    {
+      "action": "created",
+      "id": 8405,
+      "name": "SP22.5-27.5-3D — Корпуса сверл со сменными пластинами",
+      "variations": 22,
+      "images": 3
+    },
+    {
+      "action": "created",
+      "id": 8428,
+      "name": "SP28.0-33.5-3D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 24,
+      "images": 3
+    },
+    {
+      "action": "created",
+      "id": 8453,
+      "name": "SP34.0-41.0-3D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 30,
+      "images": 3
+    },
+    {
+      "action": "created",
+      "id": 8484,
+      "name": "SP42.0-50.0-3D-C40 — Корпуса сверл со сменными пластинами",
+      "variations": 34,
+      "images": 3
+    }
+  ]
+}

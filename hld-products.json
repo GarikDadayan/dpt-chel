@@ -1,0 +1,2279 @@
+{
+  "products": [
+    {
+      "product": {
+        "name": "HLD125-135-16A-C Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD125-135-16A-C",
+        "regular_price": "1680",
+        "description": "<p>HLD125-135-16A-C Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD125-135-16A-C</td></tr><tr><td>Диапазон Insert</td><td>12.5-13.5 мм</td></tr><tr><td>Хвостовик d</td><td>16 мм</td></tr><tr><td>Interface</td><td>C</td></tr><tr><td>Совместимые пластины</td><td>HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD1250</td><td>12.50 мм</td></tr><tr><td>HLD1270</td><td>12.70 мм</td></tr><tr><td>HLD1300</td><td>13.00 мм</td></tr><tr><td>HLD1310</td><td>13.10 мм</td></tr><tr><td>HLD1349</td><td>13.49 мм</td></tr><tr><td>HLD1350</td><td>13.50 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD125-135-16A-C Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD125-135-16A-C"
+          },
+          {
+            "key": "insert_range",
+            "value": "12.5~13.5"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350"
+          },
+          {
+            "key": "shank_d",
+            "value": "16"
+          },
+          {
+            "key": "interface",
+            "value": "C"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD125-135-16A-1.5D-C",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD125-135-16A-1.5D-C; Depth: 1.5D; Insert: 12.5~13.5; d: 16; Interface: C; Compatible inserts: HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD125-135-16A-1.5D-C"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD125-135-16A-C"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "12.5~13.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "C"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD125-135-16A-3D-C",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD125-135-16A-3D-C; Depth: 3D; Insert: 12.5~13.5; d: 16; Interface: C; Compatible inserts: HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD125-135-16A-3D-C"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD125-135-16A-C"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "12.5~13.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "C"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD125-135-16A-5D-C",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD125-135-16A-5D-C; Depth: 5D; Insert: 12.5~13.5; d: 16; Interface: C; Compatible inserts: HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD125-135-16A-5D-C"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD125-135-16A-C"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "12.5~13.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1250, HLD1270, HLD1300, HLD1310, HLD1349, HLD1350"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD136-145-16A-B Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD136-145-16A-B",
+        "regular_price": "1680",
+        "description": "<p>HLD136-145-16A-B Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD136-145-16A-B</td></tr><tr><td>Диапазон Insert</td><td>13.6-14.5 мм</td></tr><tr><td>Хвостовик d</td><td>16 мм</td></tr><tr><td>Interface</td><td>B</td></tr><tr><td>Совместимые пластины</td><td>HLD1389, HLD1400, HLD1429, HLD1450</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD1389</td><td>13.89 мм</td></tr><tr><td>HLD1400</td><td>14.00 мм</td></tr><tr><td>HLD1429</td><td>14.29 мм</td></tr><tr><td>HLD1450</td><td>14.50 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD136-145-16A-B Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD136-145-16A-B"
+          },
+          {
+            "key": "insert_range",
+            "value": "13.6~14.5"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD1389, HLD1400, HLD1429, HLD1450"
+          },
+          {
+            "key": "shank_d",
+            "value": "16"
+          },
+          {
+            "key": "interface",
+            "value": "B"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD136-145-16A-1.5D-B",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD136-145-16A-1.5D-B; Depth: 1.5D; Insert: 13.6~14.5; d: 16; Interface: B; Compatible inserts: HLD1389, HLD1400, HLD1429, HLD1450",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD136-145-16A-1.5D-B"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD136-145-16A-B"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "13.6~14.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1389, HLD1400, HLD1429, HLD1450"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD136-145-16A-3D-B",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD136-145-16A-3D-B; Depth: 3D; Insert: 13.6~14.5; d: 16; Interface: B; Compatible inserts: HLD1389, HLD1400, HLD1429, HLD1450",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD136-145-16A-3D-B"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD136-145-16A-B"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "13.6~14.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1389, HLD1400, HLD1429, HLD1450"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "B"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD136-145-16A-5D-B",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD136-145-16A-5D-B; Depth: 5D; Insert: 13.6~14.5; d: 16; Interface: B; Compatible inserts: HLD1389, HLD1400, HLD1429, HLD1450",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD136-145-16A-5D-B"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD136-145-16A-B"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "13.6~14.5"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1389, HLD1400, HLD1429, HLD1450"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD146-156-16A-A Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD146-156-16A-A",
+        "regular_price": "1680",
+        "description": "<p>HLD146-156-16A-A Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD146-156-16A-A</td></tr><tr><td>Диапазон Insert</td><td>14.6-15.6 мм</td></tr><tr><td>Хвостовик d</td><td>16 мм</td></tr><tr><td>Interface</td><td>A</td></tr><tr><td>Совместимые пластины</td><td>HLD1468, HLD1500, HLD1508, HLD1548, HLD1550</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD1468</td><td>14.68 мм</td></tr><tr><td>HLD1500</td><td>15.00 мм</td></tr><tr><td>HLD1508</td><td>15.08 мм</td></tr><tr><td>HLD1548</td><td>15.48 мм</td></tr><tr><td>HLD1550</td><td>15.50 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD146-156-16A-A Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD146-156-16A-A"
+          },
+          {
+            "key": "insert_range",
+            "value": "14.6~15.6"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD1468, HLD1500, HLD1508, HLD1548, HLD1550"
+          },
+          {
+            "key": "shank_d",
+            "value": "16"
+          },
+          {
+            "key": "interface",
+            "value": "A"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD146-156-16A-1.5D-A",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD146-156-16A-1.5D-A; Depth: 1.5D; Insert: 14.6~15.6; d: 16; Interface: A; Compatible inserts: HLD1468, HLD1500, HLD1508, HLD1548, HLD1550",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD146-156-16A-1.5D-A"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD146-156-16A-A"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "14.6~15.6"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1468, HLD1500, HLD1508, HLD1548, HLD1550"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD146-156-16A-3D-A",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD146-156-16A-3D-A; Depth: 3D; Insert: 14.6~15.6; d: 16; Interface: A; Compatible inserts: HLD1468, HLD1500, HLD1508, HLD1548, HLD1550",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD146-156-16A-3D-A"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD146-156-16A-A"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "14.6~15.6"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1468, HLD1500, HLD1508, HLD1548, HLD1550"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD146-156-16A-5D-A",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD146-156-16A-5D-A; Depth: 5D; Insert: 14.6~15.6; d: 16; Interface: A; Compatible inserts: HLD1468, HLD1500, HLD1508, HLD1548, HLD1550",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD146-156-16A-5D-A"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD146-156-16A-A"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "14.6~15.6"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1468, HLD1500, HLD1508, HLD1548, HLD1550"
+            },
+            {
+              "key": "shank_d",
+              "value": "16"
+            },
+            {
+              "key": "interface",
+              "value": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD159-180-20A-1 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD159-180-20A-1",
+        "regular_price": "1680",
+        "description": "<p>HLD159-180-20A-1 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD159-180-20A-1</td></tr><tr><td>Диапазон Insert</td><td>15.9-18 мм</td></tr><tr><td>Хвостовик d</td><td>20 мм</td></tr><tr><td>Interface</td><td>1</td></tr><tr><td>Совместимые пластины</td><td>HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD1600</td><td>16.00 мм</td></tr><tr><td>HLD1627</td><td>16.27 мм</td></tr><tr><td>HLD1650</td><td>16.50 мм</td></tr><tr><td>HLD1667</td><td>16.67 мм</td></tr><tr><td>HLD1700</td><td>17.00 мм</td></tr><tr><td>HLD1707</td><td>17.07 мм</td></tr><tr><td>HLD1746</td><td>17.46 мм</td></tr><tr><td>HLD1750</td><td>17.50 мм</td></tr><tr><td>HLD1786</td><td>17.86 мм</td></tr><tr><td>HLD1800</td><td>18.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD159-180-20A-1 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD159-180-20A-1"
+          },
+          {
+            "key": "insert_range",
+            "value": "15.9~18.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800"
+          },
+          {
+            "key": "shank_d",
+            "value": "20"
+          },
+          {
+            "key": "interface",
+            "value": "1"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD159-180-20A-1.5D-1",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD159-180-20A-1.5D-1; Depth: 1.5D; Insert: 15.9~18.0; d: 20; Interface: 1; Compatible inserts: HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD159-180-20A-1.5D-1"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD159-180-20A-1"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "15.9~18.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800"
+            },
+            {
+              "key": "shank_d",
+              "value": "20"
+            },
+            {
+              "key": "interface",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD159-180-20A-3D-1",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD159-180-20A-3D-1; Depth: 3D; Insert: 15.9~18.0; d: 20; Interface: 1; Compatible inserts: HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD159-180-20A-3D-1"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD159-180-20A-1"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "15.9~18.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800"
+            },
+            {
+              "key": "shank_d",
+              "value": "20"
+            },
+            {
+              "key": "interface",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD159-180-20A-5D-1",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD159-180-20A-5D-1; Depth: 5D; Insert: 15.9~18.0; d: 20; Interface: 1; Compatible inserts: HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD159-180-20A-5D-1"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD159-180-20A-1"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "15.9~18.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1600, HLD1627, HLD1650, HLD1667, HLD1700, HLD1707, HLD1746, HLD1750, HLD1786, HLD1800"
+            },
+            {
+              "key": "shank_d",
+              "value": "20"
+            },
+            {
+              "key": "interface",
+              "value": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD183-198-25A-2 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD183-198-25A-2",
+        "regular_price": "1680",
+        "description": "<p>HLD183-198-25A-2 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD183-198-25A-2</td></tr><tr><td>Диапазон Insert</td><td>18.3-19.8 мм</td></tr><tr><td>Хвостовик d</td><td>25 мм</td></tr><tr><td>Interface</td><td>2</td></tr><tr><td>Совместимые пластины</td><td>HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD1850</td><td>18.50 мм</td></tr><tr><td>HLD1865</td><td>18.65 мм</td></tr><tr><td>HLD1900</td><td>19.00 мм</td></tr><tr><td>HLD1905</td><td>19.05 мм</td></tr><tr><td>HLD1945</td><td>19.45 мм</td></tr><tr><td>HLD1950</td><td>19.50 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD183-198-25A-2 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD183-198-25A-2"
+          },
+          {
+            "key": "insert_range",
+            "value": "18.3~19.8"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950"
+          },
+          {
+            "key": "shank_d",
+            "value": "25"
+          },
+          {
+            "key": "interface",
+            "value": "2"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD183-198-25A-1.5D-2",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD183-198-25A-1.5D-2; Depth: 1.5D; Insert: 18.3~19.8; d: 25; Interface: 2; Compatible inserts: HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD183-198-25A-1.5D-2"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD183-198-25A-2"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "18.3~19.8"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD183-198-25A-3D-2",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD183-198-25A-3D-2; Depth: 3D; Insert: 18.3~19.8; d: 25; Interface: 2; Compatible inserts: HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD183-198-25A-3D-2"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD183-198-25A-2"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "18.3~19.8"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD183-198-25A-5D-2",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD183-198-25A-5D-2; Depth: 5D; Insert: 18.3~19.8; d: 25; Interface: 2; Compatible inserts: HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD183-198-25A-5D-2"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD183-198-25A-2"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "18.3~19.8"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD1850, HLD1865, HLD1900, HLD1905, HLD1945, HLD1950"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD200-220-25A-3 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD200-220-25A-3",
+        "regular_price": "1680",
+        "description": "<p>HLD200-220-25A-3 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD200-220-25A-3</td></tr><tr><td>Диапазон Insert</td><td>20-22 мм</td></tr><tr><td>Хвостовик d</td><td>25 мм</td></tr><tr><td>Interface</td><td>3</td></tr><tr><td>Совместимые пластины</td><td>HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD2000</td><td>20.00 мм</td></tr><tr><td>HLD2024</td><td>20.24 мм</td></tr><tr><td>HLD2050</td><td>20.50 мм</td></tr><tr><td>HLD2064</td><td>20.64 мм</td></tr><tr><td>HLD2100</td><td>21.00 мм</td></tr><tr><td>HLD2143</td><td>21.43 мм</td></tr><tr><td>HLD2183</td><td>21.83 мм</td></tr><tr><td>HLD2200</td><td>22.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD200-220-25A-3 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD200-220-25A-3"
+          },
+          {
+            "key": "insert_range",
+            "value": "20.0~22.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200"
+          },
+          {
+            "key": "shank_d",
+            "value": "25"
+          },
+          {
+            "key": "interface",
+            "value": "3"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD200-220-25A-1.5D-3",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD200-220-25A-1.5D-3; Depth: 1.5D; Insert: 20.0~22.0; d: 25; Interface: 3; Compatible inserts: HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD200-220-25A-1.5D-3"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD200-220-25A-3"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "20.0~22.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD200-220-25A-3D-3",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD200-220-25A-3D-3; Depth: 3D; Insert: 20.0~22.0; d: 25; Interface: 3; Compatible inserts: HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD200-220-25A-3D-3"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD200-220-25A-3"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "20.0~22.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD200-220-25A-5D-3",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD200-220-25A-5D-3; Depth: 5D; Insert: 20.0~22.0; d: 25; Interface: 3; Compatible inserts: HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD200-220-25A-5D-3"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD200-220-25A-3"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "20.0~22.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2000, HLD2024, HLD2050, HLD2064, HLD2100, HLD2143, HLD2183, HLD2200"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD222-240-25A-4 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD222-240-25A-4",
+        "regular_price": "1680",
+        "description": "<p>HLD222-240-25A-4 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD222-240-25A-4</td></tr><tr><td>Диапазон Insert</td><td>22.2-24 мм</td></tr><tr><td>Хвостовик d</td><td>25 мм</td></tr><tr><td>Interface</td><td>4</td></tr><tr><td>Совместимые пластины</td><td>HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD2223</td><td>22.23 мм</td></tr><tr><td>HLD2262</td><td>22.62 мм</td></tr><tr><td>HLD2300</td><td>23.00 мм</td></tr><tr><td>HLD2302</td><td>23.02 мм</td></tr><tr><td>HLD2342</td><td>23.42 мм</td></tr><tr><td>HLD2381</td><td>23.81 мм</td></tr><tr><td>HLD2400</td><td>24.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD222-240-25A-4 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD222-240-25A-4"
+          },
+          {
+            "key": "insert_range",
+            "value": "22.2~24.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400"
+          },
+          {
+            "key": "shank_d",
+            "value": "25"
+          },
+          {
+            "key": "interface",
+            "value": "4"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD222-240-25A-1.5D-4",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD222-240-25A-1.5D-4; Depth: 1.5D; Insert: 22.2~24.0; d: 25; Interface: 4; Compatible inserts: HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD222-240-25A-1.5D-4"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD222-240-25A-4"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "22.2~24.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD222-240-25A-3D-4",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD222-240-25A-3D-4; Depth: 3D; Insert: 22.2~24.0; d: 25; Interface: 4; Compatible inserts: HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD222-240-25A-3D-4"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD222-240-25A-4"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "22.2~24.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD222-240-25A-5D-4",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD222-240-25A-5D-4; Depth: 5D; Insert: 22.2~24.0; d: 25; Interface: 4; Compatible inserts: HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD222-240-25A-5D-4"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD222-240-25A-4"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "22.2~24.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2223, HLD2262, HLD2300, HLD2302, HLD2342, HLD2381, HLD2400"
+            },
+            {
+              "key": "shank_d",
+              "value": "25"
+            },
+            {
+              "key": "interface",
+              "value": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD245-260-32A-5 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD245-260-32A-5",
+        "regular_price": "1680",
+        "description": "<p>HLD245-260-32A-5 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD245-260-32A-5</td></tr><tr><td>Диапазон Insert</td><td>24.5-26 мм</td></tr><tr><td>Хвостовик d</td><td>32 мм</td></tr><tr><td>Interface</td><td>5</td></tr><tr><td>Совместимые пластины</td><td>HLD2461, HLD2500, HLD2540, HLD2580, HLD2600</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD2461</td><td>24.61 мм</td></tr><tr><td>HLD2500</td><td>25.00 мм</td></tr><tr><td>HLD2540</td><td>25.40 мм</td></tr><tr><td>HLD2580</td><td>25.80 мм</td></tr><tr><td>HLD2600</td><td>26.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD245-260-32A-5 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD245-260-32A-5"
+          },
+          {
+            "key": "insert_range",
+            "value": "24.5~26.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD2461, HLD2500, HLD2540, HLD2580, HLD2600"
+          },
+          {
+            "key": "shank_d",
+            "value": "32"
+          },
+          {
+            "key": "interface",
+            "value": "5"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD245-260-32A-1.5D-5",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD245-260-32A-1.5D-5; Depth: 1.5D; Insert: 24.5~26.0; d: 32; Interface: 5; Compatible inserts: HLD2461, HLD2500, HLD2540, HLD2580, HLD2600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD245-260-32A-1.5D-5"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD245-260-32A-5"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "24.5~26.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2461, HLD2500, HLD2540, HLD2580, HLD2600"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD245-260-32A-3D-5",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD245-260-32A-3D-5; Depth: 3D; Insert: 24.5~26.0; d: 32; Interface: 5; Compatible inserts: HLD2461, HLD2500, HLD2540, HLD2580, HLD2600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD245-260-32A-3D-5"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD245-260-32A-5"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "24.5~26.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2461, HLD2500, HLD2540, HLD2580, HLD2600"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD245-260-32A-5D-5",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD245-260-32A-5D-5; Depth: 5D; Insert: 24.5~26.0; d: 32; Interface: 5; Compatible inserts: HLD2461, HLD2500, HLD2540, HLD2580, HLD2600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD245-260-32A-5D-5"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD245-260-32A-5"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "24.5~26.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2461, HLD2500, HLD2540, HLD2580, HLD2600"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD262-280-32A-6 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD262-280-32A-6",
+        "regular_price": "1680",
+        "description": "<p>HLD262-280-32A-6 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD262-280-32A-6</td></tr><tr><td>Диапазон Insert</td><td>26.2-28 мм</td></tr><tr><td>Хвостовик d</td><td>32 мм</td></tr><tr><td>Interface</td><td>6</td></tr><tr><td>Совместимые пластины</td><td>HLD2659, HLD2699, HLD2700, HLD2778, HLD2800</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD2659</td><td>26.59 мм</td></tr><tr><td>HLD2699</td><td>26.99 мм</td></tr><tr><td>HLD2700</td><td>27.00 мм</td></tr><tr><td>HLD2778</td><td>27.78 мм</td></tr><tr><td>HLD2800</td><td>28.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD262-280-32A-6 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD262-280-32A-6"
+          },
+          {
+            "key": "insert_range",
+            "value": "26.2~28.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD2659, HLD2699, HLD2700, HLD2778, HLD2800"
+          },
+          {
+            "key": "shank_d",
+            "value": "32"
+          },
+          {
+            "key": "interface",
+            "value": "6"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD262-280-32A-1.5D-6",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD262-280-32A-1.5D-6; Depth: 1.5D; Insert: 26.2~28.0; d: 32; Interface: 6; Compatible inserts: HLD2659, HLD2699, HLD2700, HLD2778, HLD2800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD262-280-32A-1.5D-6"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD262-280-32A-6"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "26.2~28.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2659, HLD2699, HLD2700, HLD2778, HLD2800"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD262-280-32A-3D-6",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD262-280-32A-3D-6; Depth: 3D; Insert: 26.2~28.0; d: 32; Interface: 6; Compatible inserts: HLD2659, HLD2699, HLD2700, HLD2778, HLD2800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD262-280-32A-3D-6"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD262-280-32A-6"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "26.2~28.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2659, HLD2699, HLD2700, HLD2778, HLD2800"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD262-280-32A-5D-6",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD262-280-32A-5D-6; Depth: 5D; Insert: 26.2~28.0; d: 32; Interface: 6; Compatible inserts: HLD2659, HLD2699, HLD2700, HLD2778, HLD2800",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD262-280-32A-5D-6"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD262-280-32A-6"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "26.2~28.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2659, HLD2699, HLD2700, HLD2778, HLD2800"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD281-300-32A-7 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD281-300-32A-7",
+        "regular_price": "1680",
+        "description": "<p>HLD281-300-32A-7 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD281-300-32A-7</td></tr><tr><td>Диапазон Insert</td><td>28.1-30 мм</td></tr><tr><td>Хвостовик d</td><td>32 мм</td></tr><tr><td>Interface</td><td>7</td></tr><tr><td>Совместимые пластины</td><td>HLD2818, HLD2858, HLD2900, HLD2937, HLD3000</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD2818</td><td>28.18 мм</td></tr><tr><td>HLD2858</td><td>28.58 мм</td></tr><tr><td>HLD2900</td><td>29.00 мм</td></tr><tr><td>HLD2937</td><td>29.37 мм</td></tr><tr><td>HLD3000</td><td>30.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD281-300-32A-7 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD281-300-32A-7"
+          },
+          {
+            "key": "insert_range",
+            "value": "28.1~30.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD2818, HLD2858, HLD2900, HLD2937, HLD3000"
+          },
+          {
+            "key": "shank_d",
+            "value": "32"
+          },
+          {
+            "key": "interface",
+            "value": "7"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD281-300-32A-1.5D-7",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD281-300-32A-1.5D-7; Depth: 1.5D; Insert: 28.1~30.0; d: 32; Interface: 7; Compatible inserts: HLD2818, HLD2858, HLD2900, HLD2937, HLD3000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD281-300-32A-1.5D-7"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD281-300-32A-7"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "28.1~30.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2818, HLD2858, HLD2900, HLD2937, HLD3000"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "7"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD281-300-32A-3D-7",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD281-300-32A-3D-7; Depth: 3D; Insert: 28.1~30.0; d: 32; Interface: 7; Compatible inserts: HLD2818, HLD2858, HLD2900, HLD2937, HLD3000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD281-300-32A-3D-7"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD281-300-32A-7"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "28.1~30.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2818, HLD2858, HLD2900, HLD2937, HLD3000"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "7"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD281-300-32A-5D-7",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD281-300-32A-5D-7; Depth: 5D; Insert: 28.1~30.0; d: 32; Interface: 7; Compatible inserts: HLD2818, HLD2858, HLD2900, HLD2937, HLD3000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD281-300-32A-5D-7"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD281-300-32A-7"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "28.1~30.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD2818, HLD2858, HLD2900, HLD2937, HLD3000"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD302-320-32A-8 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD302-320-32A-8",
+        "regular_price": "1680",
+        "description": "<p>HLD302-320-32A-8 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD302-320-32A-8</td></tr><tr><td>Диапазон Insert</td><td>30.2-32 мм</td></tr><tr><td>Хвостовик d</td><td>32 мм</td></tr><tr><td>Interface</td><td>8</td></tr><tr><td>Совместимые пластины</td><td>HLD3096, HLD3100, HLD3175, HLD3200</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD3096</td><td>30.96 мм</td></tr><tr><td>HLD3100</td><td>31.00 мм</td></tr><tr><td>HLD3175</td><td>31.75 мм</td></tr><tr><td>HLD3200</td><td>32.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD302-320-32A-8 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD302-320-32A-8"
+          },
+          {
+            "key": "insert_range",
+            "value": "30.2~32.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD3096, HLD3100, HLD3175, HLD3200"
+          },
+          {
+            "key": "shank_d",
+            "value": "32"
+          },
+          {
+            "key": "interface",
+            "value": "8"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD302-320-32A-1.5D-8",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD302-320-32A-1.5D-8; Depth: 1.5D; Insert: 30.2~32.0; d: 32; Interface: 8; Compatible inserts: HLD3096, HLD3100, HLD3175, HLD3200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD302-320-32A-1.5D-8"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD302-320-32A-8"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "30.2~32.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3096, HLD3100, HLD3175, HLD3200"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD302-320-32A-3D-8",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD302-320-32A-3D-8; Depth: 3D; Insert: 30.2~32.0; d: 32; Interface: 8; Compatible inserts: HLD3096, HLD3100, HLD3175, HLD3200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD302-320-32A-3D-8"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD302-320-32A-8"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "30.2~32.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3096, HLD3100, HLD3175, HLD3200"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD302-320-32A-5D-8",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD302-320-32A-5D-8; Depth: 5D; Insert: 30.2~32.0; d: 32; Interface: 8; Compatible inserts: HLD3096, HLD3100, HLD3175, HLD3200",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD302-320-32A-5D-8"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD302-320-32A-8"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "30.2~32.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3096, HLD3100, HLD3175, HLD3200"
+            },
+            {
+              "key": "shank_d",
+              "value": "32"
+            },
+            {
+              "key": "interface",
+              "value": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD325-360-40A-9 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD325-360-40A-9",
+        "regular_price": "1680",
+        "description": "<p>HLD325-360-40A-9 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD325-360-40A-9</td></tr><tr><td>Диапазон Insert</td><td>32.5-36 мм</td></tr><tr><td>Хвостовик d</td><td>40 мм</td></tr><tr><td>Interface</td><td>9</td></tr><tr><td>Совместимые пластины</td><td>HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD3254</td><td>32.54 мм</td></tr><tr><td>HLD3300</td><td>33.00 мм</td></tr><tr><td>HLD3334</td><td>33.34 мм</td></tr><tr><td>HLD3400</td><td>34.00 мм</td></tr><tr><td>HLD3413</td><td>34.13 мм</td></tr><tr><td>HLD3493</td><td>34.93 мм</td></tr><tr><td>HLD3500</td><td>35.00 мм</td></tr><tr><td>HLD3572</td><td>35.72 мм</td></tr><tr><td>HLD3600</td><td>36.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD325-360-40A-9 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD325-360-40A-9"
+          },
+          {
+            "key": "insert_range",
+            "value": "32.5~36.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600"
+          },
+          {
+            "key": "shank_d",
+            "value": "40"
+          },
+          {
+            "key": "interface",
+            "value": "9"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD325-360-40A-1.5D-9",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD325-360-40A-1.5D-9; Depth: 1.5D; Insert: 32.5~36.0; d: 40; Interface: 9; Compatible inserts: HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD325-360-40A-1.5D-9"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD325-360-40A-9"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "32.5~36.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "9"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD325-360-40A-3D-9",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD325-360-40A-3D-9; Depth: 3D; Insert: 32.5~36.0; d: 40; Interface: 9; Compatible inserts: HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD325-360-40A-3D-9"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD325-360-40A-9"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "32.5~36.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "9"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD325-360-40A-5D-9",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD325-360-40A-5D-9; Depth: 5D; Insert: 32.5~36.0; d: 40; Interface: 9; Compatible inserts: HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD325-360-40A-5D-9"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD325-360-40A-9"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "32.5~36.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3254, HLD3300, HLD3334, HLD3400, HLD3413, HLD3493, HLD3500, HLD3572, HLD3600"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": {
+        "name": "HLD370-400-40A-10 Crown Drill",
+        "type": "variable",
+        "status": "publish",
+        "sku": "HLD370-400-40A-10",
+        "regular_price": "1680",
+        "description": "<p>HLD370-400-40A-10 Crown Drill — корпусное сверло HLD со сменной корончатой пластиной. Один товар объединяет варианты по глубине сверления, а совместимые пластины подбираются по диапазону размера.</p><ul class=\"product-advantages\"><li>Сменная корончатая пластина HLD</li><li>Варианты глубины сверления: 1.5D, 3D и 5D</li><li>Пластины включены по всему диапазону Insert</li><li>Подходит для станков с ЧПУ и серийной обработки</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной корончатой пластиной</td></tr><tr><td>Серия</td><td>HLD Crown Drill</td></tr><tr><td>Базовая модель</td><td>HLD370-400-40A-10</td></tr><tr><td>Диапазон Insert</td><td>37-40 мм</td></tr><tr><td>Хвостовик d</td><td>40 мм</td></tr><tr><td>Interface</td><td>10</td></tr><tr><td>Совместимые пластины</td><td>HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000</td></tr></tbody></table><h2>Совместимые пластины</h2><table class=\"spec-table\"><thead><tr><th>Пластина</th><th>Диаметр</th></tr></thead><tbody><tr><td>HLD3700</td><td>37.00 мм</td></tr><tr><td>HLD3731</td><td>37.31 мм</td></tr><tr><td>HLD3800</td><td>38.00 мм</td></tr><tr><td>HLD3810</td><td>38.10 мм</td></tr><tr><td>HLD3889</td><td>38.89 мм</td></tr><tr><td>HLD3900</td><td>39.00 мм</td></tr><tr><td>HLD3969</td><td>39.69 мм</td></tr><tr><td>HLD4000</td><td>40.00 мм</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+        "short_description": "<p>HLD370-400-40A-10 Crown Drill — HLD сверло со сменной корончатой пластиной. Выбор варианта по глубине сверления.</p>",
+        "categories": [
+          {
+            "id": 27
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Глубина сверления",
+            "visible": true,
+            "variation": true,
+            "options": [
+              "1.5D",
+              "3D",
+              "5D"
+            ]
+          }
+        ],
+        "meta_data": [
+          {
+            "key": "cat_no",
+            "value": "HLD370-400-40A-10"
+          },
+          {
+            "key": "insert_range",
+            "value": "37.0~40.0"
+          },
+          {
+            "key": "compatible_inserts",
+            "value": "HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000"
+          },
+          {
+            "key": "shank_d",
+            "value": "40"
+          },
+          {
+            "key": "interface",
+            "value": "10"
+          }
+        ]
+      },
+      "variations": [
+        {
+          "regular_price": "1680",
+          "sku": "HLD370-400-40A-1.5D-10",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "1.5D"
+            }
+          ],
+          "description": "Cat.No: HLD370-400-40A-1.5D-10; Depth: 1.5D; Insert: 37.0~40.0; d: 40; Interface: 10; Compatible inserts: HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD370-400-40A-1.5D-10"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD370-400-40A-10"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "1.5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "37.0~40.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "10"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD370-400-40A-3D-10",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "3D"
+            }
+          ],
+          "description": "Cat.No: HLD370-400-40A-3D-10; Depth: 3D; Insert: 37.0~40.0; d: 40; Interface: 10; Compatible inserts: HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD370-400-40A-3D-10"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD370-400-40A-10"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "3D"
+            },
+            {
+              "key": "insert_range",
+              "value": "37.0~40.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "10"
+            }
+          ]
+        },
+        {
+          "regular_price": "1680",
+          "sku": "HLD370-400-40A-5D-10",
+          "attributes": [
+            {
+              "name": "Глубина сверления",
+              "option": "5D"
+            }
+          ],
+          "description": "Cat.No: HLD370-400-40A-5D-10; Depth: 5D; Insert: 37.0~40.0; d: 40; Interface: 10; Compatible inserts: HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000",
+          "meta_data": [
+            {
+              "key": "cat_no",
+              "value": "HLD370-400-40A-5D-10"
+            },
+            {
+              "key": "base_cat_no",
+              "value": "HLD370-400-40A-10"
+            },
+            {
+              "key": "drilling_depth",
+              "value": "5D"
+            },
+            {
+              "key": "insert_range",
+              "value": "37.0~40.0"
+            },
+            {
+              "key": "compatible_inserts",
+              "value": "HLD3700, HLD3731, HLD3800, HLD3810, HLD3889, HLD3900, HLD3969, HLD4000"
+            },
+            {
+              "key": "shank_d",
+              "value": "40"
+            },
+            {
+              "key": "interface",
+              "value": "10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

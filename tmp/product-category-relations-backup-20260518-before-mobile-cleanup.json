@@ -1,0 +1,2902 @@
+[
+  {
+    "product_id": 6919,
+    "name": "TPD Сменные пластины для корпусов TPDB",
+    "sku": "TPD-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 6943,
+    "name": "HLD Сменные корончатые пластины",
+    "sku": "HLD-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 7033,
+    "name": "TE Сменные пластины XOMT/SPMT",
+    "sku": "TE-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 7052,
+    "name": "HLC Сменные пластины",
+    "sku": "HLC-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 8071,
+    "name": "SPMG Сменные пластины",
+    "sku": "SPMG-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 8136,
+    "name": "WCMT Сменные пластины",
+    "sku": "WCMT-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 9101,
+    "name": "WDXT Сменные пластины",
+    "sku": "WDXT-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 9450,
+    "name": "SOMT Сменные пластины",
+    "sku": "SOMT-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 9970,
+    "name": "880N Внутренние сменные пластины",
+    "sku": "880N-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 9980,
+    "name": "880E Наружные сменные пластины",
+    "sku": "880E-PLATES",
+    "source_category": 35,
+    "categories_before": [
+      {
+        "id": 35,
+        "name": "Пластины для корпусов сверл",
+        "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb"
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+      }
+    ]
+  },
+  {
+    "product_id": 1311,
+    "name": "Термозажимной патрон HSK63A SF10",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 1902,
+    "name": "Термоусадочный патрон HSK63A SF6",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1906,
+    "name": "Термоусадочный патрон HSK63A SF8",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1914,
+    "name": "Термоусадочный патрон HSK63A SF12 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 1918,
+    "name": "Термозажимной патрон HSK63A SF16 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2648,
+    "name": "HSK63A SF03 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2656,
+    "name": "HSK63A SF04 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2671,
+    "name": "HSK32A SF03 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2673,
+    "name": "HSK32A SF04 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2675,
+    "name": "HSK32A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2677,
+    "name": "HSK32A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2679,
+    "name": "HSK32A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2681,
+    "name": "HSK32A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2683,
+    "name": "HSK32A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2685,
+    "name": "HSK40A SF03 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2688,
+    "name": "HSK40A SF04 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2690,
+    "name": "HSK40A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2692,
+    "name": "HSK40A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2694,
+    "name": "HSK40A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2696,
+    "name": "HSK40A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2698,
+    "name": "HSK40A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2700,
+    "name": "HSK40A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2702,
+    "name": "HSK50A SF03 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2704,
+    "name": "HSK50A SF04 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2706,
+    "name": "HSK50A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2710,
+    "name": "HSK50A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2714,
+    "name": "HSK50A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2718,
+    "name": "HSK50A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2723,
+    "name": "HSK50A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2727,
+    "name": "HSK50A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2732,
+    "name": "HSK50A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2738,
+    "name": "HSK50A SF18 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2742,
+    "name": "HSK50A SF20 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2748,
+    "name": "HSK63A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2753,
+    "name": "HSK63A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2757,
+    "name": "HSK63A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2764,
+    "name": "HSK63A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2769,
+    "name": "HSK63A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2774,
+    "name": "HSK63A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2779,
+    "name": "HSK63A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2785,
+    "name": "HSK63A SF18 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2790,
+    "name": "HSK63A SF20 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2795,
+    "name": "HSK63A SF25 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2800,
+    "name": "HSK63A SF32 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2805,
+    "name": "HSK80A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2811,
+    "name": "HSK80A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2815,
+    "name": "HSK80A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2819,
+    "name": "HSK80A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2823,
+    "name": "HSK80A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2827,
+    "name": "HSK80A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2831,
+    "name": "HSK80A SF20 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2836,
+    "name": "HSK80A SF25 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2840,
+    "name": "HSK80A SF32 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2844,
+    "name": "HSK100A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2881,
+    "name": "HSK100A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2886,
+    "name": "HSK100A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2891,
+    "name": "HSK100A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2896,
+    "name": "HSK100A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2901,
+    "name": "HSK100A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2906,
+    "name": "HSK100A SF18 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2911,
+    "name": "HSK100A SF20 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2916,
+    "name": "HSK100A SF25 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2921,
+    "name": "HSK100A SF32 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 82,
+    "categories_before": [
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 1910,
+    "name": "Термозажимной патрон HSK63A SF10",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2694,
+    "name": "HSK40A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2696,
+    "name": "HSK40A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2698,
+    "name": "HSK40A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2700,
+    "name": "HSK40A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2702,
+    "name": "HSK50A SF03 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2704,
+    "name": "HSK50A SF04 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2706,
+    "name": "HSK50A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2710,
+    "name": "HSK50A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2714,
+    "name": "HSK50A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2718,
+    "name": "HSK50A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2723,
+    "name": "HSK50A SF12 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2727,
+    "name": "HSK50A SF14 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2732,
+    "name": "HSK50A SF16 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2738,
+    "name": "HSK50A SF18 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2742,
+    "name": "HSK50A SF20 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2748,
+    "name": "HSK63A SF05 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2753,
+    "name": "HSK63A SF06 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2757,
+    "name": "HSK63A SF08 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2764,
+    "name": "HSK63A SF10 Термозажимной патрон 4.5°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2926,
+    "name": "HSK50A SF03 Термозажимной патрон 3°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2928,
+    "name": "HSK50A SF04 Термозажимной патрон 3°",
+    "sku": "",
+    "source_category": 83,
+    "categories_before": [
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 184,
+    "name": "Цанговый патрон HSK100A ER25",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 271,
+    "name": "Цанговый патрон HSK100A ER16",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 291,
+    "name": "Цанговый патрон HSK100A ER20",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 313,
+    "name": "Цанговый патрон HSK100A ER30",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 432,
+    "name": "Цанговый патрон HSK100A ER32",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 451,
+    "name": "Цанговый патрон HSK100A ER40",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 437,
+        "name": "HSK100A-ER",
+        "slug": "hsk100a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1858,
+    "name": "Цанговый патрон HSK63A ER16",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1862,
+    "name": "Цанговый патрон HSK63A ER20",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1866,
+    "name": "Цанговый патрон HSK63A ER25",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1870,
+    "name": "Цанговый патрон HSK63A ER32",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1874,
+    "name": "Цанговый патрон HSK63A ER40",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1886,
+    "name": "Фрезерный патрон HSK63A EM10",
+    "sku": "",
+    "source_category": 84,
+    "categories_before": [
+      {
+        "id": 436,
+        "name": "HSK63A-ER",
+        "slug": "hsk63a-er"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1822,
+    "name": "Фрезерный патрон HSK100A EM12",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1826,
+    "name": "Фрезерный патрон HSK100A EM12",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1830,
+    "name": "Фрезерный патрон HSK100A EM16",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1834,
+    "name": "Фрезерный патрон HSK100A EM20",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1878,
+    "name": "Фрезерный патрон HSK63A EM6",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1882,
+    "name": "Фрезерный патрон HSK63A EM8",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1890,
+    "name": "Фрезерный патрон HSK63A EM12",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1894,
+    "name": "Фрезерный патрон HSK63A EM16",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 1898,
+    "name": "Фрезерный патрон HSK63A EM20",
+    "sku": "",
+    "source_category": 85,
+    "categories_before": [
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2228,
+    "name": "Фрезерный патрон HSK63A MC06",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2469,
+    "name": "Фрезерный патрон HSK63A MC08",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2471,
+    "name": "Фрезерный патрон HSK63A MC10",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2473,
+    "name": "Фрезерный патрон HSK63A MC12",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2475,
+    "name": "Фрезерный патрон HSK63A MC16",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2477,
+    "name": "Фрезерный патрон HSK63A MC20",
+    "sku": "",
+    "source_category": 90,
+    "categories_before": [
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2635,
+    "name": "Патрон для торцевых фрез HSK63A FMB22",
+    "sku": "",
+    "source_category": 91,
+    "categories_before": [
+      {
+        "id": 91,
+        "name": "HSK-A FMB",
+        "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3322,
+    "name": "Патрон для торцевых фрез HSK63A FMB22",
+    "sku": "",
+    "source_category": 91,
+    "categories_before": [
+      {
+        "id": 91,
+        "name": "HSK-A FMB",
+        "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3324,
+    "name": "Патрон для торцевых фрез HSK63A FMB27",
+    "sku": "",
+    "source_category": 91,
+    "categories_before": [
+      {
+        "id": 91,
+        "name": "HSK-A FMB",
+        "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3326,
+    "name": "Патрон для торцевых фрез HSK63A FMB32",
+    "sku": "",
+    "source_category": 91,
+    "categories_before": [
+      {
+        "id": 91,
+        "name": "HSK-A FMB",
+        "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3510,
+    "name": "Комбинированный патрон HSK63A SEMC22",
+    "sku": "",
+    "source_category": 93,
+    "categories_before": [
+      {
+        "id": 93,
+        "name": "HSK-A SEMC",
+        "slug": "hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3512,
+    "name": "Комбинированный патрон HSK63A SEMC27",
+    "sku": "",
+    "source_category": 93,
+    "categories_before": [
+      {
+        "id": 93,
+        "name": "HSK-A SEMC",
+        "slug": "hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2255,
+    "name": "Фрезерный патрон HSK63A SLA06",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2510,
+    "name": "Фрезерный патрон HSK63A SLA08",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2514,
+    "name": "Фрезерный патрон HSK63A SLA10",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2518,
+    "name": "Фрезерный патрон HSK63A SLA12",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2522,
+    "name": "Фрезерный патрон HSK63A SLA16",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2526,
+    "name": "Фрезерный патрон HSK63A SLA20",
+    "sku": "",
+    "source_category": 94,
+    "categories_before": [
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2063,
+    "name": "Оправка под сверлильный патрон HSK100A APU Drill Chuck",
+    "sku": "",
+    "source_category": 95,
+    "categories_before": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "product_id": 2068,
+    "name": "Оправка под сверлильный патрон HSK63A APU Drill Chuck",
+    "sku": "",
+    "source_category": 95,
+    "categories_before": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "product_id": 3085,
+    "name": "Сверлильный патрон HSK63A APU08-80",
+    "sku": "",
+    "source_category": 95,
+    "categories_before": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3087,
+    "name": "Сверлильный патрон HSK63A APU13-100",
+    "sku": "",
+    "source_category": 95,
+    "categories_before": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3089,
+    "name": "Сверлильный патрон HSK63A APU16-100",
+    "sku": "",
+    "source_category": 95,
+    "categories_before": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2022,
+    "name": "Оправка под торцевые фрезы HSK100A - CPU",
+    "sku": "",
+    "source_category": 96,
+    "categories_before": [
+      {
+        "id": 96,
+        "name": "HSK-A CPU",
+        "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2027,
+    "name": "Оправка под торцевые фрезы HSK63A-CPU",
+    "sku": "",
+    "source_category": 96,
+    "categories_before": [
+      {
+        "id": 96,
+        "name": "HSK-A CPU",
+        "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 3091,
+    "name": "Прецизионный сверлильный патрон HSK63A CPU13-100",
+    "sku": "",
+    "source_category": 96,
+    "categories_before": [
+      {
+        "id": 96,
+        "name": "HSK-A CPU",
+        "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3093,
+    "name": "Прецизионный сверлильный патрон HSK63A CPU16-100",
+    "sku": "",
+    "source_category": 96,
+    "categories_before": [
+      {
+        "id": 96,
+        "name": "HSK-A CPU",
+        "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2579,
+    "name": "Переходная втулка HSK63A MT2",
+    "sku": "",
+    "source_category": 97,
+    "categories_before": [
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2581,
+    "name": "Переходная втулка HSK63A MT3",
+    "sku": "",
+    "source_category": 97,
+    "categories_before": [
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2862,
+    "name": "Патрон под конус Морзе HSK63A MTA1",
+    "sku": "",
+    "source_category": 97,
+    "categories_before": [
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2864,
+    "name": "Патрон под конус Морзе HSK63A MTA2",
+    "sku": "",
+    "source_category": 97,
+    "categories_before": [
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2866,
+    "name": "Патрон под конус Морзе HSK63A MTA3",
+    "sku": "",
+    "source_category": 97,
+    "categories_before": [
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2276,
+    "name": "Переходная втулка HSK63A-MTS-MT1",
+    "sku": "",
+    "source_category": 98,
+    "categories_before": [
+      {
+        "id": 98,
+        "name": "HSK-A MTB",
+        "slug": "hsk-a-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b9"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 2078,
+    "name": "Резьбонарезной патрон HSK100A-TC",
+    "sku": "",
+    "source_category": 99,
+    "categories_before": [
+      {
+        "id": 99,
+        "name": "HSK-A TC",
+        "slug": "hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 2083,
+    "name": "Резьбонарезной патрон HSK63A-TC",
+    "sku": "",
+    "source_category": 99,
+    "categories_before": [
+      {
+        "id": 99,
+        "name": "HSK-A TC",
+        "slug": "hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 3454,
+    "name": "Патрон под сменные головки HSK63A BOM10",
+    "sku": "",
+    "source_category": 102,
+    "categories_before": [
+      {
+        "id": 102,
+        "name": "HSK-A BOM",
+        "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3456,
+    "name": "Патрон под сменные головки HSK63A BOM12",
+    "sku": "",
+    "source_category": 102,
+    "categories_before": [
+      {
+        "id": 102,
+        "name": "HSK-A BOM",
+        "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3458,
+    "name": "Патрон под сменные головки HSK63A BOM16",
+    "sku": "",
+    "source_category": 102,
+    "categories_before": [
+      {
+        "id": 102,
+        "name": "HSK-A BOM",
+        "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3460,
+    "name": "Резьбовой держатель HSK63A M12",
+    "sku": "",
+    "source_category": 103,
+    "categories_before": [
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3462,
+    "name": "Резьбовой держатель HSK63A M16",
+    "sku": "",
+    "source_category": 103,
+    "categories_before": [
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3464,
+    "name": "Резьбовой держатель HSK63A M20",
+    "sku": "",
+    "source_category": 103,
+    "categories_before": [
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3506,
+    "name": "Цанговый патрон малого типа HSK63A ER25M-100",
+    "sku": "",
+    "source_category": 103,
+    "categories_before": [
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 3508,
+    "name": "Цанговый патрон малого типа HSK63A ER32M-100",
+    "sku": "",
+    "source_category": 103,
+    "categories_before": [
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd"
+      },
+      {
+        "id": 79,
+        "name": "Фрезерные патроны HSK-A",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk"
+      }
+    ]
+  },
+  {
+    "product_id": 475,
+    "name": "Термоусадочный патрон HSK100A SF6",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 505,
+    "name": "Термоусадочный патрон HSK100A SF8",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 527,
+    "name": "Термоусадочный патрон HSK100A SF10",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 549,
+    "name": "Термоусадочный патрон HSK100A SF12",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 571,
+    "name": "Термоусадочный патрон HSK100A SF16",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 1846,
+    "name": "Термоусадочный патрон HSK100A SF10",
+    "sku": "",
+    "source_category": 107,
+    "categories_before": [
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd"
+      }
+    ]
+  },
+  {
+    "product_id": 3568,
+    "name": "SK30 ER16-70  Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 428,
+        "name": "SK30-ER",
+        "slug": "sk30-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3570,
+    "name": "SK30 ER20 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 428,
+        "name": "SK30-ER",
+        "slug": "sk30-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3573,
+    "name": "SK30 ER25 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 428,
+        "name": "SK30-ER",
+        "slug": "sk30-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3575,
+    "name": "SK30 ER32 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 428,
+        "name": "SK30-ER",
+        "slug": "sk30-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3577,
+    "name": "SK30 ER40 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 428,
+        "name": "SK30-ER",
+        "slug": "sk30-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3588,
+    "name": "SK40 ER16 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 429,
+        "name": "SK40-ER",
+        "slug": "sk40-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3590,
+    "name": "SK40 ER20 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 429,
+        "name": "SK40-ER",
+        "slug": "sk40-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3596,
+    "name": "SK40 ER25 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 429,
+        "name": "SK40-ER",
+        "slug": "sk40-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3598,
+    "name": "SK40 ER32 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 429,
+        "name": "SK40-ER",
+        "slug": "sk40-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  },
+  {
+    "product_id": 3600,
+    "name": "SK40 ER40 Цанговый патрон",
+    "sku": "",
+    "source_category": 141,
+    "categories_before": [
+      {
+        "id": 429,
+        "name": "SK40-ER",
+        "slug": "sk40-er"
+      },
+      {
+        "id": 135,
+        "name": "Фрезерные патроны SK",
+        "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1129 @@
+[
+  {
+    "id": 243,
+    "count": 14,
+    "name": "2D",
+    "slug": "2d",
+    "parent": 44
+  },
+  {
+    "id": 244,
+    "count": 15,
+    "name": "3D",
+    "slug": "3d",
+    "parent": 44
+  },
+  {
+    "id": 245,
+    "count": 6,
+    "name": "4D",
+    "slug": "4d",
+    "parent": 44
+  },
+  {
+    "id": 246,
+    "count": 5,
+    "name": "5D",
+    "slug": "5d",
+    "parent": 44
+  },
+  {
+    "id": 247,
+    "count": 4,
+    "name": "6D",
+    "slug": "6d",
+    "parent": 44
+  },
+  {
+    "id": 152,
+    "count": 0,
+    "name": "B1 (радиальный держатель инструмента)",
+    "slug": "b1-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 151
+  },
+  {
+    "id": 153,
+    "count": 0,
+    "name": "B2 (радиальный держатель инструмента)",
+    "slug": "b2-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 151
+  },
+  {
+    "id": 122,
+    "count": 0,
+    "name": "BT-ATC ( патрон для проверки и регулировки соосности между шпинделем станка и захватом автоматической системы смены инструмента (ATC) MAS 403",
+    "slug": "bt-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d0%b8-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81%d0%be",
+    "parent": 67
+  },
+  {
+    "id": 129,
+    "count": 0,
+    "name": "BT-BASIC TOOL HOLDER (базовый держатель инструмента) MAS 403",
+    "slug": "bt-basic-tool-holder-%d0%b1%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 67
+  },
+  {
+    "id": 108,
+    "count": 3,
+    "name": "BT-EM(Фрезерный патрон)",
+    "slug": "bt-em%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 0
+  },
+  {
+    "id": 72,
+    "count": 30,
+    "name": "BT-ER (цанговый патрон) MAS 403",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-er",
+    "parent": 67
+  },
+  {
+    "id": 77,
+    "count": 23,
+    "name": "BT-FMB (патрон для торцевых фрез) MAS 403",
+    "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-bt-fmb",
+    "parent": 67
+  },
+  {
+    "id": 73,
+    "count": 15,
+    "name": "BT-GER (высокоскоростной цанговый патрон) MAS 403",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-ger",
+    "parent": 67
+  },
+  {
+    "id": 74,
+    "count": 12,
+    "name": "BT-GSK (цанговый патрон)",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-gsk",
+    "parent": 67
+  },
+  {
+    "id": 69,
+    "count": 20,
+    "name": "BT-HCS (фрезерные патроны)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-hcs",
+    "parent": 67
+  },
+  {
+    "id": 132,
+    "count": 0,
+    "name": "BT-LBK (патрон для расточной головки)",
+    "slug": "bt-lbk-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d0%be%d0%b9-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b8",
+    "parent": 67
+  },
+  {
+    "id": 120,
+    "count": 3,
+    "name": "BT-M Screwed Holder (патрон для концевых фрез с резьбовым хвостовиком)",
+    "slug": "bt-m-screwed-holder-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2",
+    "parent": 67
+  },
+  {
+    "id": 76,
+    "count": 8,
+    "name": "BT-MC (силовой цанговый патрон)",
+    "slug": "%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-mc",
+    "parent": 67
+  },
+  {
+    "id": 126,
+    "count": 10,
+    "name": "BT-MTA (патрон для фиксации свёрл с хвостовиком Морзе)",
+    "slug": "bt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d1%81%d0%b2%d1%91%d1%80%d0%bb-%d1%81-%d1%85%d0%b2%d0%be%d1%81%d1%82%d0%be%d0%b2%d0%b8",
+    "parent": 67
+  },
+  {
+    "id": 127,
+    "count": 0,
+    "name": "BT-MTB (патрон для фиксации концевых фрез с хвостовиком Морзе)",
+    "slug": "bt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%85",
+    "parent": 67
+  },
+  {
+    "id": 123,
+    "count": 0,
+    "name": "BT-OZ (цанговый патрон)",
+    "slug": "bt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67
+  },
+  {
+    "id": 68,
+    "count": 47,
+    "name": "BT-PHC (гидропластовый патрон)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-phc",
+    "parent": 67
+  },
+  {
+    "id": 130,
+    "count": 8,
+    "name": "BT-SCA (патрон для крепления дисковых фрез)",
+    "slug": "bt-sca-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%b8%d1%81%d0%ba%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67
+  },
+  {
+    "id": 75,
+    "count": 0,
+    "name": "BT-SDC (цанговый патрон)",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sdc",
+    "parent": 67
+  },
+  {
+    "id": 124,
+    "count": 0,
+    "name": "BT-SEMC (комбинированный патрон для торцевых и насадных фрез)",
+    "slug": "bt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b",
+    "parent": 67
+  },
+  {
+    "id": 71,
+    "count": 30,
+    "name": "BT-SF 3° (фрезерный патрон)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+    "parent": 67
+  },
+  {
+    "id": 70,
+    "count": 42,
+    "name": "BT-SF 4,5° (фрезерный патрон)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf",
+    "parent": 67
+  },
+  {
+    "id": 125,
+    "count": 9,
+    "name": "BT-SLA (патрон Weldon)",
+    "slug": "bt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 67
+  },
+  {
+    "id": 131,
+    "count": 12,
+    "name": "BT-SLK (термоусадочный патрон)",
+    "slug": "bt-slk-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67
+  },
+  {
+    "id": 116,
+    "count": 3,
+    "name": "BT-TC (специальный патрон с синхронизированной подачей)",
+    "slug": "bt-tc-%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d1%81%d0%b8%d0%bd%d1%85%d1%80%d0%be%d0%bd%d0%b8%d0%b7%d0%b8%d1%80%d0%be%d0%b2",
+    "parent": 67
+  },
+  {
+    "id": 118,
+    "count": 0,
+    "name": "BT-TER (резьбонарезной патрон с осевой компенсацией по длине)",
+    "slug": "bt-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+    "parent": 67
+  },
+  {
+    "id": 128,
+    "count": 0,
+    "name": "BT-Test Bar (патрон для проверки радиального биения и соосности на ЧПУ станках)",
+    "slug": "bt-test-bar-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b1%d0%b8",
+    "parent": 67
+  },
+  {
+    "id": 119,
+    "count": 8,
+    "name": "BT-VER (резьбонарезной патрон с осевой компенсацией по длине)",
+    "slug": "bt-ver-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+    "parent": 67
+  },
+  {
+    "id": 114,
+    "count": 7,
+    "name": "BT‑APU (сверлильный быстрозажимной патрон)",
+    "slug": "bt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b1%d1%8b%d1%81%d1%82%d1%80%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be",
+    "parent": 67
+  },
+  {
+    "id": 121,
+    "count": 3,
+    "name": "BT‑BOM (патрон с винтовым держателем концевой фрезы)",
+    "slug": "bt-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%b2%d0%b8%d0%bd%d1%82%d0%be%d0%b2%d1%8b%d0%bc-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d0%b5%d0%bc-%d0%ba%d0%be%d0%bd%d1%86%d0%b5",
+    "parent": 67
+  },
+  {
+    "id": 115,
+    "count": 4,
+    "name": "BT‑CPU (прецизионный сверлильный патрон)",
+    "slug": "bt-cpu-%d0%bf%d1%80%d0%b5%d1%86%d0%b8%d0%b7%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67
+  },
+  {
+    "id": 112,
+    "count": 14,
+    "name": "BT‑FMA (патрон для насадных фрез)",
+    "slug": "bt-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67
+  },
+  {
+    "id": 113,
+    "count": 2,
+    "name": "BT‑FMC — (патрон (адаптер) для торцовых фрез)",
+    "slug": "bt-fmc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67
+  },
+  {
+    "id": 117,
+    "count": 0,
+    "name": "BT‑GT (резьбонарезной патрон с компенсацией по длине)",
+    "slug": "bt-gt-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86",
+    "parent": 67
+  },
+  {
+    "id": 182,
+    "count": 0,
+    "name": "CAT-APU (сверлильный патрон)",
+    "slug": "cat-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 184,
+    "count": 0,
+    "name": "CAT-BOM (высокоточная оправка для концевых фрез)",
+    "slug": "cat-bom-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84",
+    "parent": 173
+  },
+  {
+    "id": 176,
+    "count": 0,
+    "name": "CAT-ER (цанговый патрон)",
+    "slug": "cat-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 179,
+    "count": 0,
+    "name": "CAT-GSK (высокоскоростной цанговый патрон)",
+    "slug": "cat-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 174,
+    "count": 0,
+    "name": "CAT-HC (гидропластавый патрон)",
+    "slug": "cat-hc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b0%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 181,
+    "count": 0,
+    "name": "CAT-JT (адаптер под сверлильный патрон)",
+    "slug": "cat-jt-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%bf%d0%be%d0%b4-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 183,
+    "count": 0,
+    "name": "CAT-M (оправка для закручивающихся фрез)",
+    "slug": "cat-m-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%b7%d0%b0%d0%ba%d1%80%d1%83%d1%87%d0%b8%d0%b2%d0%b0%d1%8e%d1%89%d0%b8%d1%85%d1%81%d1%8f-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 173
+  },
+  {
+    "id": 177,
+    "count": 0,
+    "name": "CAT-MC (усиленный цанговый патрон)",
+    "slug": "cat-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 178,
+    "count": 0,
+    "name": "CAT-OZ (цанговый патрон)",
+    "slug": "cat-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 175,
+    "count": 0,
+    "name": "CAT-SF (термозажимной патрон)",
+    "slug": "cat-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173
+  },
+  {
+    "id": 180,
+    "count": 0,
+    "name": "CAT-SLA (патрон Weldon)",
+    "slug": "cat-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 173
+  },
+  {
+    "id": 185,
+    "count": 0,
+    "name": "CAT-TEST BAR (тестовая оправка)",
+    "slug": "cat-test-bar-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0",
+    "parent": 173
+  },
+  {
+    "id": 37,
+    "count": 0,
+    "name": "CBN и PCD пластины",
+    "slug": "cbn-%d0%b8-pcd-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 16
+  },
+  {
+    "id": 81,
+    "count": 0,
+    "name": "HSK-A (гидропластивый патрон тонкого типа)",
+    "slug": "hsk-a-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%82%d0%be%d0%bd%d0%ba%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+    "parent": 79
+  },
+  {
+    "id": 105,
+    "count": 0,
+    "name": "HSK-A (тестовый патрон)",
+    "slug": "hsk-a-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 95,
+    "count": 5,
+    "name": "HSK-A APU (патрон сверлильный)",
+    "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9",
+    "parent": 79
+  },
+  {
+    "id": 104,
+    "count": 0,
+    "name": "HSK-A ATC (патрон для настройки и калибровки системы автоматической смены инструмента (ATC))",
+    "slug": "hsk-a-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b8-%d0%b8-%d0%ba%d0%b0%d0%bb%d0%b8%d0%b1%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81",
+    "parent": 79
+  },
+  {
+    "id": 102,
+    "count": 3,
+    "name": "HSK-A BOM (патрон для сменных головок)",
+    "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba",
+    "parent": 79
+  },
+  {
+    "id": 96,
+    "count": 4,
+    "name": "HSK-A CPU (пресикционный сверлильный патрон)",
+    "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 106,
+    "count": 0,
+    "name": "HSK-A D (патрон заготовка)",
+    "slug": "hsk-a-d-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b7%d0%b0%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0",
+    "parent": 79
+  },
+  {
+    "id": 84,
+    "count": 12,
+    "name": "HSK-A ER (цанговый патрон)",
+    "slug": "hsk-a-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 85,
+    "count": 9,
+    "name": "HSK-A ER-M (цанговый патрон малого типа)",
+    "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+    "parent": 79
+  },
+  {
+    "id": 92,
+    "count": 0,
+    "name": "HSK-A FMA (патрон для насадных фрез с осевым винтом)",
+    "slug": "hsk-a-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d1%8b%d0%bc-%d0%b2%d0%b8",
+    "parent": 79
+  },
+  {
+    "id": 91,
+    "count": 4,
+    "name": "HSK-A FMB (патрон для насадных фрез)",
+    "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 79
+  },
+  {
+    "id": 86,
+    "count": 0,
+    "name": "HSK-A GER (цанговый патрон)",
+    "slug": "hsk-a-ger-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 87,
+    "count": 0,
+    "name": "HSK-A GSK (цанговый патрон)",
+    "slug": "hsk-a-gsk-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 103,
+    "count": 5,
+    "name": "HSK-A M (патрон для установки для режущего инструмента со ввинчивающимся креплением)",
+    "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 90,
+    "count": 6,
+    "name": "HSK-A MC (усиленный цанговый патрон)",
+    "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 97,
+    "count": 5,
+    "name": "HSK-A MTA (патрон под Конус морзе с лопаткой)",
+    "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9",
+    "parent": 79
+  },
+  {
+    "id": 98,
+    "count": 1,
+    "name": "HSK-A MTB (патрон под Конус морзе с резьбой)",
+    "slug": "hsk-a-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b9",
+    "parent": 79
+  },
+  {
+    "id": 89,
+    "count": 0,
+    "name": "HSK-A OZ (цанговый патрон)",
+    "slug": "hsk-a-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 80,
+    "count": 0,
+    "name": "HSK-A PHC (гидропластовый патрон)",
+    "slug": "hsk-a-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 88,
+    "count": 0,
+    "name": "HSK-A SDC (цанговый патрон)",
+    "slug": "hsk-a-sdc-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 93,
+    "count": 2,
+    "name": "HSK-A SEMC (патрон для насадных фрез, комбинированный)",
+    "slug": "hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be",
+    "parent": 79
+  },
+  {
+    "id": 83,
+    "count": 22,
+    "name": "HSK-A SF 3° (термозажимной патрон)",
+    "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 82,
+    "count": 63,
+    "name": "HSK-A SF 4.5° (термозажимной патрон)",
+    "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 94,
+    "count": 6,
+    "name": "HSK-A SLA (патрон Weldon)",
+    "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 79
+  },
+  {
+    "id": 99,
+    "count": 2,
+    "name": "HSK-A TC (резьбонарезной патрон)",
+    "slug": "hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 100,
+    "count": 0,
+    "name": "HSK-A TER (резьбонарезной патрон с компенсацией)",
+    "slug": "hsk-a-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86%d0%b8",
+    "parent": 79
+  },
+  {
+    "id": 101,
+    "count": 0,
+    "name": "HSK-A VER (высокоточный цанговый патрон)",
+    "slug": "hsk-a-ver-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 196,
+    "count": 0,
+    "name": "HSK-F APU (сверлильный патрон)",
+    "slug": "hsk-f-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 190,
+    "count": 0,
+    "name": "HSK-F ER (цанговый патрон)",
+    "slug": "hsk-f-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 194,
+    "count": 0,
+    "name": "HSK-F FMB (оправка для насадных фрез)",
+    "slug": "hsk-f-fmb-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 186
+  },
+  {
+    "id": 191,
+    "count": 0,
+    "name": "HSK-F GER (высокоточный цанговый патрон)",
+    "slug": "hsk-f-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 192,
+    "count": 0,
+    "name": "HSK-F GSK (высокоскоростной цанговый патрон)",
+    "slug": "hsk-f-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 193,
+    "count": 0,
+    "name": "HSK-F MC (высокоточный силовой фрезерный патрон)",
+    "slug": "hsk-f-mc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82",
+    "parent": 186
+  },
+  {
+    "id": 195,
+    "count": 0,
+    "name": "HSK-F OZ (цанговый патрон)",
+    "slug": "hsk-f-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 187,
+    "count": 0,
+    "name": "HSK-F PHC (гидропластовый патрон)",
+    "slug": "hsk-f-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 188,
+    "count": 0,
+    "name": "HSK-F SF 4.5° (термозажимной патрон)",
+    "slug": "hsk-f-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 189,
+    "count": 0,
+    "name": "HSK-F SFS 3° (термозажимной патрон)",
+    "slug": "hsk-f-sfs-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186
+  },
+  {
+    "id": 150,
+    "count": 0,
+    "name": "ISO-APU (сверлильный патрон)",
+    "slug": "iso-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146
+  },
+  {
+    "id": 165,
+    "count": 3,
+    "name": "ISO-ER (цанговый патрон)",
+    "slug": "iso-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146
+  },
+  {
+    "id": 149,
+    "count": 0,
+    "name": "ISO-FMB (патрон для насадных фрез)",
+    "slug": "iso-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 146
+  },
+  {
+    "id": 147,
+    "count": 0,
+    "name": "ISO-GER (высокоскоростной цанговый патрон)",
+    "slug": "iso-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146
+  },
+  {
+    "id": 148,
+    "count": 0,
+    "name": "ISO-GSK (высокоскоростной цанговый патрон)",
+    "slug": "iso-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146
+  },
+  {
+    "id": 134,
+    "count": 0,
+    "name": "LBK (редуцирующий удлинитель)",
+    "slug": "lbk-%d1%80%d0%b5%d0%b4%d1%83%d1%86%d0%b8%d1%80%d1%83%d1%8e%d1%89%d0%b8%d0%b9-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c",
+    "parent": 132
+  },
+  {
+    "id": 133,
+    "count": 0,
+    "name": "LBK (удлинитель постоянного диаметра)",
+    "slug": "lbk-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c-%d0%bf%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%bd%d0%be%d0%b3%d0%be-%d0%b4%d0%b8%d0%b0%d0%bc%d0%b5%d1%82%d1%80%d0%b0",
+    "parent": 132
+  },
+  {
+    "id": 163,
+    "count": 0,
+    "name": "NT-APU (сверлильный патрон)",
+    "slug": "nt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154
+  },
+  {
+    "id": 155,
+    "count": 0,
+    "name": "NT-ER (цанговый патрон)",
+    "slug": "nt-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154
+  },
+  {
+    "id": 157,
+    "count": 0,
+    "name": "NT-FMB (патрон для насадных фрез)",
+    "slug": "nt-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 154
+  },
+  {
+    "id": 160,
+    "count": 0,
+    "name": "NT-MC (силовой цанговый патрон)",
+    "slug": "nt-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154
+  },
+  {
+    "id": 161,
+    "count": 0,
+    "name": "NT-MTA (патрон под конус Морзе с лапкой)",
+    "slug": "nt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%b0%d0%bf%d0%ba%d0%be%d0%b9",
+    "parent": 154
+  },
+  {
+    "id": 162,
+    "count": 0,
+    "name": "NT-MTB (патрон с отверстием под конус Морзе)",
+    "slug": "nt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%82%d0%b2%d0%b5%d1%80%d1%81%d1%82%d0%b8%d0%b5%d0%bc-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5",
+    "parent": 154
+  },
+  {
+    "id": 156,
+    "count": 0,
+    "name": "NT-OZ (цанговый патрон)",
+    "slug": "nt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154
+  },
+  {
+    "id": 159,
+    "count": 0,
+    "name": "NT-SEMC (комбинированный патрон для насадных фрез)",
+    "slug": "nt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b",
+    "parent": 154
+  },
+  {
+    "id": 158,
+    "count": 0,
+    "name": "NT-SLA (патрон Weldon)",
+    "slug": "nt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 154
+  },
+  {
+    "id": 164,
+    "count": 0,
+    "name": "NT‑TC (резьбонарезной патрон с осевой компенсацией)",
+    "slug": "nt-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc",
+    "parent": 154
+  },
+  {
+    "id": 141,
+    "count": 10,
+    "name": "SK-ER (цанговый патрон)",
+    "slug": "sk-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 142,
+    "count": 0,
+    "name": "SK-GER (высокоскоростной цанговый патрон)",
+    "slug": "sk-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 137,
+    "count": 0,
+    "name": "SK-HCS (силовой патрон)",
+    "slug": "sk-hcs-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 138,
+    "count": 0,
+    "name": "SK-Hydraulic Chuck (гидравлический патрон, предназначенный для крепления инструментов при шлифовании)",
+    "slug": "sk-hydraulic-chuck-%d0%b3%d0%b8%d0%b4%d1%80%d0%b0%d0%b2%d0%bb%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d1%80%d0%b5%d0%b4%d0%bd%d0%b0%d0%b7%d0%bd%d0%b0",
+    "parent": 135
+  },
+  {
+    "id": 145,
+    "count": 0,
+    "name": "SK-MC (силовой цанговый патрон)",
+    "slug": "sk-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 136,
+    "count": 0,
+    "name": "SK-PHC (гидропластовый патрон)",
+    "slug": "sk-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 139,
+    "count": 0,
+    "name": "SK-SF (термозажимной патрон)",
+    "slug": "sk-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 140,
+    "count": 0,
+    "name": "SK-SF 3° (термозажимной патрон)",
+    "slug": "sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 143,
+    "count": 0,
+    "name": "SK-SK (высокоскоростной цанговый патрон)",
+    "slug": "sk-sk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 144,
+    "count": 0,
+    "name": "SK‑SDC (высокоскоростной цанговый патрон)",
+    "slug": "sk-sdc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135
+  },
+  {
+    "id": 151,
+    "count": 0,
+    "name": "VDI (Verein Deutscher Ingenieure) — стандарт инструментальных блоков для станков с ЧПУ",
+    "slug": "vdi-verein-deutscher-ingenieure-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b1",
+    "parent": 29
+  },
+  {
+    "id": 39,
+    "count": 0,
+    "name": "Державки для внутреннего точения",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+    "parent": 25
+  },
+  {
+    "id": 38,
+    "count": 0,
+    "name": "Державки для наружного точения",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+    "parent": 25
+  },
+  {
+    "id": 43,
+    "count": 0,
+    "name": "Державки для станков автоматов продольного точения",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2-%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%b0%d1%82%d0%be%d0%b2-%d0%bf%d1%80%d0%be%d0%b4%d0%be",
+    "parent": 25
+  },
+  {
+    "id": 40,
+    "count": 0,
+    "name": "Державки отрезные и канавочные",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5-%d0%b8-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5",
+    "parent": 25
+  },
+  {
+    "id": 25,
+    "count": 0,
+    "name": "Державки со сменными пластинами",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8",
+    "parent": 0
+  },
+  {
+    "id": 31,
+    "count": 0,
+    "name": "Запчасти",
+    "slug": "%d0%b7%d0%b0%d0%bf%d1%87%d0%b0%d1%81%d1%82%d0%b8",
+    "parent": 0
+  },
+  {
+    "id": 197,
+    "count": 0,
+    "name": "Комбинированные расточные системы HSK-T",
+    "slug": "%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b5-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-hsk-t",
+    "parent": 79
+  },
+  {
+    "id": 44,
+    "count": 175,
+    "name": "Корпуса сверл для сменных пластин",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd",
+    "parent": 27
+  },
+  {
+    "id": 49,
+    "count": 0,
+    "name": "Корпуса сверл модульные регулируемые",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d1%83%d0%b5%d0%bc%d1%8b",
+    "parent": 27
+  },
+  {
+    "id": 248,
+    "count": 22,
+    "name": "Корпуса сверл под пластины ISO",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso",
+    "parent": 27
+  },
+  {
+    "id": 47,
+    "count": 0,
+    "name": "Корпуса сверл со сменными головкам (крепление изнутри)",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc-%d0%ba%d1%80",
+    "parent": 27
+  },
+  {
+    "id": 45,
+    "count": 12,
+    "name": "Корпуса сверл со сменными головками",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8",
+    "parent": 27
+  },
+  {
+    "id": 48,
+    "count": 27,
+    "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba",
+    "parent": 27
+  },
+  {
+    "id": 249,
+    "count": 8,
+    "name": "Корпуса сверл со сменными пластинами Korloy",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8-kor",
+    "parent": 44
+  },
+  {
+    "id": 50,
+    "count": 0,
+    "name": "Монолитные сверла",
+    "slug": "%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 27
+  },
+  {
+    "id": 42,
+    "count": 0,
+    "name": "Наборы расточных державок",
+    "slug": "%d0%bd%d0%b0%d0%b1%d0%be%d1%80%d1%8b-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d1%85-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%be%d0%ba",
+    "parent": 25
+  },
+  {
+    "id": 29,
+    "count": 503,
+    "name": "Оснастка для станков",
+    "slug": "%d0%be%d1%81%d0%bd%d0%b0%d1%81%d1%82%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2",
+    "parent": 0
+  },
+  {
+    "id": 111,
+    "count": 29,
+    "name": "Патроны ISO",
+    "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso",
+    "parent": 0
+  },
+  {
+    "id": 35,
+    "count": 10,
+    "name": "Пластины для корпусов сверл",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb",
+    "parent": 16
+  },
+  {
+    "id": 32,
+    "count": 0,
+    "name": "Пластины для наружного и внутреннего точения",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d0%b8-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be",
+    "parent": 16
+  },
+  {
+    "id": 36,
+    "count": 0,
+    "name": "Пластины канавочные (отрезные)",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5",
+    "parent": 16
+  },
+  {
+    "id": 46,
+    "count": 0,
+    "name": "Расточные сверла",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 27
+  },
+  {
+    "id": 28,
+    "count": 0,
+    "name": "Расточные системы",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b",
+    "parent": 0
+  },
+  {
+    "id": 52,
+    "count": 0,
+    "name": "Расточные системы для черновой обработки",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b5%d1%80%d0%bd%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+    "parent": 28
+  },
+  {
+    "id": 53,
+    "count": 0,
+    "name": "Расточные системы для чистовой обработки",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b8%d1%81%d1%82%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+    "parent": 28
+  },
+  {
+    "id": 41,
+    "count": 0,
+    "name": "Резьбовые державки",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2%d1%8b%d0%b5-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 25
+  },
+  {
+    "id": 34,
+    "count": 0,
+    "name": "Резьбовые пластины",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 16
+  },
+  {
+    "id": 27,
+    "count": 232,
+    "name": "Сверла",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 0
+  },
+  {
+    "id": 30,
+    "count": 3,
+    "name": "Специальный инструмент",
+    "slug": "%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82",
+    "parent": 0
+  },
+  {
+    "id": 16,
+    "count": 18,
+    "name": "Твердосплавные пластины",
+    "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 0
+  },
+  {
+    "id": 107,
+    "count": 6,
+    "name": "Термоусадочный патрон",
+    "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79
+  },
+  {
+    "id": 55,
+    "count": 0,
+    "name": "Торцевые фрезы",
+    "slug": "%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+    "parent": 54
+  },
+  {
+    "id": 66,
+    "count": 503,
+    "name": "Фрезерные патроны",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b",
+    "parent": 29
+  },
+  {
+    "id": 67,
+    "count": 333,
+    "name": "Фрезерные патроны BT (MAS 403)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt",
+    "parent": 66
+  },
+  {
+    "id": 173,
+    "count": 0,
+    "name": "Фрезерные патроны CAT",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-cat",
+    "parent": 29
+  },
+  {
+    "id": 79,
+    "count": 161,
+    "name": "Фрезерные патроны HSK",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk",
+    "parent": 66
+  },
+  {
+    "id": 186,
+    "count": 0,
+    "name": "Фрезерные патроны HSK-F по DIN 69893-F",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-f-%d0%bf%d0%be-din-69893-f",
+    "parent": 79
+  },
+  {
+    "id": 146,
+    "count": 3,
+    "name": "Фрезерные патроны ISO",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso",
+    "parent": 66
+  },
+  {
+    "id": 154,
+    "count": 0,
+    "name": "Фрезерные патроны NT по DIN (2080)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-nt",
+    "parent": 29
+  },
+  {
+    "id": 135,
+    "count": 10,
+    "name": "Фрезерные патроны SK",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk",
+    "parent": 66
+  },
+  {
+    "id": 33,
+    "count": 0,
+    "name": "Фрезерные пластины",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 16
+  },
+  {
+    "id": 26,
+    "count": 0,
+    "name": "Фрезы",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+    "parent": 0
+  },
+  {
+    "id": 54,
+    "count": 0,
+    "name": "Фрезы со сменными пластинами",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8",
+    "parent": 26
+  },
+  {
+    "id": 51,
+    "count": 0,
+    "name": "Центровки",
+    "slug": "%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b2%d0%ba%d0%b8",
+    "parent": 27
+  }
+]

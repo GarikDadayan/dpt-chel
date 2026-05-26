@@ -1,0 +1,17 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "action": "created",
+      "id": 8136,
+      "name": "WCMT Сменные пластины",
+      "variations": 6
+    },
+    {
+      "action": "created",
+      "id": 8143,
+      "name": "WC10.0-13.5-C20-WC02 — Корпуса сверл со сменными пластинами",
+      "variations": 64
+    }
+  ]
+}

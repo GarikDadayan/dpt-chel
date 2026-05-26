@@ -1,0 +1,66 @@
+[
+  {
+    "sku": "TE13-16-2D-C20",
+    "name": "TE 13-16 Dx2 Fast Drill Bit",
+    "variations": 7,
+    "diameters": "13-16",
+    "inner_insert": "XOMT040204 PD",
+    "outer_insert": "SPMT040204 PD"
+  },
+  {
+    "sku": "TE16.5-20-2D-C25",
+    "name": "TE 16.5-20 Dx2 Fast Drill Bit",
+    "variations": 8,
+    "diameters": "16.5-20",
+    "inner_insert": "XOMT060204 PD",
+    "outer_insert": "SPMT060205 PD"
+  },
+  {
+    "sku": "TE20.5-23.5-2D-C25",
+    "name": "TE 20.5-23.5 Dx2 Fast Drill Bit",
+    "variations": 7,
+    "diameters": "20.5-23.5",
+    "inner_insert": "XOMT077205 PD",
+    "outer_insert": "SPMT077208 PD"
+  },
+  {
+    "sku": "TE24-30-2D-C32",
+    "name": "TE 24-30 Dx2 Fast Drill Bit",
+    "variations": 13,
+    "diameters": "24-30",
+    "inner_insert": "XOMT090305 PD",
+    "outer_insert": "SPMT090308 PD"
+  },
+  {
+    "sku": "TE31-35-2D-C32",
+    "name": "TE 31-35 Dx2 Fast Drill Bit",
+    "variations": 5,
+    "diameters": "31-35",
+    "inner_insert": "XOMT111306 PD",
+    "outer_insert": "SPMT111308 PD"
+  },
+  {
+    "sku": "TE36-42-2D-C40",
+    "name": "TE 36-42 Dx2 Fast Drill Bit",
+    "variations": 7,
+    "diameters": "36-42",
+    "inner_insert": "XOMT130406 PD",
+    "outer_insert": "SPMT130410 PD"
+  },
+  {
+    "sku": "TE43-50-2D-C40",
+    "name": "TE 43-50 Dx2 Fast Drill Bit",
+    "variations": 8,
+    "diameters": "43-50",
+    "inner_insert": "XOMT15M508 PD",
+    "outer_insert": "SPMT15M510 PD"
+  },
+  {
+    "sku": "TE51-60-2D-C40",
+    "name": "TE 51-60 Dx2 Fast Drill Bit",
+    "variations": 10,
+    "diameters": "51-60",
+    "inner_insert": "XOMT180508 PD",
+    "outer_insert": "SPMT180510 PD"
+  }
+]

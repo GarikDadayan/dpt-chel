@@ -1,0 +1,27 @@
+{
+  "name": "TPDB-20-3 Crown Drill",
+  "type": "variable",
+  "status": "publish",
+  "description": "<p>TPDB-20-3 Crown Drill — корпусное сверло со сменной режущей пластиной для промышленного сверления. Все размеры этой группы собраны в одной карточке, а нужный вариант выбирается по диаметру D.</p><ul class=\"product-advantages\"><li>Сменная режущая пластина Crown Drill</li><li>Выбор размера по диаметру D</li><li>Подходит для станков с ЧПУ и серийного производства</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной пластиной</td></tr><tr><td>Серия</td><td>TPDB-20-3 Crown Drill</td></tr><tr><td>Глубина сверления</td><td>3D</td></tr><tr><td>Диапазон D</td><td>15.0-17.9 мм</td></tr><tr><td>Хвостовик / группа</td><td>20-3</td></tr></tbody></table><h2>Размеры и варианты</h2><table class=\"spec-table\"><thead><tr><th>Cat.No</th><th>Диаметр (D)</th><th>d1</th><th>d2</th><th>L1</th><th>L2</th><th>L</th><th>Insert</th></tr></thead><tbody><tr><td>TPDB 150-20-3</td><td>15.0~15.4</td><td>20</td><td>25</td><td>45.0</td><td>50</td><td>118</td><td>TPD150B-154B</td></tr><tr><td>TPDB 155-20-3</td><td>15.5~15.9</td><td>20</td><td>25</td><td>46.5</td><td>50</td><td>120</td><td>TPD155B-159B</td></tr><tr><td>TPDB 160-20-3</td><td>16.0~16.4</td><td>20</td><td>25</td><td>48.0</td><td>50</td><td>122</td><td>TPD160B-164B</td></tr><tr><td>TPDB 165-20-3</td><td>16.5~16.9</td><td>20</td><td>25</td><td>49.5</td><td>50</td><td>124</td><td>TPD165B-169B</td></tr><tr><td>TPDB 170-20-3</td><td>17.0~17.4</td><td>20</td><td>25</td><td>51.0</td><td>50</td><td>127</td><td>TPD170B-174B</td></tr><tr><td>TPDB 175-20-3</td><td>17.5~17.9</td><td>20</td><td>25</td><td>52.5</td><td>50</td><td>129</td><td>TPD175B-179B</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+  "short_description": "<p>TPDB-20-3 Crown Drill — сверло со сменной пластиной. Выбор размера по диаметру D.</p>",
+  "categories": [
+    {
+      "id": 27
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Диаметр (D)",
+      "visible": true,
+      "variation": true,
+      "options": [
+        "15.0~15.4",
+        "15.5~15.9",
+        "16.0~16.4",
+        "16.5~16.9",
+        "17.0~17.4",
+        "17.5~17.9"
+      ]
+    }
+  ]
+}

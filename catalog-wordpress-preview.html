@@ -1,0 +1,298 @@
+<!-- wp:html -->
+<style>
+  .dpt-catalog,
+  .dpt-catalog * {
+    box-sizing: border-box;
+  }
+
+  .dpt-catalog {
+    --dpt-accent: #ff6a00;
+    --dpt-title: #17273b;
+    --dpt-text: #334770;
+    --dpt-muted: #6c7890;
+    --dpt-bg: #f5f6f8;
+    --dpt-card: #ffffff;
+    --dpt-border: rgba(23, 39, 59, 0.1);
+    --dpt-shadow: 0 10px 34px rgba(23, 39, 59, 0.09);
+    --dpt-shadow-hover: 0 20px 44px rgba(255, 106, 0, 0.22);
+    --dpt-font: "Jost", "Segoe UI", Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    padding: 76px 18px;
+    color: var(--dpt-text);
+    font-family: var(--dpt-font);
+    background:
+      radial-gradient(circle at 12% 8%, rgba(255, 106, 0, 0.1), transparent 28%),
+      linear-gradient(90deg, rgba(23, 39, 59, 0.035) 1px, transparent 1px),
+      linear-gradient(rgba(23, 39, 59, 0.035) 1px, transparent 1px),
+      var(--dpt-bg);
+    background-size: auto, 34px 34px, 34px 34px, auto;
+  }
+
+  .dpt-catalog__wrap {
+    width: min(100%, 1140px);
+  }
+
+  .dpt-catalog__head {
+    max-width: 760px;
+    margin: 0 auto 38px;
+    text-align: center;
+  }
+
+  .dpt-catalog__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    color: var(--dpt-accent);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .dpt-catalog__eyebrow::before,
+  .dpt-catalog__eyebrow::after {
+    content: "";
+    width: 30px;
+    height: 2px;
+    border-radius: 999px;
+    background: currentColor;
+  }
+
+  .dpt-catalog__title {
+    margin: 0;
+    color: var(--dpt-title);
+    font-size: clamp(32px, 4.6vw, 56px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+  }
+
+  .dpt-catalog__subtitle {
+    max-width: 680px;
+    margin: 15px auto 0;
+    color: var(--dpt-muted);
+    font-size: 18px;
+    line-height: 1.65;
+  }
+
+  .dpt-catalog__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .dpt-catalog__card {
+    position: relative;
+    display: flex;
+    min-height: 292px;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 22px 28px 30px;
+    color: var(--dpt-title);
+    text-decoration: none;
+    background: var(--dpt-card);
+    border: 1px solid var(--dpt-border);
+    border-radius: 20px;
+    box-shadow: var(--dpt-shadow);
+    isolation: isolate;
+    transition:
+      transform 0.25s ease,
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .dpt-catalog__card::before {
+    content: "";
+    position: absolute;
+    top: -62px;
+    right: -48px;
+    z-index: -1;
+    width: 164px;
+    height: 164px;
+    border-radius: 50%;
+    background: rgba(255, 106, 0, 0.12);
+    transition: transform 0.25s ease, background-color 0.25s ease;
+  }
+
+  .dpt-catalog__card::after {
+    content: "";
+    position: absolute;
+    right: 30px;
+    bottom: 34px;
+    width: 42px;
+    height: 42px;
+    border-top: 3px solid currentColor;
+    border-right: 3px solid currentColor;
+    opacity: 0.18;
+    transform: rotate(45deg);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .dpt-catalog__folder {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    height: 148px;
+    align-items: center;
+    justify-content: center;
+    margin: -4px -8px 18px;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .dpt-catalog__folder img {
+    max-width: 100%;
+    max-height: 132px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 14px 14px rgba(23, 39, 59, 0.14));
+    transition: transform 0.25s ease, filter 0.25s ease;
+  }
+
+  .dpt-catalog__content {
+    position: relative;
+    z-index: 1;
+    display: block;
+    padding: 0 54px;
+    text-align: center;
+  }
+
+  .dpt-catalog__code {
+    display: block;
+    color: inherit;
+    font-size: clamp(46px, 5.4vw, 70px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+  }
+
+  .dpt-catalog__card:hover,
+  .dpt-catalog__card:focus-visible {
+    color: #ffffff;
+    background: var(--dpt-accent);
+    border-color: var(--dpt-accent);
+    box-shadow: var(--dpt-shadow-hover);
+    transform: translateY(-8px);
+    outline: none;
+  }
+
+  .dpt-catalog__card:hover::before,
+  .dpt-catalog__card:focus-visible::before {
+    background: rgba(255, 255, 255, 0.16);
+    transform: scale(1.18);
+  }
+
+  .dpt-catalog__card:hover::after,
+  .dpt-catalog__card:focus-visible::after {
+    opacity: 0.5;
+    transform: translateX(6px) rotate(45deg);
+  }
+
+  .dpt-catalog__card:hover .dpt-catalog__folder,
+  .dpt-catalog__card:focus-visible .dpt-catalog__folder {
+    background: rgba(255, 255, 255, 0.96);
+    transform: translateY(-2px);
+  }
+
+  .dpt-catalog__card:hover .dpt-catalog__folder img,
+  .dpt-catalog__card:focus-visible .dpt-catalog__folder img {
+    filter: drop-shadow(0 18px 18px rgba(23, 39, 59, 0.2));
+    transform: scale(1.06);
+  }
+
+  @media (max-width: 900px) {
+    .dpt-catalog {
+      padding: 62px 16px;
+    }
+
+    .dpt-catalog__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    .dpt-catalog {
+      padding: 46px 14px;
+    }
+
+    .dpt-catalog__head {
+      margin-bottom: 28px;
+    }
+
+    .dpt-catalog__eyebrow {
+      font-size: 12px;
+    }
+
+    .dpt-catalog__eyebrow::before,
+    .dpt-catalog__eyebrow::after {
+      width: 20px;
+    }
+
+    .dpt-catalog__subtitle {
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .dpt-catalog__grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .dpt-catalog__card {
+      min-height: 252px;
+      padding: 24px;
+      border-radius: 18px;
+    }
+
+    .dpt-catalog__content {
+      padding: 0 42px;
+    }
+
+    .dpt-catalog__folder {
+      height: 132px;
+    }
+  }
+</style>
+
+<section class="dpt-catalog" aria-labelledby="dpt-catalog-title">
+  <div class="dpt-catalog__wrap">
+    <header class="dpt-catalog__head">
+      <div class="dpt-catalog__eyebrow">Основные разделы</div>
+      <h1 class="dpt-catalog__title" id="dpt-catalog-title">Каталог промышленного инструмента</h1>
+      <p class="dpt-catalog__subtitle">Выберите тип инструментальной оснастки и перейдите к товарам нужной категории.</p>
+    </header>
+
+    <div class="dpt-catalog__grid">
+      <a class="dpt-catalog__card" href="/catalog/bt/" aria-label="Перейти в раздел BT">
+        <span class="dpt-catalog__folder" aria-hidden="true"><img src="https://dpt-chel.ru/wp-content/uploads/2026/04/BT-PHC-1-300x300.png" alt=""></span>
+        <span class="dpt-catalog__content">
+          <span class="dpt-catalog__code">BT</span>
+        </span>
+      </a>
+
+      <a class="dpt-catalog__card" href="/catalog/sk/" aria-label="Перейти в раздел SK">
+        <span class="dpt-catalog__folder" aria-hidden="true"><img src="https://dpt-chel.ru/wp-content/uploads/2026/04/image.EFYZN3_-300x300.png" alt=""></span>
+        <span class="dpt-catalog__content">
+          <span class="dpt-catalog__code">SK</span>
+        </span>
+      </a>
+
+      <a class="dpt-catalog__card" href="/catalog/hsk/" aria-label="Перейти в раздел HSK">
+        <span class="dpt-catalog__folder" aria-hidden="true"><img src="https://dpt-chel.ru/wp-content/uploads/2026/04/HSK-A-SF-4.5°-2-300x280.png" alt=""></span>
+        <span class="dpt-catalog__content">
+          <span class="dpt-catalog__code">HSK</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- /wp:html -->

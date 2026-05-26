@@ -1,0 +1,83 @@
+{
+  "excel_file": "/home/garik/Рабочий стол/dpt-chel/Разделы каталога.xlsx",
+  "top_level_from_excel": [
+    {
+      "name": "Точение",
+      "excel_value": "ТОЧЕНИЕ",
+      "cell": "D5"
+    },
+    {
+      "name": "Обработка отверстий",
+      "excel_value": "ОБРАБОТКА ОТВЕРСТИЙ",
+      "cell": "B56"
+    },
+    {
+      "name": "Фрезерование",
+      "excel_value": "ФРЕЗЕРОВНИЕ",
+      "cell": "O7"
+    },
+    {
+      "name": "Оснастка для станков",
+      "excel_value": "ОСНАСТКА ДЛЯ СТАНКОВ",
+      "cell": "W6"
+    },
+    {
+      "name": "Специальный инструмент",
+      "excel_value": "Специаотный инструмент",
+      "cell": "N70"
+    }
+  ],
+  "live_root_categories": [
+    {
+      "id": 484,
+      "name": "Антивибрационные оправки",
+      "count": 0,
+      "slug": "%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-2"
+    },
+    {
+      "id": 27,
+      "name": "Обработка отверстий",
+      "count": 269,
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+    },
+    {
+      "id": 29,
+      "name": "Оснастка для станков",
+      "count": 531,
+      "slug": "%d0%be%d1%81%d0%bd%d0%b0%d1%81%d1%82%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2"
+    },
+    {
+      "id": 30,
+      "name": "Специальный инструмент",
+      "count": 3,
+      "slug": "%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82"
+    },
+    {
+      "id": 16,
+      "name": "Точение",
+      "count": 18,
+      "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5"
+    },
+    {
+      "id": 26,
+      "name": "Фрезерование",
+      "count": 0,
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b"
+    }
+  ],
+  "missing_live_roots": [],
+  "extra_live_roots": [
+    {
+      "id": 484,
+      "name": "Антивибрационные оправки",
+      "count": 0,
+      "slug": "%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-2",
+      "found_in_excel": true,
+      "excel_cell": "U52"
+    }
+  ],
+  "notes": [
+    "Excel parser reads cell text from sheet1.xml; workbook is a visual multi-column map, not a normalized table.",
+    "No WooCommerce category tree changes were made by this report."
+  ]
+}

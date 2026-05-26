@@ -1,0 +1,60 @@
+{
+  "name": "TPDB-3D Crown Drill",
+  "type": "variable",
+  "status": "publish",
+  "description": "<p>TPDB-3D Crown Drill — корпусное сверло со сменной режущей пластиной для промышленного сверления. Один товар объединяет все размеры серии, а нужный вариант выбирается по диаметру D.</p><ul class=\"product-advantages\"><li>Сменная режущая пластина Crown Drill</li><li>Выбор размера по диаметру D</li><li>Подходит для станков с ЧПУ и серийного производства</li><li>Все размеры собраны в одной карточке товара</li></ul><div class=\"stock-info\"><div class=\"stock-title\">Под заказ</div><div class=\"stock-item\">Срок поставки: 21-28 дней</div><div class=\"stock-item\">Прямые поставки от производителя</div></div><h2>Характеристики</h2><table class=\"spec-table\"><tbody><tr><td>Тип товара</td><td>Сверло со сменной пластиной</td></tr><tr><td>Серия</td><td>TPDB-3D Crown Drill</td></tr><tr><td>Глубина сверления</td><td>3D</td></tr><tr><td>Диапазон D</td><td>10.0-32.9 мм</td></tr><tr><td>Пластина</td><td>Подбирается по выбранному размеру</td></tr></tbody></table><h2>Размеры и варианты</h2><table class=\"spec-table\"><thead><tr><th>Cat.No</th><th>Диаметр (D)</th><th>d1</th><th>d2</th><th>L1</th><th>L2</th><th>L</th><th>Insert</th></tr></thead><tbody><tr><td>TPDB 100-16-3</td><td>10.0~10.4</td><td>16</td><td>20</td><td>30.0</td><td>48</td><td>95</td><td>TPD100B-104B</td></tr><tr><td>TPDB 105-16-3</td><td>10.5~10.9</td><td>16</td><td>20</td><td>31.5</td><td>48</td><td>96</td><td>TPD105B-109B</td></tr><tr><td>TPDB 110-16-3</td><td>11.0~11.4</td><td>16</td><td>20</td><td>33.0</td><td>48</td><td>98</td><td>TPD110B-114B</td></tr><tr><td>TPDB 115-16-3</td><td>11.5~11.9</td><td>16</td><td>20</td><td>34.5</td><td>48</td><td>99</td><td>TPD115B-119B</td></tr><tr><td>TPDB 120-16-3</td><td>12.0~12.4</td><td>16</td><td>20</td><td>36.0</td><td>48</td><td>102</td><td>TPD120B-124B</td></tr><tr><td>TPDB 125-16-3</td><td>12.5~12.9</td><td>16</td><td>20</td><td>37.5</td><td>48</td><td>104</td><td>TPD125B-129B</td></tr><tr><td>TPDB 130-16-3</td><td>13.0~13.4</td><td>16</td><td>20</td><td>39.0</td><td>48</td><td>107</td><td>TPD130B-134B</td></tr><tr><td>TPDB 135-16-3</td><td>13.5~13.9</td><td>16</td><td>20</td><td>40.5</td><td>48</td><td>109</td><td>TPD135B-139B</td></tr><tr><td>TPDB 140-16-3</td><td>14.0~14.4</td><td>16</td><td>20</td><td>42.0</td><td>48</td><td>111</td><td>TPD140B-144B</td></tr><tr><td>TPDB 145-16-3</td><td>14.5~14.9</td><td>16</td><td>20</td><td>43.5</td><td>48</td><td>114</td><td>TPD145B-149B</td></tr><tr><td>TPDB 150-20-3</td><td>15.0~15.4</td><td>20</td><td>25</td><td>45.0</td><td>50</td><td>118</td><td>TPD150B-154B</td></tr><tr><td>TPDB 155-20-3</td><td>15.5~15.9</td><td>20</td><td>25</td><td>46.5</td><td>50</td><td>120</td><td>TPD155B-159B</td></tr><tr><td>TPDB 160-20-3</td><td>16.0~16.4</td><td>20</td><td>25</td><td>48.0</td><td>50</td><td>122</td><td>TPD160B-164B</td></tr><tr><td>TPDB 165-20-3</td><td>16.5~16.9</td><td>20</td><td>25</td><td>49.5</td><td>50</td><td>124</td><td>TPD165B-169B</td></tr><tr><td>TPDB 170-20-3</td><td>17.0~17.4</td><td>20</td><td>25</td><td>51.0</td><td>50</td><td>127</td><td>TPD170B-174B</td></tr><tr><td>TPDB 175-20-3</td><td>17.5~17.9</td><td>20</td><td>25</td><td>52.5</td><td>50</td><td>129</td><td>TPD175B-179B</td></tr><tr><td>TPDB 180-25-3</td><td>18.0~18.4</td><td>25</td><td>33</td><td>54.0</td><td>56</td><td>137</td><td>TPD180B-184B</td></tr><tr><td>TPDB 185-25-3</td><td>18.5~18.9</td><td>25</td><td>33</td><td>56.5</td><td>56</td><td>139</td><td>TPD185B-189B</td></tr><tr><td>TPDB 190-25-3</td><td>19.0~19.4</td><td>25</td><td>33</td><td>57.0</td><td>56</td><td>142</td><td>TPD190B-194B</td></tr><tr><td>TPDB 195-25-3</td><td>19.5~19.9</td><td>25</td><td>33</td><td>58.5</td><td>56</td><td>144</td><td>TPD195B-199B</td></tr><tr><td>TPDB 200-25-3</td><td>20.0~20.4</td><td>25</td><td>33</td><td>60.0</td><td>56</td><td>146</td><td>TPD200B-204B</td></tr><tr><td>TPDB 205-25-3</td><td>20.5~20.9</td><td>25</td><td>33</td><td>61.5</td><td>56</td><td>148</td><td>TPD205B-209B</td></tr><tr><td>TPDB 210-25-3</td><td>21.0~21.4</td><td>25</td><td>33</td><td>63.0</td><td>60</td><td>151</td><td>TPD210B-214B</td></tr><tr><td>TPDB 215-25-3</td><td>21.5~21.9</td><td>25</td><td>33</td><td>64.5</td><td>60</td><td>153</td><td>TPD215B-219B</td></tr><tr><td>TPDB 220-25-3</td><td>22.0~22.4</td><td>25</td><td>33</td><td>66.0</td><td>60</td><td>155</td><td>TPD220B-224B</td></tr><tr><td>TPDB 225-25-3</td><td>22.5~22.9</td><td>25</td><td>33</td><td>67.5</td><td>60</td><td>157</td><td>TPD225B-229B</td></tr><tr><td>TPDB 230-25-3</td><td>23.0~23.4</td><td>25</td><td>33</td><td>69.0</td><td>60</td><td>160</td><td>TPD230B-234B</td></tr><tr><td>TPDB 235-25-3</td><td>23.5~23.9</td><td>25</td><td>33</td><td>70.5</td><td>60</td><td>162</td><td>TPD235B-239B</td></tr><tr><td>TPDB 240-32-3</td><td>24.0~24.4</td><td>32</td><td>43</td><td>72.0</td><td>60</td><td>168</td><td>TPD240B-244B</td></tr><tr><td>TPDB 245-32-3</td><td>24.5~24.9</td><td>32</td><td>43</td><td>73.5</td><td>60</td><td>170</td><td>TPD245B-249B</td></tr><tr><td>TPDB 250-32-3</td><td>25.0~25.4</td><td>32</td><td>43</td><td>75.0</td><td>60</td><td>173</td><td>TPD250B-254B</td></tr><tr><td>TPDB 255-32-3</td><td>25.5~25.9</td><td>32</td><td>43</td><td>76.5</td><td>60</td><td>175</td><td>TPD255B-259B</td></tr><tr><td>TPDB 260-32-3</td><td>26.0~26.9</td><td>32</td><td>43</td><td>78.0</td><td>60</td><td>177</td><td>TPD260B-269B</td></tr><tr><td>TPDB 270-32-3</td><td>27.0~27.9</td><td>32</td><td>43</td><td>81.0</td><td>60</td><td>182</td><td>TPD270B-279B</td></tr><tr><td>TPDB 280-32-3</td><td>28.0~28.9</td><td>32</td><td>43</td><td>84.0</td><td>60</td><td>186</td><td>TPD280B-289B</td></tr><tr><td>TPDB 290-32-3</td><td>29.0~29.9</td><td>32</td><td>43</td><td>87.0</td><td>60</td><td>191</td><td>TPD290B-299B</td></tr><tr><td>TPDB 300-32-3</td><td>30.0~30.9</td><td>32</td><td>43</td><td>90.0</td><td>60</td><td>194</td><td>TPD300B-309B</td></tr><tr><td>TPDB 310-32-3</td><td>31.0~31.9</td><td>32</td><td>43</td><td>93.0</td><td>60</td><td>199</td><td>TPD310B-319B</td></tr><tr><td>TPDB 320-32-3</td><td>32.0~32.9</td><td>32</td><td>43</td><td>96.0</td><td>60</td><td>201</td><td>TPD320B-329B</td></tr></tbody></table><h2>Доставка и оплата</h2><div class=\"delivery-box\"><p><strong>Доставка:</strong> по России транспортными компаниями.<br><strong>Срок поставки:</strong> 21-28 дней.<br><strong>Оплата:</strong> безналичный расчет.<br><strong>Подбор:</strong> поможем подобрать совместимую пластину и размер.</p></div>",
+  "short_description": "<p>TPDB-3D Crown Drill — сверло со сменной пластиной. Один товар с выбором размера по диаметру D.</p>",
+  "categories": [
+    {
+      "id": 27
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Диаметр (D)",
+      "visible": true,
+      "variation": true,
+      "options": [
+        "10.0~10.4",
+        "10.5~10.9",
+        "11.0~11.4",
+        "11.5~11.9",
+        "12.0~12.4",
+        "12.5~12.9",
+        "13.0~13.4",
+        "13.5~13.9",
+        "14.0~14.4",
+        "14.5~14.9",
+        "15.0~15.4",
+        "15.5~15.9",
+        "16.0~16.4",
+        "16.5~16.9",
+        "17.0~17.4",
+        "17.5~17.9",
+        "18.0~18.4",
+        "18.5~18.9",
+        "19.0~19.4",
+        "19.5~19.9",
+        "20.0~20.4",
+        "20.5~20.9",
+        "21.0~21.4",
+        "21.5~21.9",
+        "22.0~22.4",
+        "22.5~22.9",
+        "23.0~23.4",
+        "23.5~23.9",
+        "24.0~24.4",
+        "24.5~24.9",
+        "25.0~25.4",
+        "25.5~25.9",
+        "26.0~26.9",
+        "27.0~27.9",
+        "28.0~28.9",
+        "29.0~29.9",
+        "30.0~30.9",
+        "31.0~31.9",
+        "32.0~32.9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "products": [
+    {
+      "name": "Цанговый патрон ISO40 ER20",
+      "type": "variable",
+      "price_cny": "165",
+      "description": "<p>Цанговый патрон ISO40 ER20 предназначен для надежной фиксации режущего инструмента на станках с ЧПУ. Обеспечивает точную посадку, стабильную работу и удобный подбор длины под задачу.</p>",
+      "short_description": "",
+      "categories": [
+        { "name": "Патроны ISO" }
+      ],
+      "attributes": [
+        {
+          "name": "Длина",
+          "variation": true,
+          "options": ["70", "100", "120"]
+        }
+      ],
+      "variations": [
+        {
+          "price_cny": "165",
+          "attributes": [{ "name": "Длина", "option": "70" }],
+          "meta_data": []
+        },
+        {
+          "price_cny": "175",
+          "attributes": [{ "name": "Длина", "option": "100" }],
+          "meta_data": []
+        },
+        {
+          "price_cny": "185",
+          "attributes": [{ "name": "Длина", "option": "120" }],
+          "meta_data": []
+        }
+      ]
+    }
+  ]
+}

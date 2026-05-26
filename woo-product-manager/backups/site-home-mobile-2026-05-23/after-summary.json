@@ -1,0 +1,7 @@
+{
+  "has_mobile_fix_style": true,
+  "has_mobile_fix_script": true,
+  "has_auth_gate": true,
+  "has_show_more": true,
+  "has_catalog_cta": true
+}

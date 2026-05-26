@@ -1,0 +1,235 @@
+[
+  {
+    "id": 4180,
+    "sku": "TE13-16-2D-C20",
+    "type": "te",
+    "variations": 7
+  },
+  {
+    "id": 4188,
+    "sku": "TE16.5-20-2D-C25",
+    "type": "te",
+    "variations": 8
+  },
+  {
+    "id": 4118,
+    "sku": "HLD125-135-16A-C",
+    "type": "hld-variable",
+    "delete": 18,
+    "create": 3
+  },
+  {
+    "id": 4122,
+    "sku": "HLD136-145-16A-B",
+    "type": "hld-variable",
+    "delete": 12,
+    "create": 3
+  },
+  {
+    "id": 4126,
+    "sku": "HLD146-156-16A-A",
+    "type": "hld-variable",
+    "delete": 15,
+    "create": 3
+  },
+  {
+    "id": 4332,
+    "sku": "HLD159-180-20A-1",
+    "type": "hld-variable",
+    "delete": 30,
+    "create": 3
+  },
+  {
+    "id": 4336,
+    "sku": "HLD183-198-25A-2",
+    "type": "hld-variable",
+    "delete": 18,
+    "create": 3
+  },
+  {
+    "id": 4340,
+    "sku": "HLD200-220-25A-3",
+    "type": "hld-variable",
+    "delete": 24,
+    "create": 3
+  },
+  {
+    "id": 4344,
+    "sku": "HLD222-240-25A-4",
+    "type": "hld-variable",
+    "delete": 21,
+    "create": 3
+  },
+  {
+    "id": 4348,
+    "sku": "HLD245-260-32A-5",
+    "type": "hld-variable",
+    "delete": 15,
+    "create": 3
+  },
+  {
+    "id": 4352,
+    "sku": "HLD262-280-32A-6",
+    "type": "hld-variable",
+    "delete": 15,
+    "create": 3
+  },
+  {
+    "id": 4356,
+    "sku": "HLD281-300-32A-7",
+    "type": "hld-variable",
+    "delete": 15,
+    "create": 3
+  },
+  {
+    "id": 4360,
+    "sku": "HLD302-320-32A-8",
+    "type": "hld-variable",
+    "delete": 12,
+    "create": 3
+  },
+  {
+    "id": 4364,
+    "sku": "HLD325-360-40A-9",
+    "type": "hld-variable",
+    "delete": 27,
+    "create": 3
+  },
+  {
+    "id": 4368,
+    "sku": "HLD370-400-40A-10",
+    "type": "hld-variable",
+    "delete": 24,
+    "create": 3
+  },
+  {
+    "id": 4372,
+    "sku": "HLD125-135-16A-7D-C",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4373,
+    "sku": "HLD136-145-16A-7D-B",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4374,
+    "sku": "HLD146-156-16A-7D-A",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4375,
+    "sku": "HLD159-180-20A-7D-1",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4376,
+    "sku": "HLD183-198-25A-7D-2",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4377,
+    "sku": "HLD200-220-25A-7D-3",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4378,
+    "sku": "HLD222-240-25A-7D-4",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4379,
+    "sku": "HLD245-260-32A-7D-5",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4380,
+    "sku": "HLD262-280-32A-7D-6",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4381,
+    "sku": "HLD281-300-32A-7D-7",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4382,
+    "sku": "HLD302-320-32A-7D-8",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4383,
+    "sku": "HLD325-360-40A-7D-9",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4384,
+    "sku": "HLD370-400-40A-7D-10",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4385,
+    "sku": "HLD125-135-16A-10D-C",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4386,
+    "sku": "HLD136-145-16A-10D-B",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4387,
+    "sku": "HLD146-156-16A-10D-A",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4388,
+    "sku": "HLD159-180-20A-10D-1",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4389,
+    "sku": "HLD183-198-25A-10D-2",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4390,
+    "sku": "HLD200-220-25A-10D-3",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4391,
+    "sku": "HLD222-240-25A-10D-4",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4392,
+    "sku": "HLD245-260-32A-10D-5",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4393,
+    "sku": "HLD262-280-32A-10D-6",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4394,
+    "sku": "HLD281-300-32A-10D-7",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4395,
+    "sku": "HLD302-320-32A-10D-8",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4396,
+    "sku": "HLD325-360-40A-10D-9",
+    "type": "hld-simple"
+  },
+  {
+    "id": 4397,
+    "sku": "HLD370-400-40A-10D-10",
+    "type": "hld-simple"
+  }
+]

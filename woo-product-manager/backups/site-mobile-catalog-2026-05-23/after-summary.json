@@ -1,0 +1,15 @@
+{
+  "css_1.9.20": true,
+  "js_1.9.20": true,
+  "catalog_toggle": true,
+  "catalog_item_wrapper": true,
+  "top_levels": {
+    "Точение": true,
+    "Обработка отверстий": true,
+    "Фрезерование": true,
+    "Оснастка для станков": true,
+    "Специальный инструмент": true
+  },
+  "show_more": true,
+  "catalog_cta": true
+}

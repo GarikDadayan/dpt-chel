@@ -1,0 +1,2480 @@
+{
+  "summary": {
+    "excel_unique_values": 518,
+    "live_categories": 103,
+    "extra_roots": 0,
+    "missing_roots": 1,
+    "live_not_in_excel_count": 37,
+    "excel_not_live_count": 440
+  },
+  "root_check": {
+    "allowed_roots": [
+      "Обработка отверстий",
+      "Оснастка для станков",
+      "Специальный инструмент",
+      "Точение",
+      "Фрезерование"
+    ],
+    "live_roots": [
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "count": 269
+      },
+      {
+        "id": 29,
+        "name": "Оснастка для станков",
+        "count": 531
+      },
+      {
+        "id": 30,
+        "name": "Специальный инструмент",
+        "count": 3
+      },
+      {
+        "id": 16,
+        "name": "Точение",
+        "count": 18
+      }
+    ],
+    "extra_roots": [],
+    "missing_roots": [
+      "Фрезерование"
+    ]
+  },
+  "live_not_in_excel": [
+    {
+      "id": 687,
+      "name": "2D-TE",
+      "norm": "2d te",
+      "parent": 690,
+      "count": 9,
+      "path": "Обработка отверстий / Корпуса сверл со сменными пластинами / 2D / 2D-TE"
+    },
+    {
+      "id": 678,
+      "name": "2D-WC",
+      "norm": "2d wc",
+      "parent": 690,
+      "count": 5,
+      "path": "Обработка отверстий / Корпуса сверл со сменными пластинами / 2D / 2D-WC"
+    },
+    {
+      "id": 243,
+      "name": "2DSP",
+      "norm": "2dsp",
+      "parent": 690,
+      "count": 8,
+      "path": "Обработка отверстий / Корпуса сверл со сменными пластинами / 2D / 2DSP"
+    },
+    {
+      "id": 688,
+      "name": "3D-TE",
+      "norm": "3d te",
+      "parent": 244,
+      "count": 10,
+      "path": "Обработка отверстий / Корпуса сверл со сменными пластинами / 3D / 3D-TE"
+    },
+    {
+      "id": 689,
+      "name": "4D-TE",
+      "norm": "4d te",
+      "parent": 245,
+      "count": 9,
+      "path": "Обработка отверстий / Корпуса сверл со сменными пластинами / 4D / 4D-TE"
+    },
+    {
+      "id": 114,
+      "name": "BT-APU (сверлильный быстрозажимной патрон) конус MAS 403",
+      "norm": "bt apu конус mas 403",
+      "parent": 67,
+      "count": 7,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-APU (сверлильный быстрозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 121,
+      "name": "BT-BOM (оправка с винтовым держателем концевой фрезы) конус MAS 403",
+      "norm": "bt bom конус mas 403",
+      "parent": 67,
+      "count": 3,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-BOM (оправка с винтовым держателем концевой фрезы) конус MAS 403"
+    },
+    {
+      "id": 115,
+      "name": "BT-CPU (прецизионный сверлильный патрон) конус MAS 403",
+      "norm": "bt cpu конус mas 403",
+      "parent": 67,
+      "count": 4,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-CPU (прецизионный сверлильный патрон) конус MAS 403"
+    },
+    {
+      "id": 72,
+      "name": "BT-ER (цанговый патрон) MAS 403",
+      "norm": "bt er mas 403",
+      "parent": 67,
+      "count": 30,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-ER (цанговый патрон) MAS 403"
+    },
+    {
+      "id": 108,
+      "name": "BT-ERM (цанговый патрон) конус MAS 403",
+      "norm": "bt erm конус mas 403",
+      "parent": 67,
+      "count": 3,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-ERM (цанговый патрон) конус MAS 403"
+    },
+    {
+      "id": 112,
+      "name": "BT-FMA (патрон для насадных фрез) конус MAS 403",
+      "norm": "bt fma конус mas 403",
+      "parent": 67,
+      "count": 14,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-FMA (патрон для насадных фрез) конус MAS 403"
+    },
+    {
+      "id": 77,
+      "name": "BT-FMB (патрон для торцевых фрез) MAS 403",
+      "norm": "bt fmb mas 403",
+      "parent": 67,
+      "count": 21,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-FMB (патрон для торцевых фрез) MAS 403"
+    },
+    {
+      "id": 73,
+      "name": "BT-GER (высокоскоростной цанговый патрон) MAS 403",
+      "norm": "bt ger mas 403",
+      "parent": 67,
+      "count": 15,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-GER (высокоскоростной цанговый патрон) MAS 403"
+    },
+    {
+      "id": 69,
+      "name": "BT-HCS (гидравлический фрезерный патрон) конус MAS 403",
+      "norm": "bt hcs конус mas 403",
+      "parent": 67,
+      "count": 20,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-HCS (гидравлический фрезерный патрон) конус MAS 403"
+    },
+    {
+      "id": 120,
+      "name": "BT-M",
+      "norm": "bt m",
+      "parent": 67,
+      "count": 3,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-M"
+    },
+    {
+      "id": 76,
+      "name": "BT-MC (силовой цанговый патрон) конус MAS 403",
+      "norm": "bt mc конус mas 403",
+      "parent": 67,
+      "count": 8,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-MC (силовой цанговый патрон) конус MAS 403"
+    },
+    {
+      "id": 126,
+      "name": "BT-MTA (сверлильный патрон с конусом Морзе и лапкой) конус MAS 403",
+      "norm": "bt mta конус mas 403",
+      "parent": 67,
+      "count": 10,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-MTA (сверлильный патрон с конусом Морзе и лапкой) конус MAS 403"
+    },
+    {
+      "id": 68,
+      "name": "BT-PHC (гидропластовый патрон) конус MAS 403",
+      "norm": "bt phc конус mas 403",
+      "parent": 67,
+      "count": 47,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-PHC (гидропластовый патрон) конус MAS 403"
+    },
+    {
+      "id": 130,
+      "name": "BT-SCA (патрон для крепления дисковых фрез) конус MAS 403",
+      "norm": "bt sca конус mas 403",
+      "parent": 67,
+      "count": 8,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SCA (патрон для крепления дисковых фрез) конус MAS 403"
+    },
+    {
+      "id": 71,
+      "name": "BT-SF 3° (гидропластовый патрон) конус MAS 403",
+      "norm": "bt sf 3 конус mas 403",
+      "parent": 67,
+      "count": 30,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 3° (гидропластовый патрон) конус MAS 403"
+    },
+    {
+      "id": 70,
+      "name": "BT-SF 4.5° (гидропластовый патрон) конус MAS 403",
+      "norm": "bt sf 4 5 конус mas 403",
+      "parent": 67,
+      "count": 42,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 4.5° (гидропластовый патрон) конус MAS 403"
+    },
+    {
+      "id": 125,
+      "name": "BT-SLA (патрон Weldon) конус MAS 403",
+      "norm": "bt sla конус mas 403",
+      "parent": 67,
+      "count": 9,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SLA (патрон Weldon) конус MAS 403"
+    },
+    {
+      "id": 131,
+      "name": "BT-SLK (термоусадочный патрон) конус MAS 403",
+      "norm": "bt slk конус mas 403",
+      "parent": 67,
+      "count": 12,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SLK (термоусадочный патрон) конус MAS 403"
+    },
+    {
+      "id": 410,
+      "name": "BT30-ER (цанговый патрон) конус MAS 403",
+      "norm": "bt30 er конус mas 403",
+      "parent": 72,
+      "count": 5,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-ER (цанговый патрон) MAS 403 / BT30-ER (цанговый патрон) конус MAS 403"
+    },
+    {
+      "id": 416,
+      "name": "BT30-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt30 sf конус mas 403",
+      "parent": 70,
+      "count": 12,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 4.5° (гидропластовый патрон) конус MAS 403 / BT30-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 419,
+      "name": "BT30-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt30 sf конус mas 403",
+      "parent": 71,
+      "count": 7,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 3° (гидропластовый патрон) конус MAS 403 / BT30-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 411,
+      "name": "BT40-ER (цанговый патрон) конус MAS 403",
+      "norm": "bt40 er конус mas 403",
+      "parent": 72,
+      "count": 14,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-ER (цанговый патрон) MAS 403 / BT40-ER (цанговый патрон) конус MAS 403"
+    },
+    {
+      "id": 417,
+      "name": "BT40-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt40 sf конус mas 403",
+      "parent": 70,
+      "count": 13,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 4.5° (гидропластовый патрон) конус MAS 403 / BT40-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 420,
+      "name": "BT40-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt40 sf конус mas 403",
+      "parent": 71,
+      "count": 12,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 3° (гидропластовый патрон) конус MAS 403 / BT40-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 418,
+      "name": "BT50-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt50 sf конус mas 403",
+      "parent": 70,
+      "count": 17,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 4.5° (гидропластовый патрон) конус MAS 403 / BT50-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 421,
+      "name": "BT50-SF (термозажимной патрон) конус MAS 403",
+      "norm": "bt50 sf конус mas 403",
+      "parent": 71,
+      "count": 11,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны BT/BBT / BT-SF 3° (гидропластовый патрон) конус MAS 403 / BT50-SF (термозажимной патрон) конус MAS 403"
+    },
+    {
+      "id": 95,
+      "name": "HSK-A APU",
+      "norm": "hsk a apu",
+      "parent": 79,
+      "count": 5,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны HSK-A / HSK-A APU"
+    },
+    {
+      "id": 96,
+      "name": "HSK-A CPU",
+      "norm": "hsk a cpu",
+      "parent": 79,
+      "count": 4,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны HSK-A / HSK-A CPU"
+    },
+    {
+      "id": 107,
+      "name": "HSK-A SLK",
+      "norm": "hsk a slk",
+      "parent": 79,
+      "count": 6,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны HSK-A / HSK-A SLK"
+    },
+    {
+      "id": 165,
+      "name": "ISO-ER",
+      "norm": "iso er",
+      "parent": 146,
+      "count": 3,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны ISO / ISO-ER"
+    },
+    {
+      "id": 30,
+      "name": "Специальный инструмент",
+      "norm": "специальный инструмент",
+      "parent": 0,
+      "count": 3,
+      "path": "Специальный инструмент"
+    },
+    {
+      "id": 146,
+      "name": "Фрезерные патроны ISO",
+      "norm": "фрезерные патроны iso",
+      "parent": 66,
+      "count": 32,
+      "path": "Оснастка для станков / Фрезерные патроны / Фрезерные патроны ISO"
+    }
+  ],
+  "excel_not_live": [
+    {
+      "value": "ФРЕЗЕРОВНИЕ",
+      "cells": [
+        "O7"
+      ],
+      "count": 1
+    },
+    {
+      "value": "ISO Точение",
+      "cells": [
+        "H9"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Обработка плоскостей",
+      "cells": [
+        "R9"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Цанговые патроны BT/BBT",
+      "cells": [
+        "AC10"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-ER (цанговый патрон)",
+      "cells": [
+        "AD11"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT-ER (цанговый патрон)",
+      "cells": [
+        "AF11"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-ER",
+      "cells": [
+        "AE12"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT30-ER",
+      "cells": [
+        "AG12"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-ER",
+      "cells": [
+        "AE13"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT40-ER",
+      "cells": [
+        "AG13"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Обработка канавок",
+      "cells": [
+        "H14"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Оправки для фрез",
+      "cells": [
+        "S14"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT50-ER",
+      "cells": [
+        "AG14"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-OZ (цанговый патрон)",
+      "cells": [
+        "AD15"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Обработка уступов",
+      "cells": [
+        "R16"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-OZ",
+      "cells": [
+        "AE16"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-OZ",
+      "cells": [
+        "AE17"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-OZ",
+      "cells": [
+        "AE18"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Торцевые канавки",
+      "cells": [
+        "I19"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-VER",
+      "cells": [
+        "AE20"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Оправки ля фрез",
+      "cells": [
+        "S21",
+        "S28",
+        "S35"
+      ],
+      "count": 3
+    },
+    {
+      "value": "BT40-VER",
+      "cells": [
+        "AE21"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-VER",
+      "cells": [
+        "AE22"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Профильная обработка",
+      "cells": [
+        "R23"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-TER (гидрокомпесирующий цанговый патрон)",
+      "cells": [
+        "AD23"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-TER",
+      "cells": [
+        "AE24"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-TER",
+      "cells": [
+        "AE25"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-TER",
+      "cells": [
+        "AE26"
+      ],
+      "count": 1
+    },
+    {
+      "value": "средних и малых размеров",
+      "cells": [
+        "H27"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Расточка мини резцами",
+      "cells": [
+        "I28"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-TC",
+      "cells": [
+        "AE28"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-TC",
+      "cells": [
+        "AE29"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Обработка фасок",
+      "cells": [
+        "R30",
+        "I40"
+      ],
+      "count": 2
+    },
+    {
+      "value": "BT50-TC",
+      "cells": [
+        "AE30"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Обработка торцевых канавок",
+      "cells": [
+        "I31"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-GT (гидрокомпесирующий цанговый патрон)",
+      "cells": [
+        "AD31"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-GT",
+      "cells": [
+        "AE32"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-GT",
+      "cells": [
+        "AE33"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Подготовка к отрезке",
+      "cells": [
+        "I34"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-GT",
+      "cells": [
+        "AE34"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-GSK",
+      "cells": [
+        "AE36"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Нарезание резьб",
+      "cells": [
+        "I37",
+        "H43"
+      ],
+      "count": 2
+    },
+    {
+      "value": "Обработка резьб",
+      "cells": [
+        "R37"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-GSK",
+      "cells": [
+        "AE37"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Внутренняя обработка",
+      "cells": [
+        "S38"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-GSK",
+      "cells": [
+        "AE38"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-SDC (цанговый патрон)",
+      "cells": [
+        "AD39"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-SDC",
+      "cells": [
+        "AE40"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-SDC",
+      "cells": [
+        "AE41"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-SDC",
+      "cells": [
+        "AE42"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-MC (силовой цанговый патрон)",
+      "cells": [
+        "AD43"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Наружная резьба",
+      "cells": [
+        "I44"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-MC",
+      "cells": [
+        "AE44"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-MC",
+      "cells": [
+        "AE45"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Внутренняя резьба",
+      "cells": [
+        "I46"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-MC",
+      "cells": [
+        "AE46"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Термо-зажимные патроны",
+      "cells": [
+        "AC48",
+        "AD131"
+      ],
+      "count": 2
+    },
+    {
+      "value": "Мелкоразмерная обработка резьбы",
+      "cells": [
+        "I49"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-SF",
+      "cells": [
+        "AD49"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT-SF",
+      "cells": [
+        "AF49"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Вставки",
+      "cells": [
+        "J50"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-SF",
+      "cells": [
+        "AE50"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT30-SF",
+      "cells": [
+        "AG50"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-SF",
+      "cells": [
+        "AE51"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT40-SF",
+      "cells": [
+        "AG51"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Антивибрационные оправки",
+      "cells": [
+        "U52"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-SF",
+      "cells": [
+        "AE52"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BBT50-SF",
+      "cells": [
+        "AG52"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-HY Гидропластовый патрон",
+      "cells": [
+        "AC53"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Токарные оправки",
+      "cells": [
+        "X54",
+        "S78"
+      ],
+      "count": 2
+    },
+    {
+      "value": "BT30-HY",
+      "cells": [
+        "AE54"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-HY",
+      "cells": [
+        "AE55"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-HY",
+      "cells": [
+        "AE56"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-APU Сверлильный патрон",
+      "cells": [
+        "AC57"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-APU",
+      "cells": [
+        "AE58"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-APU",
+      "cells": [
+        "AE59"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Фрезерные оправки",
+      "cells": [
+        "X60",
+        "S77"
+      ],
+      "count": 2
+    },
+    {
+      "value": "BT50-APU",
+      "cells": [
+        "AE60"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-CPU (MAS-BT-STANDARD)",
+      "cells": [
+        "AD61"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Capto",
+      "cells": [
+        "Y62"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-CPU",
+      "cells": [
+        "AE62"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-CPU",
+      "cells": [
+        "AE63",
+        "AE66"
+      ],
+      "count": 2
+    },
+    {
+      "value": "BT50-CPU",
+      "cells": [
+        "AE64",
+        "AE67"
+      ],
+      "count": 2
+    },
+    {
+      "value": "MAS-BT-AD",
+      "cells": [
+        "AD65"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-ATC Патрон для регулировки оси",
+      "cells": [
+        "AC68"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-ATC",
+      "cells": [
+        "AE69"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Специаотный инструмент",
+      "cells": [
+        "N70"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-ATC",
+      "cells": [
+        "AE70"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-ATC",
+      "cells": [
+        "AE71"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-SEMC (патрон для насадных фрез комбинированный)",
+      "cells": [
+        "AD72",
+        "AE73",
+        "AE74",
+        "AE75"
+      ],
+      "count": 4
+    },
+    {
+      "value": "фрезы монолитные",
+      "cells": [
+        "S75"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Корпуса сверл со картриджами",
+      "cells": [
+        "F76"
+      ],
+      "count": 1
+    },
+    {
+      "value": "сверла монолитные",
+      "cells": [
+        "S76"
+      ],
+      "count": 1
+    },
+    {
+      "value": "резьбовые пластины",
+      "cells": [
+        "S79"
+      ],
+      "count": 1
+    },
+    {
+      "value": "корпуса сверл",
+      "cells": [
+        "S80"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-FMA",
+      "cells": [
+        "AD80",
+        "AE81",
+        "AE82",
+        "AE83"
+      ],
+      "count": 4
+    },
+    {
+      "value": "Червячно-модульные фрезы",
+      "cells": [
+        "S82",
+        "R96"
+      ],
+      "count": 2
+    },
+    {
+      "value": "сверла монолитные твердосплавные",
+      "cells": [
+        "F84",
+        "F85",
+        "F93"
+      ],
+      "count": 3
+    },
+    {
+      "value": "Корпуса червячно-модульных фрез",
+      "cells": [
+        "T84",
+        "S98"
+      ],
+      "count": 2
+    },
+    {
+      "value": "BT-FMB (патрон для торцевых фрез)",
+      "cells": [
+        "AD84"
+      ],
+      "count": 1
+    },
+    {
+      "value": "сверла без СОЖ",
+      "cells": [
+        "H85"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-SCA (патрон для дисковых фрез)",
+      "cells": [
+        "AD88"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-SCA",
+      "cells": [
+        "AE89"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-SCA",
+      "cells": [
+        "AE90"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-SCA",
+      "cells": [
+        "AE91"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Нарезание зуба",
+      "cells": [
+        "N92"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Тестовая оправка",
+      "cells": [
+        "AC92",
+        "AD202"
+      ],
+      "count": 2
+    },
+    {
+      "value": "сверла с СОЖ",
+      "cells": [
+        "H93"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-D",
+      "cells": [
+        "AD93"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-D",
+      "cells": [
+        "AE94"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-D",
+      "cells": [
+        "AE95"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-D",
+      "cells": [
+        "AE96"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Конус морзе с резьбой",
+      "cells": [
+        "AC97"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-MTB",
+      "cells": [
+        "AD98"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-MTB",
+      "cells": [
+        "AE99"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-MTB",
+      "cells": [
+        "AE100"
+      ],
+      "count": 1
+    },
+    {
+      "value": "сверла монолитные ГОСТ",
+      "cells": [
+        "F101"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Монолитные червячно-модульные фрезы",
+      "cells": [
+        "S101"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-MTB",
+      "cells": [
+        "AE101"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Конус морзе с лопаткой",
+      "cells": [
+        "AC102"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Долбяки",
+      "cells": [
+        "S103"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-MTA",
+      "cells": [
+        "AD103"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Развертки",
+      "cells": [
+        "G104"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-MTA",
+      "cells": [
+        "AE104"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Оправки для разверток",
+      "cells": [
+        "H105"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-MTA",
+      "cells": [
+        "AE105"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-MTA",
+      "cells": [
+        "AE106"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Ружейные сверла",
+      "cells": [
+        "G107"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Патрон Weldon",
+      "cells": [
+        "AC107"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-SLA",
+      "cells": [
+        "AD108",
+        "AE109",
+        "AE110",
+        "AE111"
+      ],
+      "count": 4
+    },
+    {
+      "value": "Пушечные сверла",
+      "cells": [
+        "G110"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Патрон для расточных головок",
+      "cells": [
+        "AC112"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT-LBK",
+      "cells": [
+        "AD113"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Расточные системы",
+      "cells": [
+        "G114"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT30-LBK",
+      "cells": [
+        "AE114"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT40-LBK",
+      "cells": [
+        "AE115"
+      ],
+      "count": 1
+    },
+    {
+      "value": "BT50-LBK",
+      "cells": [
+        "AE116"
+      ],
+      "count": 1
+    },
+    {
+      "value": "LBK (Переходник для расточных головок)",
+      "cells": [
+        "AD117",
+        "AF119",
+        "AF121"
+      ],
+      "count": 3
+    },
+    {
+      "value": "SK-PHC (гидропластивый патрон)",
+      "cells": [
+        "AD123"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-PHC",
+      "cells": [
+        "AE124"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-PHC",
+      "cells": [
+        "AE125"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-PHC",
+      "cells": [
+        "AE126"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-HCS (гидропластивый патрон малого диаметра)",
+      "cells": [
+        "AD127"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-HCS",
+      "cells": [
+        "AE128"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-HCS",
+      "cells": [
+        "AE129"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-HCS",
+      "cells": [
+        "AE130"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-SF",
+      "cells": [
+        "AE132"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-SF",
+      "cells": [
+        "AF133"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-SF",
+      "cells": [
+        "AF134"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-SF",
+      "cells": [
+        "AF135"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-ER",
+      "cells": [
+        "AE139"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-GER (высокоскоростной цанговый патрон)",
+      "cells": [
+        "AD140"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-GER",
+      "cells": [
+        "AE141"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-GER",
+      "cells": [
+        "AE142"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-GER",
+      "cells": [
+        "AE143"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-SK (высокоскоростной цанговый патрон)",
+      "cells": [
+        "AD144"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-SK",
+      "cells": [
+        "AE145"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-SK",
+      "cells": [
+        "AE146"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-SK",
+      "cells": [
+        "AE147"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-SDC (цанговый патрон)",
+      "cells": [
+        "AD148"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-SDC",
+      "cells": [
+        "AE149"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-SDC",
+      "cells": [
+        "AE150"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-SDC",
+      "cells": [
+        "AE151"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-MC (силовой цанговый патрон)",
+      "cells": [
+        "AD152"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-MC",
+      "cells": [
+        "AE153"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-MC",
+      "cells": [
+        "AE154"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-MC",
+      "cells": [
+        "AE155"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-TC (Резьбонарезной патрон)",
+      "cells": [
+        "AD156"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-TC",
+      "cells": [
+        "AE157"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-TC",
+      "cells": [
+        "AE158"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-TC",
+      "cells": [
+        "AE159",
+        "AE160"
+      ],
+      "count": 2
+    },
+    {
+      "value": "SK-GT (Резьбонарезной патрон)",
+      "cells": [
+        "AD161"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-GT",
+      "cells": [
+        "AE162"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-GT",
+      "cells": [
+        "AE163"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-GT",
+      "cells": [
+        "AE164"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-TER (цанговый патрон)",
+      "cells": [
+        "AD165"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-TER",
+      "cells": [
+        "AE166"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-TER",
+      "cells": [
+        "AE167"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-TER",
+      "cells": [
+        "AE168"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-VER (цанговый патрон)",
+      "cells": [
+        "AD169"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-VER",
+      "cells": [
+        "AE170"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-VER",
+      "cells": [
+        "AE171"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-VER",
+      "cells": [
+        "AE172"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-OZ (цанговый патрон)",
+      "cells": [
+        "AD173"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-OZ",
+      "cells": [
+        "AE174"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-OZ",
+      "cells": [
+        "AE175"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-OZ",
+      "cells": [
+        "AE176"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Патроны для насадных фрез",
+      "cells": [
+        "AC177"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-FMB",
+      "cells": [
+        "AD178"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-FMB",
+      "cells": [
+        "AE179"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-FMB",
+      "cells": [
+        "AE180"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-FMB",
+      "cells": [
+        "AE181"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-SEMC (патроны для насадных фрез комбинированный)",
+      "cells": [
+        "AD182"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-SEMC",
+      "cells": [
+        "AE183"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-SEMC",
+      "cells": [
+        "AE184"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-SEMC",
+      "cells": [
+        "AE185"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Патроны Weldon",
+      "cells": [
+        "AD186"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-SLA",
+      "cells": [
+        "AE187"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-SLA",
+      "cells": [
+        "AE188",
+        "AE189"
+      ],
+      "count": 2
+    },
+    {
+      "value": "Сверлильные патроны",
+      "cells": [
+        "AD190"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-APU",
+      "cells": [
+        "AE191"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-APU",
+      "cells": [
+        "AE192"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-APU",
+      "cells": [
+        "AE193"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-CPU",
+      "cells": [
+        "AD194"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-CPU",
+      "cells": [
+        "AE195"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-CPU",
+      "cells": [
+        "AE196"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-CPU",
+      "cells": [
+        "AE197"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-MTA (конус морзе адаптер)",
+      "cells": [
+        "AD198"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-MTA",
+      "cells": [
+        "AE199"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-MTA",
+      "cells": [
+        "AE200"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-MTA",
+      "cells": [
+        "AE201"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-D",
+      "cells": [
+        "AE203"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-D",
+      "cells": [
+        "AF204"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-D",
+      "cells": [
+        "AF205"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-D",
+      "cells": [
+        "AF206"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK-MTB (конус морзе адаптер)",
+      "cells": [
+        "AD207"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK30-MTB",
+      "cells": [
+        "AE208"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK40-MTB",
+      "cells": [
+        "AE209"
+      ],
+      "count": 1
+    },
+    {
+      "value": "SK50-MTB",
+      "cells": [
+        "AE210"
+      ],
+      "count": 1
+    },
+    {
+      "value": "Фрезерные патроны CAT",
+      "cells": [
+        "AC211"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-HY (Гидропластовый патрон)",
+      "cells": [
+        "AD212"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-HY",
+      "cells": [
+        "AE213"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-HY",
+      "cells": [
+        "AE214"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-SF (термозажимной патрон)",
+      "cells": [
+        "AD215"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-SF",
+      "cells": [
+        "AE216"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-SF",
+      "cells": [
+        "AE217"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-ER (цанговый патрон)",
+      "cells": [
+        "AD218"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-ER",
+      "cells": [
+        "AE219"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-ER",
+      "cells": [
+        "AE220"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-MC",
+      "cells": [
+        "AD221"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-MC",
+      "cells": [
+        "AE222"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-MC",
+      "cells": [
+        "AE223"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-OZ",
+      "cells": [
+        "AD224"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-OZ",
+      "cells": [
+        "AE225"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-OZ",
+      "cells": [
+        "AE226"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-GSK",
+      "cells": [
+        "AD227"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-GSK",
+      "cells": [
+        "AE228"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-GSK",
+      "cells": [
+        "AE229"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-SLA",
+      "cells": [
+        "AD230"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-SLA",
+      "cells": [
+        "AE231"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-JT",
+      "cells": [
+        "AD232"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-JT",
+      "cells": [
+        "AE233"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-JT",
+      "cells": [
+        "AE234"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-APU",
+      "cells": [
+        "AD235"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-APU",
+      "cells": [
+        "AE236"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-APU",
+      "cells": [
+        "AE237"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-M",
+      "cells": [
+        "AD238"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-M",
+      "cells": [
+        "AE239"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-M",
+      "cells": [
+        "AE240"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-BOM",
+      "cells": [
+        "AD241"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-BOM",
+      "cells": [
+        "AE242"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-BOM",
+      "cells": [
+        "AE243"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT-D",
+      "cells": [
+        "AD244"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT30-D",
+      "cells": [
+        "AE245"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT40-D",
+      "cells": [
+        "AE246"
+      ],
+      "count": 1
+    },
+    {
+      "value": "CAT50-D",
+      "cells": [
+        "AE247"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A-PHC (гидропластивый патрон)",
+      "cells": [
+        "AD249"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-PHC",
+      "cells": [
+        "AE250"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-PHC",
+      "cells": [
+        "AE251"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-PHC",
+      "cells": [
+        "AE252"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A-HCS (гидропластивый патрон малого диаметра)",
+      "cells": [
+        "AD253"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-HCS",
+      "cells": [
+        "AE254"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-HCS",
+      "cells": [
+        "AE255"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-HCS",
+      "cells": [
+        "AE256"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK80A-SF",
+      "cells": [
+        "AF262"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK32A-ER",
+      "cells": [
+        "AF269"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK40A-ER",
+      "cells": [
+        "AF270"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-ER",
+      "cells": [
+        "AF271"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK32A-ER-M",
+      "cells": [
+        "AF275",
+        "AG412"
+      ],
+      "count": 2
+    },
+    {
+      "value": "HSK40A-ER-M",
+      "cells": [
+        "AF276",
+        "AG413"
+      ],
+      "count": 2
+    },
+    {
+      "value": "HSK50A-ER-M",
+      "cells": [
+        "AF277",
+        "AG414"
+      ],
+      "count": 2
+    },
+    {
+      "value": "HSK-A GER (высокоскоростной цанговый патрон)",
+      "cells": [
+        "AD280"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK32A-GER",
+      "cells": [
+        "AF281"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK40A-GER",
+      "cells": [
+        "AF282"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-GER",
+      "cells": [
+        "AF283"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-GER",
+      "cells": [
+        "AF284"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-GER",
+      "cells": [
+        "AF285"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A GSK (высокоскоростной цанговый патрон)",
+      "cells": [
+        "AD286"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK40A-GSK",
+      "cells": [
+        "AF287"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-GSK",
+      "cells": [
+        "AF288"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-GSK",
+      "cells": [
+        "AF289"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-GSK",
+      "cells": [
+        "AF290"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A SDC (цанговый патрон)",
+      "cells": [
+        "AD291"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-SDC",
+      "cells": [
+        "AF292"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-SDC",
+      "cells": [
+        "AF293"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-SDC",
+      "cells": [
+        "AF294"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-MC",
+      "cells": [
+        "AF296"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-MC",
+      "cells": [
+        "AF298"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-TC",
+      "cells": [
+        "AF300"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A GT (Резьбонарезной патрон)",
+      "cells": [
+        "AD303"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK50A-GT",
+      "cells": [
+        "AF304"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-GT",
+      "cells": [
+        "AF305"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-GT",
+      "cells": [
+        "AF306"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A TER (цанговый патрон)",
+      "cells": [
+        "AD307"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-TER",
+      "cells": [
+        "AF308"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-TER",
+      "cells": [
+        "AF309"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A VER (цанговый патрон)",
+      "cells": [
+        "AD311"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK63A-VER",
+      "cells": [
+        "AF312"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK100A-VER",
+      "cells": [
+        "AF313"
+      ],
+      "count": 1
+    },
+    {
+      "value": "HSK-A OZ (цанговый патрон)",
+      "cells": [
+        "AD315"
+      ],
+      "count": 1
+    }
+  ],
+  "notes": [
+    "Comparison is name-based with normalized punctuation/case and without parentheses.",
+    "Generic repeated leaf labels are ignored to reduce false positives.",
+    "Excel is a visual map with typos/notes, so parent changes require confident mapping."
+  ]
+}

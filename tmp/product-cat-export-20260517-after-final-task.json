@@ -1,0 +1,2938 @@
+[
+  {
+    "id": 16,
+    "name": "Точение",
+    "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+    "parent": 0,
+    "count": 18,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5/"
+  },
+  {
+    "id": 26,
+    "name": "Фрезерование",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+    "parent": 0,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d1%8b/"
+  },
+  {
+    "id": 27,
+    "name": "Обработка отверстий",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 0,
+    "count": 242,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0/"
+  },
+  {
+    "id": 28,
+    "name": "Расточные системы",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b/"
+  },
+  {
+    "id": 29,
+    "name": "Оснастка для станков",
+    "slug": "%d0%be%d1%81%d0%bd%d0%b0%d1%81%d1%82%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2",
+    "parent": 0,
+    "count": 533,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d1%81%d0%bd%d0%b0%d1%81%d1%82%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2/"
+  },
+  {
+    "id": 30,
+    "name": "Специальный инструмент",
+    "slug": "%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82",
+    "parent": 0,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82/"
+  },
+  {
+    "id": 31,
+    "name": "Запчасти",
+    "slug": "%d0%b7%d0%b0%d0%bf%d1%87%d0%b0%d1%81%d1%82%d0%b8",
+    "parent": 44,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b7%d0%b0%d0%bf%d1%87%d0%b0%d1%81%d1%82%d0%b8/"
+  },
+  {
+    "id": 32,
+    "name": "Пластины",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d0%b8-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be",
+    "parent": 36,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d0%b8-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be/"
+  },
+  {
+    "id": 35,
+    "name": "Пластины для корпусов сверл",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb",
+    "parent": 44,
+    "count": 10,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%be%d0%b2-%d1%81%d0%b2%d0%b5%d1%80%d0%bb/"
+  },
+  {
+    "id": 36,
+    "name": "Наружное точение канавок",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5",
+    "parent": 254,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5/"
+  },
+  {
+    "id": 37,
+    "name": "CBN и PCD пластины",
+    "slug": "cbn-%d0%b8-pcd-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 251,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cbn-%d0%b8-pcd-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b/"
+  },
+  {
+    "id": 38,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+    "parent": 252,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f/"
+  },
+  {
+    "id": 39,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+    "parent": 291,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f/"
+  },
+  {
+    "id": 40,
+    "name": "Внутреннее точение канавок",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5-%d0%b8-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5",
+    "parent": 254,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5-%d0%b8-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5/"
+  },
+  {
+    "id": 44,
+    "name": "Корпуса сверл со сменными пластинами",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd",
+    "parent": 27,
+    "count": 185,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd/"
+  },
+  {
+    "id": 45,
+    "name": "Корпуса сверл со сменными головками",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8",
+    "parent": 27,
+    "count": 39,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8/"
+  },
+  {
+    "id": 50,
+    "name": "Сверла монолитные твердосплавные",
+    "slug": "%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0/"
+  },
+  {
+    "id": 51,
+    "name": "Центровки",
+    "slug": "%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b2%d0%ba%d0%b8",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 52,
+    "name": "Расточные системы для черновой обработки",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b5%d1%80%d0%bd%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+    "parent": 28,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b5%d1%80%d0%bd%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1/"
+  },
+  {
+    "id": 53,
+    "name": "Расточные системы для чистовой обработки",
+    "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b8%d1%81%d1%82%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+    "parent": 28,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b8%d1%81%d1%82%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1/"
+  },
+  {
+    "id": 54,
+    "name": "Корпуса фрез",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8",
+    "parent": 266,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8/"
+  },
+  {
+    "id": 66,
+    "name": "Фрезерные патроны",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b",
+    "parent": 29,
+    "count": 533,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b/"
+  },
+  {
+    "id": 67,
+    "name": "Фрезерные патроны BT/BBT",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt",
+    "parent": 66,
+    "count": 334,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt/"
+  },
+  {
+    "id": 68,
+    "name": "BT-PHC",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-phc",
+    "parent": 67,
+    "count": 47,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-phc/"
+  },
+  {
+    "id": 69,
+    "name": "BT-HCS",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-hcs",
+    "parent": 67,
+    "count": 20,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-hcs/"
+  },
+  {
+    "id": 70,
+    "name": "BT-SF 4.5°",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf",
+    "parent": 67,
+    "count": 42,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf/"
+  },
+  {
+    "id": 71,
+    "name": "BT-SF 3°",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+    "parent": 67,
+    "count": 30,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3/"
+  },
+  {
+    "id": 72,
+    "name": "BT-ER",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-er",
+    "parent": 67,
+    "count": 30,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-er/"
+  },
+  {
+    "id": 73,
+    "name": "BT-GER",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-ger",
+    "parent": 67,
+    "count": 15,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-ger/"
+  },
+  {
+    "id": 74,
+    "name": "BT-GSK",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-gsk",
+    "parent": 67,
+    "count": 12,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-gsk/"
+  },
+  {
+    "id": 75,
+    "name": "BT-SDC",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sdc",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sdc/"
+  },
+  {
+    "id": 76,
+    "name": "BT-MC",
+    "slug": "%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-mc",
+    "parent": 67,
+    "count": 8,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-mc/"
+  },
+  {
+    "id": 77,
+    "name": "BT-FMB",
+    "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-bt-fmb",
+    "parent": 67,
+    "count": 23,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-bt-fmb/"
+  },
+  {
+    "id": 79,
+    "name": "Фрезерные патроны HSK-A",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk",
+    "parent": 66,
+    "count": 161,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk/"
+  },
+  {
+    "id": 80,
+    "name": "HSK-A PHC",
+    "slug": "hsk-a-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 81,
+    "name": "HSK-A HY SLIM",
+    "slug": "hsk-a-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%82%d0%be%d0%bd%d0%ba%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%82%d0%be%d0%bd%d0%ba%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0/"
+  },
+  {
+    "id": 82,
+    "name": "HSK-A SF 4.5°",
+    "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 63,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 83,
+    "name": "HSK-A SF 3°",
+    "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 22,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 84,
+    "name": "HSK-A ER",
+    "slug": "hsk-a-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 12,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 85,
+    "name": "HSK-A ER-M",
+    "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+    "parent": 79,
+    "count": 9,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0/"
+  },
+  {
+    "id": 86,
+    "name": "HSK-A GER",
+    "slug": "hsk-a-ger-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-ger-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 87,
+    "name": "HSK-A GSK",
+    "slug": "hsk-a-gsk-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-gsk-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 88,
+    "name": "HSK-A SDC",
+    "slug": "hsk-a-sdc-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-sdc-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 89,
+    "name": "HSK-A OZ",
+    "slug": "hsk-a-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 90,
+    "name": "HSK-A MC",
+    "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 91,
+    "name": "HSK-A FMB",
+    "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 79,
+    "count": 4,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 92,
+    "name": "HSK-A FMA",
+    "slug": "hsk-a-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d1%8b%d0%bc-%d0%b2%d0%b8",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d1%8b%d0%bc-%d0%b2%d0%b8/"
+  },
+  {
+    "id": 93,
+    "name": "HSK-A SEMC",
+    "slug": "hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be",
+    "parent": 79,
+    "count": 2,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be/"
+  },
+  {
+    "id": 94,
+    "name": "HSK-A SLA",
+    "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 79,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon/"
+  },
+  {
+    "id": 95,
+    "name": "HSK-A APU",
+    "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9",
+    "parent": 79,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9/"
+  },
+  {
+    "id": 96,
+    "name": "HSK-A CPU",
+    "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 4,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 97,
+    "name": "HSK-A MTA",
+    "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9",
+    "parent": 79,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9/"
+  },
+  {
+    "id": 98,
+    "name": "HSK-A MTB",
+    "slug": "hsk-a-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b9",
+    "parent": 79,
+    "count": 1,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b9/"
+  },
+  {
+    "id": 99,
+    "name": "HSK-A TC",
+    "slug": "hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 2,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 100,
+    "name": "HSK-A TER",
+    "slug": "hsk-a-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86%d0%b8",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86%d0%b8/"
+  },
+  {
+    "id": 101,
+    "name": "HSK-A VER",
+    "slug": "hsk-a-ver-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-ver-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 102,
+    "name": "HSK-A BOM",
+    "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba",
+    "parent": 79,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba/"
+  },
+  {
+    "id": 103,
+    "name": "HSK-A M",
+    "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd",
+    "parent": 79,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd/"
+  },
+  {
+    "id": 104,
+    "name": "HSK-A ATC",
+    "slug": "hsk-a-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b8-%d0%b8-%d0%ba%d0%b0%d0%bb%d0%b8%d0%b1%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b8-%d0%b8-%d0%ba%d0%b0%d0%bb%d0%b8%d0%b1%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81/"
+  },
+  {
+    "id": 105,
+    "name": "HSK-A TEST BAR",
+    "slug": "hsk-a-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 106,
+    "name": "HSK-A D",
+    "slug": "hsk-a-d-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b7%d0%b0%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-a-d-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b7%d0%b0%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0/"
+  },
+  {
+    "id": 107,
+    "name": "HSK-A SLK",
+    "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 79,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 108,
+    "name": "BT-EM",
+    "slug": "bt-em%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/bt-em%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 112,
+    "name": "BT-FMA",
+    "slug": "bt-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67,
+    "count": 14,
+    "url": "https://dpt-chel.ru/product-category/bt-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 113,
+    "name": "BT-FMC",
+    "slug": "bt-fmc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67,
+    "count": 2,
+    "url": "https://dpt-chel.ru/product-category/bt-fmc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 114,
+    "name": "BT-APU",
+    "slug": "bt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b1%d1%8b%d1%81%d1%82%d1%80%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be",
+    "parent": 67,
+    "count": 7,
+    "url": "https://dpt-chel.ru/product-category/bt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b1%d1%8b%d1%81%d1%82%d1%80%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be/"
+  },
+  {
+    "id": 115,
+    "name": "BT-CPU",
+    "slug": "bt-cpu-%d0%bf%d1%80%d0%b5%d1%86%d0%b8%d0%b7%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67,
+    "count": 4,
+    "url": "https://dpt-chel.ru/product-category/bt-cpu-%d0%bf%d1%80%d0%b5%d1%86%d0%b8%d0%b7%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 116,
+    "name": "BT-TC",
+    "slug": "bt-tc-%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d1%81%d0%b8%d0%bd%d1%85%d1%80%d0%be%d0%bd%d0%b8%d0%b7%d0%b8%d1%80%d0%be%d0%b2",
+    "parent": 67,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/bt-tc-%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d1%81%d0%b8%d0%bd%d1%85%d1%80%d0%be%d0%bd%d0%b8%d0%b7%d0%b8%d1%80%d0%be%d0%b2/"
+  },
+  {
+    "id": 117,
+    "name": "BT-GT",
+    "slug": "bt-gt-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-gt-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86/"
+  },
+  {
+    "id": 118,
+    "name": "BT-TER",
+    "slug": "bt-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf/"
+  },
+  {
+    "id": 119,
+    "name": "BT-VER",
+    "slug": "bt-ver-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+    "parent": 67,
+    "count": 8,
+    "url": "https://dpt-chel.ru/product-category/bt-ver-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf/"
+  },
+  {
+    "id": 120,
+    "name": "BT-M",
+    "slug": "bt-m-screwed-holder-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2",
+    "parent": 67,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/bt-m-screwed-holder-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2/"
+  },
+  {
+    "id": 121,
+    "name": "BT-BOM",
+    "slug": "bt-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%b2%d0%b8%d0%bd%d1%82%d0%be%d0%b2%d1%8b%d0%bc-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d0%b5%d0%bc-%d0%ba%d0%be%d0%bd%d1%86%d0%b5",
+    "parent": 67,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/bt-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%b2%d0%b8%d0%bd%d1%82%d0%be%d0%b2%d1%8b%d0%bc-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d0%b5%d0%bc-%d0%ba%d0%be%d0%bd%d1%86%d0%b5/"
+  },
+  {
+    "id": 122,
+    "name": "BT-ATC",
+    "slug": "bt-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d0%b8-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81%d0%be",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d0%b8-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81%d0%be/"
+  },
+  {
+    "id": 123,
+    "name": "BT-OZ",
+    "slug": "bt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 124,
+    "name": "BT-SEMC",
+    "slug": "bt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b/"
+  },
+  {
+    "id": 125,
+    "name": "BT-SLA",
+    "slug": "bt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 67,
+    "count": 9,
+    "url": "https://dpt-chel.ru/product-category/bt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon/"
+  },
+  {
+    "id": 126,
+    "name": "BT-MTA",
+    "slug": "bt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d1%81%d0%b2%d1%91%d1%80%d0%bb-%d1%81-%d1%85%d0%b2%d0%be%d1%81%d1%82%d0%be%d0%b2%d0%b8",
+    "parent": 67,
+    "count": 10,
+    "url": "https://dpt-chel.ru/product-category/bt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d1%81%d0%b2%d1%91%d1%80%d0%bb-%d1%81-%d1%85%d0%b2%d0%be%d1%81%d1%82%d0%be%d0%b2%d0%b8/"
+  },
+  {
+    "id": 127,
+    "name": "BT-MTB",
+    "slug": "bt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%85",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%85/"
+  },
+  {
+    "id": 128,
+    "name": "BT-TEST BAR",
+    "slug": "bt-test-bar-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b1%d0%b8",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-test-bar-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b1%d0%b8/"
+  },
+  {
+    "id": 129,
+    "name": "BT-BASIC",
+    "slug": "bt-basic-tool-holder-%d0%b1%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-basic-tool-holder-%d0%b1%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0/"
+  },
+  {
+    "id": 130,
+    "name": "BT-SCA",
+    "slug": "bt-sca-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%b8%d1%81%d0%ba%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 67,
+    "count": 8,
+    "url": "https://dpt-chel.ru/product-category/bt-sca-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%b8%d1%81%d0%ba%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 131,
+    "name": "BT-SLK",
+    "slug": "bt-slk-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 67,
+    "count": 12,
+    "url": "https://dpt-chel.ru/product-category/bt-slk-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 132,
+    "name": "BT-LBK",
+    "slug": "bt-lbk-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d0%be%d0%b9-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b8",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bt-lbk-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d0%be%d0%b9-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 133,
+    "name": "LBK (удлинитель постоянного диаметра)",
+    "slug": "lbk-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c-%d0%bf%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%bd%d0%be%d0%b3%d0%be-%d0%b4%d0%b8%d0%b0%d0%bc%d0%b5%d1%82%d1%80%d0%b0",
+    "parent": 132,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/lbk-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c-%d0%bf%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%bd%d0%be%d0%b3%d0%be-%d0%b4%d0%b8%d0%b0%d0%bc%d0%b5%d1%82%d1%80%d0%b0/"
+  },
+  {
+    "id": 134,
+    "name": "LBK (редуцирующий удлинитель)",
+    "slug": "lbk-%d1%80%d0%b5%d0%b4%d1%83%d1%86%d0%b8%d1%80%d1%83%d1%8e%d1%89%d0%b8%d0%b9-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c",
+    "parent": 132,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/lbk-%d1%80%d0%b5%d0%b4%d1%83%d1%86%d0%b8%d1%80%d1%83%d1%8e%d1%89%d0%b8%d0%b9-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c/"
+  },
+  {
+    "id": 135,
+    "name": "Фрезерные патроны SK",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk",
+    "parent": 66,
+    "count": 10,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk/"
+  },
+  {
+    "id": 136,
+    "name": "SK-PHC",
+    "slug": "sk-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 137,
+    "name": "SK-HCS",
+    "slug": "sk-hcs-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-hcs-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 138,
+    "name": "SK-HY",
+    "slug": "sk-hydraulic-chuck-%d0%b3%d0%b8%d0%b4%d1%80%d0%b0%d0%b2%d0%bb%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d1%80%d0%b5%d0%b4%d0%bd%d0%b0%d0%b7%d0%bd%d0%b0",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-hydraulic-chuck-%d0%b3%d0%b8%d0%b4%d1%80%d0%b0%d0%b2%d0%bb%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d1%80%d0%b5%d0%b4%d0%bd%d0%b0%d0%b7%d0%bd%d0%b0/"
+  },
+  {
+    "id": 139,
+    "name": "SK-SF",
+    "slug": "sk-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 140,
+    "name": "SK-SF 3°",
+    "slug": "sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 141,
+    "name": "SK-ER",
+    "slug": "sk-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 10,
+    "url": "https://dpt-chel.ru/product-category/sk-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 142,
+    "name": "SK-GER",
+    "slug": "sk-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 143,
+    "name": "SK-SK",
+    "slug": "sk-sk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-sk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 144,
+    "name": "SK-SDC",
+    "slug": "sk-sdc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-sdc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 145,
+    "name": "SK-MC",
+    "slug": "sk-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 135,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 146,
+    "name": "Фрезерные патроны ISO",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso",
+    "parent": 66,
+    "count": 32,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso/"
+  },
+  {
+    "id": 147,
+    "name": "ISO-GER",
+    "slug": "iso-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/iso-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 148,
+    "name": "ISO-GSK",
+    "slug": "iso-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/iso-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 149,
+    "name": "ISO-FMB",
+    "slug": "iso-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 146,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/iso-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 150,
+    "name": "ISO-APU",
+    "slug": "iso-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/iso-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 151,
+    "name": "VDI (Verein Deutscher Ingenieure) — стандарт инструментальных блоков для станков с ЧПУ",
+    "slug": "vdi-verein-deutscher-ingenieure-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b1",
+    "parent": 277,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/vdi-verein-deutscher-ingenieure-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b1/"
+  },
+  {
+    "id": 152,
+    "name": "B1 (радиальный держатель инструмента)",
+    "slug": "b1-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 151,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/b1-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0/"
+  },
+  {
+    "id": 153,
+    "name": "B2 (радиальный держатель инструмента)",
+    "slug": "b2-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+    "parent": 151,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/b2-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0/"
+  },
+  {
+    "id": 154,
+    "name": "Фрезерные патроны NT по DIN (2080)",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-nt",
+    "parent": 66,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-nt/"
+  },
+  {
+    "id": 155,
+    "name": "NT-ER",
+    "slug": "nt-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 156,
+    "name": "NT-OZ",
+    "slug": "nt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 157,
+    "name": "NT-FMB",
+    "slug": "nt-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 158,
+    "name": "NT-SLA",
+    "slug": "nt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon/"
+  },
+  {
+    "id": 159,
+    "name": "NT-SEMC",
+    "slug": "nt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b/"
+  },
+  {
+    "id": 160,
+    "name": "NT-MC",
+    "slug": "nt-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 161,
+    "name": "NT-MTA",
+    "slug": "nt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%b0%d0%bf%d0%ba%d0%be%d0%b9",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%b0%d0%bf%d0%ba%d0%be%d0%b9/"
+  },
+  {
+    "id": 162,
+    "name": "NT-MTB",
+    "slug": "nt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%82%d0%b2%d0%b5%d1%80%d1%81%d1%82%d0%b8%d0%b5%d0%bc-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%82%d0%b2%d0%b5%d1%80%d1%81%d1%82%d0%b8%d0%b5%d0%bc-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5/"
+  },
+  {
+    "id": 163,
+    "name": "NT-APU",
+    "slug": "nt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 164,
+    "name": "NT-TC",
+    "slug": "nt-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc",
+    "parent": 154,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/nt-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc/"
+  },
+  {
+    "id": 165,
+    "name": "ISO-ER",
+    "slug": "iso-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 146,
+    "count": 3,
+    "url": "https://dpt-chel.ru/product-category/iso-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 173,
+    "name": "Фрезерные патроны CAT",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-cat",
+    "parent": 66,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-cat/"
+  },
+  {
+    "id": 174,
+    "name": "CAT-HC",
+    "slug": "cat-hc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b0%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-hc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b0%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 175,
+    "name": "CAT-SF",
+    "slug": "cat-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 176,
+    "name": "CAT-ER",
+    "slug": "cat-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 177,
+    "name": "CAT-MC",
+    "slug": "cat-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 178,
+    "name": "CAT-OZ",
+    "slug": "cat-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 179,
+    "name": "CAT-GSK",
+    "slug": "cat-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 180,
+    "name": "CAT-SLA",
+    "slug": "cat-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon/"
+  },
+  {
+    "id": 181,
+    "name": "CAT-JT",
+    "slug": "cat-jt-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%bf%d0%be%d0%b4-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-jt-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%bf%d0%be%d0%b4-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 182,
+    "name": "CAT-APU",
+    "slug": "cat-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 183,
+    "name": "CAT-M",
+    "slug": "cat-m-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%b7%d0%b0%d0%ba%d1%80%d1%83%d1%87%d0%b8%d0%b2%d0%b0%d1%8e%d1%89%d0%b8%d1%85%d1%81%d1%8f-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-m-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%b7%d0%b0%d0%ba%d1%80%d1%83%d1%87%d0%b8%d0%b2%d0%b0%d1%8e%d1%89%d0%b8%d1%85%d1%81%d1%8f-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 184,
+    "name": "CAT-BOM",
+    "slug": "cat-bom-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-bom-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84/"
+  },
+  {
+    "id": 185,
+    "name": "CAT-TEST BAR",
+    "slug": "cat-test-bar-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0",
+    "parent": 173,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat-test-bar-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0/"
+  },
+  {
+    "id": 186,
+    "name": "Фрезерные патроны HSK-F",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-f-%d0%bf%d0%be-din-69893-f",
+    "parent": 66,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-f-%d0%bf%d0%be-din-69893-f/"
+  },
+  {
+    "id": 187,
+    "name": "HSK-F PHC",
+    "slug": "hsk-f-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 188,
+    "name": "HSK-F SF 4.5°",
+    "slug": "hsk-f-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 189,
+    "name": "HSK-F SF 3°",
+    "slug": "hsk-f-sfs-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-sfs-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 190,
+    "name": "HSK-F ER",
+    "slug": "hsk-f-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 191,
+    "name": "HSK-F GER",
+    "slug": "hsk-f-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 192,
+    "name": "HSK-F GSK",
+    "slug": "hsk-f-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 193,
+    "name": "HSK-F MC",
+    "slug": "hsk-f-mc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-mc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82/"
+  },
+  {
+    "id": 194,
+    "name": "HSK-F FMB",
+    "slug": "hsk-f-fmb-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-fmb-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 195,
+    "name": "HSK-F OZ",
+    "slug": "hsk-f-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 196,
+    "name": "HSK-F APU",
+    "slug": "hsk-f-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+    "parent": 186,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-f-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd/"
+  },
+  {
+    "id": 197,
+    "name": "HSK-T",
+    "slug": "%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b5-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-hsk-t",
+    "parent": 79,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b5-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-hsk-t/"
+  },
+  {
+    "id": 243,
+    "name": "2D",
+    "slug": "2d",
+    "parent": 44,
+    "count": 14,
+    "url": "https://dpt-chel.ru/product-category/2d/"
+  },
+  {
+    "id": 244,
+    "name": "3D",
+    "slug": "3d",
+    "parent": 44,
+    "count": 15,
+    "url": "https://dpt-chel.ru/product-category/3d/"
+  },
+  {
+    "id": 245,
+    "name": "4D",
+    "slug": "4d",
+    "parent": 44,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/4d/"
+  },
+  {
+    "id": 246,
+    "name": "5D",
+    "slug": "5d",
+    "parent": 44,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/5d/"
+  },
+  {
+    "id": 247,
+    "name": "6D",
+    "slug": "6d",
+    "parent": 44,
+    "count": 4,
+    "url": "https://dpt-chel.ru/product-category/6d/"
+  },
+  {
+    "id": 249,
+    "name": "Корпуса сверл со сменными пластинами Korloy",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8-kor",
+    "parent": 44,
+    "count": 8,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8-kor/"
+  },
+  {
+    "id": 251,
+    "name": "ISO Точение",
+    "slug": "iso-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+    "parent": 16,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/iso-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5/"
+  },
+  {
+    "id": 252,
+    "name": "Наружное точение",
+    "slug": "%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+    "parent": 251,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5/"
+  },
+  {
+    "id": 253,
+    "name": "Пластины",
+    "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be",
+    "parent": 252,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be/"
+  },
+  {
+    "id": 254,
+    "name": "Обработка канавок",
+    "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+    "parent": 16,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba/"
+  },
+  {
+    "id": 255,
+    "name": "Нарезание резьб",
+    "slug": "%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+    "parent": 16,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1/"
+  },
+  {
+    "id": 259,
+    "name": "Корпуса сверл с картриджами",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81-%d0%ba%d0%b0%d1%80%d1%82%d1%80%d0%b8%d0%b4%d0%b6%d0%b0%d0%bc%d0%b8",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81-%d0%ba%d0%b0%d1%80%d1%82%d1%80%d0%b8%d0%b4%d0%b6%d0%b0%d0%bc%d0%b8/"
+  },
+  {
+    "id": 260,
+    "name": "Сверла ГОСТ",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b3%d0%be%d1%81%d1%82",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b3%d0%be%d1%81%d1%82/"
+  },
+  {
+    "id": 261,
+    "name": "Развертки",
+    "slug": "%d1%80%d0%b0%d0%b7%d0%b2%d0%b5%d1%80%d1%82%d0%ba%d0%b8",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b0%d0%b7%d0%b2%d0%b5%d1%80%d1%82%d0%ba%d0%b8/"
+  },
+  {
+    "id": 262,
+    "name": "Ружейные сверла",
+    "slug": "%d1%80%d1%83%d0%b6%d0%b5%d0%b9%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d1%83%d0%b6%d0%b5%d0%b9%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0/"
+  },
+  {
+    "id": 263,
+    "name": "Пушечные сверла",
+    "slug": "%d0%bf%d1%83%d1%88%d0%b5%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+    "parent": 27,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d1%83%d1%88%d0%b5%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0/"
+  },
+  {
+    "id": 266,
+    "name": "Обработка плоскостей",
+    "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%bf%d0%bb%d0%be%d1%81%d0%ba%d0%be%d1%81%d1%82%d0%b5%d0%b9",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%bf%d0%bb%d0%be%d1%81%d0%ba%d0%be%d1%81%d1%82%d0%b5%d0%b9/"
+  },
+  {
+    "id": 267,
+    "name": "Обработка уступов",
+    "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%83%d1%81%d1%82%d1%83%d0%bf%d0%be%d0%b2",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%83%d1%81%d1%82%d1%83%d0%bf%d0%be%d0%b2/"
+  },
+  {
+    "id": 268,
+    "name": "Профильная обработка",
+    "slug": "%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb%d1%8c%d0%bd%d0%b0%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb%d1%8c%d0%bd%d0%b0%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0/"
+  },
+  {
+    "id": 269,
+    "name": "Обработка фасок",
+    "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba/"
+  },
+  {
+    "id": 270,
+    "name": "Обработка резьб",
+    "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1/"
+  },
+  {
+    "id": 271,
+    "name": "Червячно-модульные фрезы",
+    "slug": "%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b/"
+  },
+  {
+    "id": 272,
+    "name": "Нарезание зуба",
+    "slug": "%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b7%d1%83%d0%b1%d0%b0",
+    "parent": 26,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b7%d1%83%d0%b1%d0%b0/"
+  },
+  {
+    "id": 277,
+    "name": "Токарные оправки",
+    "slug": "%d1%82%d0%be%d0%ba%d0%b0%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%be%d0%ba%d0%b0%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 278,
+    "name": "Фрезерные оправки",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 279,
+    "name": "Антивибрационные оправки",
+    "slug": "%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 280,
+    "name": "Прижимы для фрезерных станков",
+    "slug": "%d0%bf%d1%80%d0%b8%d0%b6%d0%b8%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d1%85-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d1%80%d0%b8%d0%b6%d0%b8%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d1%85-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2/"
+  },
+  {
+    "id": 281,
+    "name": "Тиски",
+    "slug": "%d1%82%d0%b8%d1%81%d0%ba%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%b8%d1%81%d0%ba%d0%b8/"
+  },
+  {
+    "id": 282,
+    "name": "Цанги",
+    "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%86%d0%b0%d0%bd%d0%b3%d0%b8/"
+  },
+  {
+    "id": 283,
+    "name": "Ключи",
+    "slug": "%d0%ba%d0%bb%d1%8e%d1%87%d0%b8",
+    "parent": 29,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%bb%d1%8e%d1%87%d0%b8/"
+  },
+  {
+    "id": 284,
+    "name": "Фрезерные патроны HSK-E",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-e",
+    "parent": 66,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-e/"
+  },
+  {
+    "id": 285,
+    "name": "Фрезы монолитные",
+    "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5/"
+  },
+  {
+    "id": 286,
+    "name": "Сверла монолитные",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5/"
+  },
+  {
+    "id": 287,
+    "name": "Фрезерные оправки",
+    "slug": "special-frezernye-opravki",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/special-frezernye-opravki/"
+  },
+  {
+    "id": 288,
+    "name": "Токарные оправки",
+    "slug": "special-tokarnye-opravki",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/special-tokarnye-opravki/"
+  },
+  {
+    "id": 289,
+    "name": "Резьбовые пластины",
+    "slug": "special-rezbovye-plastiny",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/special-rezbovye-plastiny/"
+  },
+  {
+    "id": 290,
+    "name": "Корпуса сверл",
+    "slug": "special-korpusa-sverl",
+    "parent": 30,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/special-korpusa-sverl/"
+  },
+  {
+    "id": 291,
+    "name": "Внутреннее точение",
+    "slug": "%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+    "parent": 251,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5/"
+  },
+  {
+    "id": 292,
+    "name": "Пластины",
+    "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 291,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b/"
+  },
+  {
+    "id": 293,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2",
+    "parent": 36,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2/"
+  },
+  {
+    "id": 294,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd",
+    "parent": 40,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd/"
+  },
+  {
+    "id": 298,
+    "name": "Торцевые канавки",
+    "slug": "%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 254,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 299,
+    "name": "Пластины",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+    "parent": 40,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b/"
+  },
+  {
+    "id": 300,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 298,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 301,
+    "name": "Пластины",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 298,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 304,
+    "name": "2D",
+    "slug": "head-body-2d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-2d/"
+  },
+  {
+    "id": 305,
+    "name": "3D",
+    "slug": "head-body-3d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-3d/"
+  },
+  {
+    "id": 306,
+    "name": "5D",
+    "slug": "head-body-5d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-5d/"
+  },
+  {
+    "id": 307,
+    "name": "8D",
+    "slug": "head-body-8d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-8d/"
+  },
+  {
+    "id": 308,
+    "name": "10D",
+    "slug": "head-body-10d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-10d/"
+  },
+  {
+    "id": 309,
+    "name": "12D",
+    "slug": "head-body-12d",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-12d/"
+  },
+  {
+    "id": 310,
+    "name": "Пластины",
+    "slug": "head-body-plastiny",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-plastiny/"
+  },
+  {
+    "id": 311,
+    "name": "Запчасти",
+    "slug": "head-body-zapchasti",
+    "parent": 45,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/head-body-zapchasti/"
+  },
+  {
+    "id": 312,
+    "name": "3D",
+    "slug": "cartridge-body-3d",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-3d/"
+  },
+  {
+    "id": 313,
+    "name": "5D",
+    "slug": "cartridge-body-5d",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-5d/"
+  },
+  {
+    "id": 314,
+    "name": "8D",
+    "slug": "cartridge-body-8d",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-8d/"
+  },
+  {
+    "id": 315,
+    "name": "10D",
+    "slug": "cartridge-body-10d",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-10d/"
+  },
+  {
+    "id": 316,
+    "name": "12D",
+    "slug": "cartridge-body-12d",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-12d/"
+  },
+  {
+    "id": 317,
+    "name": "Пластины",
+    "slug": "cartridge-body-plastiny",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-plastiny/"
+  },
+  {
+    "id": 318,
+    "name": "Запчасти",
+    "slug": "cartridge-body-zapchasti",
+    "parent": 259,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cartridge-body-zapchasti/"
+  },
+  {
+    "id": 319,
+    "name": "Сверла без СОЖ",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b1%d0%b5%d0%b7-%d1%81%d0%be%d0%b6",
+    "parent": 50,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b1%d0%b5%d0%b7-%d1%81%d0%be%d0%b6/"
+  },
+  {
+    "id": 320,
+    "name": "Сверла с СОЖ",
+    "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d1%81-%d1%81%d0%be%d0%b6",
+    "parent": 50,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d1%81-%d1%81%d0%be%d0%b6/"
+  },
+  {
+    "id": 321,
+    "name": "2D",
+    "slug": "dry-drills-2d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-2d/"
+  },
+  {
+    "id": 322,
+    "name": "3D",
+    "slug": "dry-drills-3d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-3d/"
+  },
+  {
+    "id": 323,
+    "name": "5D",
+    "slug": "dry-drills-5d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-5d/"
+  },
+  {
+    "id": 324,
+    "name": "8D",
+    "slug": "dry-drills-8d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-8d/"
+  },
+  {
+    "id": 325,
+    "name": "10D",
+    "slug": "dry-drills-10d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-10d/"
+  },
+  {
+    "id": 326,
+    "name": "12D",
+    "slug": "dry-drills-12d",
+    "parent": 319,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/dry-drills-12d/"
+  },
+  {
+    "id": 327,
+    "name": "2D",
+    "slug": "coolant-drills-2d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-2d/"
+  },
+  {
+    "id": 328,
+    "name": "3D",
+    "slug": "coolant-drills-3d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-3d/"
+  },
+  {
+    "id": 329,
+    "name": "5D",
+    "slug": "coolant-drills-5d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-5d/"
+  },
+  {
+    "id": 330,
+    "name": "8D",
+    "slug": "coolant-drills-8d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-8d/"
+  },
+  {
+    "id": 331,
+    "name": "10D",
+    "slug": "coolant-drills-10d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-10d/"
+  },
+  {
+    "id": 332,
+    "name": "12D",
+    "slug": "coolant-drills-12d",
+    "parent": 320,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/coolant-drills-12d/"
+  },
+  {
+    "id": 333,
+    "name": "Пластины",
+    "slug": "gundrill-plastiny",
+    "parent": 262,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/gundrill-plastiny/"
+  },
+  {
+    "id": 334,
+    "name": "Запчасти",
+    "slug": "gundrill-zapchasti",
+    "parent": 262,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/gundrill-zapchasti/"
+  },
+  {
+    "id": 335,
+    "name": "Пластины",
+    "slug": "deepdrill-plastiny",
+    "parent": 263,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/deepdrill-plastiny/"
+  },
+  {
+    "id": 336,
+    "name": "Запчасти",
+    "slug": "deepdrill-zapchasti",
+    "parent": 263,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/deepdrill-zapchasti/"
+  },
+  {
+    "id": 337,
+    "name": "Пластины",
+    "slug": "boring-plastiny",
+    "parent": 28,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/boring-plastiny/"
+  },
+  {
+    "id": 338,
+    "name": "Запчасти",
+    "slug": "boring-zapchasti",
+    "parent": 28,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/boring-zapchasti/"
+  },
+  {
+    "id": 339,
+    "name": "Монолитные фрезы",
+    "slug": "milling-planes-monolitnye-frezy",
+    "parent": 266,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-planes-monolitnye-frezy/"
+  },
+  {
+    "id": 340,
+    "name": "Пластины",
+    "slug": "milling-planes-plastiny",
+    "parent": 266,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-planes-plastiny/"
+  },
+  {
+    "id": 341,
+    "name": "Запчасти",
+    "slug": "milling-planes-zapchasti",
+    "parent": 266,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-planes-zapchasti/"
+  },
+  {
+    "id": 342,
+    "name": "Оправки для фрез",
+    "slug": "milling-planes-opravki-dlya-frez",
+    "parent": 266,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-planes-opravki-dlya-frez/"
+  },
+  {
+    "id": 343,
+    "name": "Монолитные фрезы",
+    "slug": "milling-obrabotka-ustupov-monolitnye-frezy",
+    "parent": 267,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-obrabotka-ustupov-monolitnye-frezy/"
+  },
+  {
+    "id": 344,
+    "name": "Корпуса фрез",
+    "slug": "milling-obrabotka-ustupov-korpusa-frez",
+    "parent": 267,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-obrabotka-ustupov-korpusa-frez/"
+  },
+  {
+    "id": 345,
+    "name": "Пластины",
+    "slug": "milling-obrabotka-ustupov-plastiny",
+    "parent": 267,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-obrabotka-ustupov-plastiny/"
+  },
+  {
+    "id": 346,
+    "name": "Запчасти",
+    "slug": "milling-obrabotka-ustupov-zapchasti",
+    "parent": 267,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-obrabotka-ustupov-zapchasti/"
+  },
+  {
+    "id": 347,
+    "name": "Оправки для фрез",
+    "slug": "milling-obrabotka-ustupov-opravki-dlya-frez",
+    "parent": 267,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-obrabotka-ustupov-opravki-dlya-frez/"
+  },
+  {
+    "id": 348,
+    "name": "Монолитные фрезы",
+    "slug": "milling-profilnaya-obrabotka-monolitnye-frezy",
+    "parent": 268,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-profilnaya-obrabotka-monolitnye-frezy/"
+  },
+  {
+    "id": 349,
+    "name": "Корпуса фрез",
+    "slug": "milling-profilnaya-obrabotka-korpusa-frez",
+    "parent": 268,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-profilnaya-obrabotka-korpusa-frez/"
+  },
+  {
+    "id": 350,
+    "name": "Пластины",
+    "slug": "milling-profilnaya-obrabotka-plastiny",
+    "parent": 268,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-profilnaya-obrabotka-plastiny/"
+  },
+  {
+    "id": 351,
+    "name": "Запчасти",
+    "slug": "milling-profilnaya-obrabotka-zapchasti",
+    "parent": 268,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-profilnaya-obrabotka-zapchasti/"
+  },
+  {
+    "id": 352,
+    "name": "Оправки для фрез",
+    "slug": "milling-profilnaya-obrabotka-opravki-dlya-frez",
+    "parent": 268,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-profilnaya-obrabotka-opravki-dlya-frez/"
+  },
+  {
+    "id": 353,
+    "name": "Монолитные фрезы",
+    "slug": "milling-chamfers-monolitnye-frezy",
+    "parent": 269,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-chamfers-monolitnye-frezy/"
+  },
+  {
+    "id": 354,
+    "name": "Корпуса фрез",
+    "slug": "milling-chamfers-korpusa-frez",
+    "parent": 269,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-chamfers-korpusa-frez/"
+  },
+  {
+    "id": 355,
+    "name": "Пластины",
+    "slug": "milling-chamfers-plastiny",
+    "parent": 269,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-chamfers-plastiny/"
+  },
+  {
+    "id": 356,
+    "name": "Запчасти",
+    "slug": "milling-chamfers-zapchasti",
+    "parent": 269,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-chamfers-zapchasti/"
+  },
+  {
+    "id": 357,
+    "name": "Внутренняя обработка",
+    "slug": "%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d1%8f%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0",
+    "parent": 270,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d1%8f%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0/"
+  },
+  {
+    "id": 358,
+    "name": "Пластины",
+    "slug": "milling-thread-inner-plastiny",
+    "parent": 357,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-thread-inner-plastiny/"
+  },
+  {
+    "id": 359,
+    "name": "Корпуса",
+    "slug": "milling-thread-inner-korpusa",
+    "parent": 357,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-thread-inner-korpusa/"
+  },
+  {
+    "id": 360,
+    "name": "Запчасти",
+    "slug": "milling-thread-inner-zapchasti",
+    "parent": 357,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/milling-thread-inner-zapchasti/"
+  },
+  {
+    "id": 361,
+    "name": "Корпуса червячно-модульных фрез",
+    "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+    "parent": 271,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7/"
+  },
+  {
+    "id": 362,
+    "name": "Пластины",
+    "slug": "worm-bodies-plastiny",
+    "parent": 361,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/worm-bodies-plastiny/"
+  },
+  {
+    "id": 363,
+    "name": "Запчасти",
+    "slug": "worm-bodies-zapchasti",
+    "parent": 361,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/worm-bodies-zapchasti/"
+  },
+  {
+    "id": 364,
+    "name": "Монолитные червячно-модульные фрезы",
+    "slug": "%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+    "parent": 271,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b/"
+  },
+  {
+    "id": 365,
+    "name": "Долбяки",
+    "slug": "%d0%b4%d0%be%d0%bb%d0%b1%d1%8f%d0%ba%d0%b8",
+    "parent": 271,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%be%d0%bb%d0%b1%d1%8f%d0%ba%d0%b8/"
+  },
+  {
+    "id": 366,
+    "name": "Пластины",
+    "slug": "worm-dolbyaki-plastiny",
+    "parent": 365,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/worm-dolbyaki-plastiny/"
+  },
+  {
+    "id": 367,
+    "name": "Запчасти",
+    "slug": "worm-dolbyaki-zapchasti",
+    "parent": 365,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/worm-dolbyaki-zapchasti/"
+  },
+  {
+    "id": 368,
+    "name": "Обработка отверстий средних и малых размеров",
+    "slug": "tochenie-srednie-i-malye-razmery",
+    "parent": 16,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-srednie-i-malye-razmery/"
+  },
+  {
+    "id": 369,
+    "name": "Расточка мини резцами",
+    "slug": "tochenie-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%ba%d0%b0-%d0%bc%d0%b8%d0%bd%d0%b8-%d1%80%d0%b5%d0%b7%d1%86%d0%b0%d0%bc%d0%b8",
+    "parent": 368,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%ba%d0%b0-%d0%bc%d0%b8%d0%bd%d0%b8-%d1%80%d0%b5%d0%b7%d1%86%d0%b0%d0%bc%d0%b8/"
+  },
+  {
+    "id": 370,
+    "name": "Резцы",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b",
+    "parent": 369,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b5%d0%b7%d1%86%d1%8b/"
+  },
+  {
+    "id": 371,
+    "name": "Оправки",
+    "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 369,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 372,
+    "name": "Обработка торцевых канавок",
+    "slug": "tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+    "parent": 368,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba/"
+  },
+  {
+    "id": 373,
+    "name": "Резцы",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+    "parent": 372,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba/"
+  },
+  {
+    "id": 374,
+    "name": "Оправки",
+    "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+    "parent": 372,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba/"
+  },
+  {
+    "id": 375,
+    "name": "Подготовка к отрезке",
+    "slug": "tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+    "parent": 368,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5/"
+  },
+  {
+    "id": 376,
+    "name": "Резцы",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+    "parent": 375,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5/"
+  },
+  {
+    "id": 377,
+    "name": "Оправки",
+    "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+    "parent": 375,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5/"
+  },
+  {
+    "id": 378,
+    "name": "Нарезание резьб",
+    "slug": "tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+    "parent": 368,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1/"
+  },
+  {
+    "id": 379,
+    "name": "Резцы",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+    "parent": 378,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1/"
+  },
+  {
+    "id": 380,
+    "name": "Оправки",
+    "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+    "parent": 378,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1/"
+  },
+  {
+    "id": 381,
+    "name": "Обработка фасок",
+    "slug": "tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+    "parent": 368,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba/"
+  },
+  {
+    "id": 382,
+    "name": "Резцы",
+    "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+    "parent": 381,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba/"
+  },
+  {
+    "id": 383,
+    "name": "Оправки",
+    "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+    "parent": 381,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba/"
+  },
+  {
+    "id": 384,
+    "name": "Наружная резьба",
+    "slug": "narezanie-rezby-naruzhnaya",
+    "parent": 255,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/narezanie-rezby-naruzhnaya/"
+  },
+  {
+    "id": 385,
+    "name": "Внутренняя резьба",
+    "slug": "narezanie-rezby-vnutrennyaya",
+    "parent": 255,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/narezanie-rezby-vnutrennyaya/"
+  },
+  {
+    "id": 386,
+    "name": "Мелкоразмерная обработка резьбы",
+    "slug": "narezanie-rezby-melkorazmernaya",
+    "parent": 255,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/narezanie-rezby-melkorazmernaya/"
+  },
+  {
+    "id": 387,
+    "name": "Пластины",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-naruzhnaya",
+    "parent": 384,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-naruzhnaya/"
+  },
+  {
+    "id": 388,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 384,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 389,
+    "name": "Пластины",
+    "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-vnutrennyaya",
+    "parent": 385,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-vnutrennyaya/"
+  },
+  {
+    "id": 390,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-vnutrennyaya",
+    "parent": 385,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-vnutrennyaya/"
+  },
+  {
+    "id": 391,
+    "name": "Вставки",
+    "slug": "%d0%b2%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d0%b8",
+    "parent": 386,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b2%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d0%b8/"
+  },
+  {
+    "id": 392,
+    "name": "Державки",
+    "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-melkorazmernaya",
+    "parent": 386,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-melkorazmernaya/"
+  },
+  {
+    "id": 393,
+    "name": "Оправки для разверток",
+    "slug": "opravki-dlya-razvertok",
+    "parent": 261,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/opravki-dlya-razvertok/"
+  },
+  {
+    "id": 394,
+    "name": "BBT-ER",
+    "slug": "bbt-er",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt-er/"
+  },
+  {
+    "id": 395,
+    "name": "BBT-SF",
+    "slug": "bbt-sf",
+    "parent": 67,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt-sf/"
+  },
+  {
+    "id": 396,
+    "name": "HSK-E-PHC",
+    "slug": "hsk-e-phc",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-phc/"
+  },
+  {
+    "id": 397,
+    "name": "HSK-E-HCS",
+    "slug": "hsk-e-hcs",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-hcs/"
+  },
+  {
+    "id": 398,
+    "name": "HSK-E SF 4.5°",
+    "slug": "hsk-e-sf-45",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-sf-45/"
+  },
+  {
+    "id": 399,
+    "name": "HSK-E SF 3°",
+    "slug": "hsk-e-sf-3",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-sf-3/"
+  },
+  {
+    "id": 400,
+    "name": "HSK-E ER",
+    "slug": "hsk-e-er",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-er/"
+  },
+  {
+    "id": 401,
+    "name": "HSK-E GER",
+    "slug": "hsk-e-ger",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-ger/"
+  },
+  {
+    "id": 402,
+    "name": "HSK-E GSK",
+    "slug": "hsk-e-gsk",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-gsk/"
+  },
+  {
+    "id": 403,
+    "name": "HSK-E SDC",
+    "slug": "hsk-e-sdc",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-sdc/"
+  },
+  {
+    "id": 404,
+    "name": "HSK-E MC",
+    "slug": "hsk-e-mc",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-mc/"
+  },
+  {
+    "id": 405,
+    "name": "HSK-E OZ",
+    "slug": "hsk-e-oz",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-oz/"
+  },
+  {
+    "id": 406,
+    "name": "HSK-E FMB",
+    "slug": "hsk-e-fmb",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-fmb/"
+  },
+  {
+    "id": 407,
+    "name": "HSK-E SLA",
+    "slug": "hsk-e-sla",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-sla/"
+  },
+  {
+    "id": 408,
+    "name": "HSK-E APU",
+    "slug": "hsk-e-apu",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-apu/"
+  },
+  {
+    "id": 409,
+    "name": "HSK-E D",
+    "slug": "hsk-e-d",
+    "parent": 284,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk-e-d/"
+  },
+  {
+    "id": 410,
+    "name": "BT30-ER",
+    "slug": "bt30-er",
+    "parent": 72,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/bt30-er/"
+  },
+  {
+    "id": 411,
+    "name": "BT40-ER",
+    "slug": "bt40-er",
+    "parent": 72,
+    "count": 14,
+    "url": "https://dpt-chel.ru/product-category/bt40-er/"
+  },
+  {
+    "id": 412,
+    "name": "BT50-ER",
+    "slug": "bt50-er",
+    "parent": 72,
+    "count": 11,
+    "url": "https://dpt-chel.ru/product-category/bt50-er/"
+  },
+  {
+    "id": 413,
+    "name": "BBT30-ER",
+    "slug": "bbt30-er",
+    "parent": 394,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt30-er/"
+  },
+  {
+    "id": 414,
+    "name": "BBT40-ER",
+    "slug": "bbt40-er",
+    "parent": 394,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt40-er/"
+  },
+  {
+    "id": 415,
+    "name": "BBT50-ER",
+    "slug": "bbt50-er",
+    "parent": 394,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt50-er/"
+  },
+  {
+    "id": 416,
+    "name": "BT30-SF",
+    "slug": "bt30-sf",
+    "parent": 70,
+    "count": 12,
+    "url": "https://dpt-chel.ru/product-category/bt30-sf/"
+  },
+  {
+    "id": 417,
+    "name": "BT40-SF",
+    "slug": "bt40-sf",
+    "parent": 70,
+    "count": 13,
+    "url": "https://dpt-chel.ru/product-category/bt40-sf/"
+  },
+  {
+    "id": 418,
+    "name": "BT50-SF",
+    "slug": "bt50-sf",
+    "parent": 70,
+    "count": 17,
+    "url": "https://dpt-chel.ru/product-category/bt50-sf/"
+  },
+  {
+    "id": 419,
+    "name": "BT30-SF",
+    "slug": "bt30-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+    "parent": 71,
+    "count": 7,
+    "url": "https://dpt-chel.ru/product-category/bt30-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3/"
+  },
+  {
+    "id": 420,
+    "name": "BT40-SF",
+    "slug": "bt40-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+    "parent": 71,
+    "count": 12,
+    "url": "https://dpt-chel.ru/product-category/bt40-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3/"
+  },
+  {
+    "id": 421,
+    "name": "BT50-SF",
+    "slug": "bt50-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+    "parent": 71,
+    "count": 11,
+    "url": "https://dpt-chel.ru/product-category/bt50-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3/"
+  },
+  {
+    "id": 422,
+    "name": "BBT30-SF",
+    "slug": "bbt30-sf",
+    "parent": 395,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt30-sf/"
+  },
+  {
+    "id": 423,
+    "name": "BBT40-SF",
+    "slug": "bbt40-sf",
+    "parent": 395,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt40-sf/"
+  },
+  {
+    "id": 424,
+    "name": "BBT50-SF",
+    "slug": "bbt50-sf",
+    "parent": 395,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/bbt50-sf/"
+  },
+  {
+    "id": 425,
+    "name": "BT30-FMB",
+    "slug": "bt30-fmb",
+    "parent": 77,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/bt30-fmb/"
+  },
+  {
+    "id": 426,
+    "name": "BT40-FMB",
+    "slug": "bt40-fmb",
+    "parent": 77,
+    "count": 10,
+    "url": "https://dpt-chel.ru/product-category/bt40-fmb/"
+  },
+  {
+    "id": 427,
+    "name": "BT50-FMB",
+    "slug": "bt50-fmb",
+    "parent": 77,
+    "count": 8,
+    "url": "https://dpt-chel.ru/product-category/bt50-fmb/"
+  },
+  {
+    "id": 428,
+    "name": "SK30-ER",
+    "slug": "sk30-er",
+    "parent": 141,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/sk30-er/"
+  },
+  {
+    "id": 429,
+    "name": "SK40-ER",
+    "slug": "sk40-er",
+    "parent": 141,
+    "count": 5,
+    "url": "https://dpt-chel.ru/product-category/sk40-er/"
+  },
+  {
+    "id": 430,
+    "name": "SK50-ER",
+    "slug": "sk50-er",
+    "parent": 141,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/sk50-er/"
+  },
+  {
+    "id": 431,
+    "name": "CAT40-ER",
+    "slug": "cat40-er",
+    "parent": 176,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat40-er/"
+  },
+  {
+    "id": 432,
+    "name": "CAT50-ER",
+    "slug": "cat50-er",
+    "parent": 176,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/cat50-er/"
+  },
+  {
+    "id": 433,
+    "name": "HSK32A-ER",
+    "slug": "hsk32a-er",
+    "parent": 84,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32a-er/"
+  },
+  {
+    "id": 434,
+    "name": "HSK40A-ER",
+    "slug": "hsk40a-er",
+    "parent": 84,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40a-er/"
+  },
+  {
+    "id": 435,
+    "name": "HSK50A-ER",
+    "slug": "hsk50a-er",
+    "parent": 84,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50a-er/"
+  },
+  {
+    "id": 436,
+    "name": "HSK63A-ER",
+    "slug": "hsk63a-er",
+    "parent": 84,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/hsk63a-er/"
+  },
+  {
+    "id": 437,
+    "name": "HSK100A-ER",
+    "slug": "hsk100a-er",
+    "parent": 84,
+    "count": 6,
+    "url": "https://dpt-chel.ru/product-category/hsk100a-er/"
+  },
+  {
+    "id": 438,
+    "name": "HSK32E-PHC",
+    "slug": "hsk32e-phc",
+    "parent": 396,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-phc/"
+  },
+  {
+    "id": 439,
+    "name": "HSK40E-PHC",
+    "slug": "hsk40e-phc",
+    "parent": 396,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-phc/"
+  },
+  {
+    "id": 440,
+    "name": "HSK50E-PHC",
+    "slug": "hsk50e-phc",
+    "parent": 396,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-phc/"
+  },
+  {
+    "id": 441,
+    "name": "HSK63E-PHC",
+    "slug": "hsk63e-phc",
+    "parent": 396,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-phc/"
+  },
+  {
+    "id": 442,
+    "name": "HSK50E-HCS",
+    "slug": "hsk50e-hcs",
+    "parent": 397,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-hcs/"
+  },
+  {
+    "id": 443,
+    "name": "HSK63E-HCS",
+    "slug": "hsk63e-hcs",
+    "parent": 397,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-hcs/"
+  },
+  {
+    "id": 444,
+    "name": "HSK100E-HCS",
+    "slug": "hsk100e-hcs",
+    "parent": 397,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk100e-hcs/"
+  },
+  {
+    "id": 445,
+    "name": "HSK32E-SF",
+    "slug": "hsk32e-sf",
+    "parent": 398,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-sf/"
+  },
+  {
+    "id": 446,
+    "name": "HSK40E-SF",
+    "slug": "hsk40e-sf",
+    "parent": 398,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-sf/"
+  },
+  {
+    "id": 447,
+    "name": "HSK50E-SF",
+    "slug": "hsk50e-sf",
+    "parent": 398,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-sf/"
+  },
+  {
+    "id": 448,
+    "name": "HSK63E-SF",
+    "slug": "hsk63e-sf",
+    "parent": 398,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-sf/"
+  },
+  {
+    "id": 449,
+    "name": "HSK32E-SF",
+    "slug": "hsk32e-sf-hsk-e-sf-3",
+    "parent": 399,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-sf-hsk-e-sf-3/"
+  },
+  {
+    "id": 450,
+    "name": "HSK40E-SF",
+    "slug": "hsk40e-sf-hsk-e-sf-3",
+    "parent": 399,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-sf-hsk-e-sf-3/"
+  },
+  {
+    "id": 451,
+    "name": "HSK50E-SF",
+    "slug": "hsk50e-sf-hsk-e-sf-3",
+    "parent": 399,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-sf-hsk-e-sf-3/"
+  },
+  {
+    "id": 452,
+    "name": "HSK25E-ER",
+    "slug": "hsk25e-er",
+    "parent": 400,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk25e-er/"
+  },
+  {
+    "id": 453,
+    "name": "HSK32E-ER",
+    "slug": "hsk32e-er",
+    "parent": 400,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-er/"
+  },
+  {
+    "id": 454,
+    "name": "HSK40E-ER",
+    "slug": "hsk40e-er",
+    "parent": 400,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-er/"
+  },
+  {
+    "id": 455,
+    "name": "HSK50E-ER",
+    "slug": "hsk50e-er",
+    "parent": 400,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-er/"
+  },
+  {
+    "id": 456,
+    "name": "HSK63E-ER",
+    "slug": "hsk63e-er",
+    "parent": 400,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-er/"
+  },
+  {
+    "id": 457,
+    "name": "HSK25E-GER",
+    "slug": "hsk25e-ger",
+    "parent": 401,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk25e-ger/"
+  },
+  {
+    "id": 458,
+    "name": "HSK32E-GER",
+    "slug": "hsk32e-ger",
+    "parent": 401,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-ger/"
+  },
+  {
+    "id": 459,
+    "name": "HSK40E-GER",
+    "slug": "hsk40e-ger",
+    "parent": 401,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-ger/"
+  },
+  {
+    "id": 460,
+    "name": "HSK50E-GER",
+    "slug": "hsk50e-ger",
+    "parent": 401,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-ger/"
+  },
+  {
+    "id": 461,
+    "name": "HSK63E-GER",
+    "slug": "hsk63e-ger",
+    "parent": 401,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-ger/"
+  },
+  {
+    "id": 462,
+    "name": "HSK40E-GSK",
+    "slug": "hsk40e-gsk",
+    "parent": 402,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-gsk/"
+  },
+  {
+    "id": 463,
+    "name": "HSK50E-GSK",
+    "slug": "hsk50e-gsk",
+    "parent": 402,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-gsk/"
+  },
+  {
+    "id": 464,
+    "name": "HSK63E-GSK",
+    "slug": "hsk63e-gsk",
+    "parent": 402,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-gsk/"
+  },
+  {
+    "id": 465,
+    "name": "HSK50E-SDC",
+    "slug": "hsk50e-sdc",
+    "parent": 403,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-sdc/"
+  },
+  {
+    "id": 466,
+    "name": "HSK63E-SDC",
+    "slug": "hsk63e-sdc",
+    "parent": 403,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-sdc/"
+  },
+  {
+    "id": 467,
+    "name": "HSK50E-MC",
+    "slug": "hsk50e-mc",
+    "parent": 404,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-mc/"
+  },
+  {
+    "id": 468,
+    "name": "HSK63E-MC",
+    "slug": "hsk63e-mc",
+    "parent": 404,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-mc/"
+  },
+  {
+    "id": 469,
+    "name": "HSK63E-OZ",
+    "slug": "hsk63e-oz",
+    "parent": 405,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-oz/"
+  },
+  {
+    "id": 470,
+    "name": "HSK32E-FMB",
+    "slug": "hsk32e-fmb",
+    "parent": 406,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-fmb/"
+  },
+  {
+    "id": 471,
+    "name": "HSK40E-FMB",
+    "slug": "hsk40e-fmb",
+    "parent": 406,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-fmb/"
+  },
+  {
+    "id": 472,
+    "name": "HSK50E-FMB",
+    "slug": "hsk50e-fmb",
+    "parent": 406,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-fmb/"
+  },
+  {
+    "id": 473,
+    "name": "HSK63E-FMB",
+    "slug": "hsk63e-fmb",
+    "parent": 406,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-fmb/"
+  },
+  {
+    "id": 474,
+    "name": "HSK32E-SLA",
+    "slug": "hsk32e-sla",
+    "parent": 407,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk32e-sla/"
+  },
+  {
+    "id": 475,
+    "name": "HSK40E-SLA",
+    "slug": "hsk40e-sla",
+    "parent": 407,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-sla/"
+  },
+  {
+    "id": 476,
+    "name": "HSK50E-SLA",
+    "slug": "hsk50e-sla",
+    "parent": 407,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-sla/"
+  },
+  {
+    "id": 477,
+    "name": "HSK63E-SLA",
+    "slug": "hsk63e-sla",
+    "parent": 407,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-sla/"
+  },
+  {
+    "id": 478,
+    "name": "HSK50E-APU",
+    "slug": "hsk50e-apu",
+    "parent": 408,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-apu/"
+  },
+  {
+    "id": 479,
+    "name": "HSK63E-APU",
+    "slug": "hsk63e-apu",
+    "parent": 408,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-apu/"
+  },
+  {
+    "id": 480,
+    "name": "HSK25EA-D",
+    "slug": "hsk25ea-d",
+    "parent": 409,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk25ea-d/"
+  },
+  {
+    "id": 481,
+    "name": "HSK40E-D",
+    "slug": "hsk40e-d",
+    "parent": 409,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk40e-d/"
+  },
+  {
+    "id": 482,
+    "name": "HSK50E-D",
+    "slug": "hsk50e-d",
+    "parent": 409,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk50e-d/"
+  },
+  {
+    "id": 483,
+    "name": "HSK63E-D",
+    "slug": "hsk63e-d",
+    "parent": 409,
+    "count": 0,
+    "url": "https://dpt-chel.ru/product-category/hsk63e-d/"
+  }
+]

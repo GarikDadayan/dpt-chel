@@ -1,0 +1,34 @@
+{
+  "apply": true,
+  "templateId": 7349,
+  "report": [
+    {
+      "action": "created",
+      "id": 8009,
+      "name": "WC22.0-24.0-6D-C25 — Корпуса сверл со сменными пластинами",
+      "rows": 3,
+      "variations": 6
+    },
+    {
+      "action": "created",
+      "id": 8016,
+      "name": "WC25.0-30.0-6D-C32 — Корпуса сверл со сменными пластинами",
+      "rows": 6,
+      "variations": 12
+    },
+    {
+      "action": "created",
+      "id": 8029,
+      "name": "WC31.0-41.0-6D-C32 — Корпуса сверл со сменными пластинами",
+      "rows": 11,
+      "variations": 22
+    },
+    {
+      "action": "created",
+      "id": 8052,
+      "name": "WC42.0-50.0-6D-C40 — Корпуса сверл со сменными пластинами",
+      "rows": 9,
+      "variations": 18
+    }
+  ]
+}

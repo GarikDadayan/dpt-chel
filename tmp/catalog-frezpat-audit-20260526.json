@@ -1,0 +1,1213 @@
+{
+  "anchors": {
+    "osnastka": {
+      "id": 29,
+      "name": "Оснастка для станков"
+    },
+    "frez_pat": {
+      "id": 66,
+      "name": "Фрезерные патроны"
+    },
+    "frez_opr": {
+      "id": 278,
+      "name": "Фрезерные оправки"
+    }
+  },
+  "expected_bt_focus": [
+    "BT-APU Сверлильный патрон",
+    "BT-FMC",
+    "BT-GSK (цанговый патрон)",
+    "BT-MC (силовой цанговый патрон)",
+    "BT-MTB",
+    "BT-OZ (цанговый патрон)",
+    "BT-SDC (цанговый патрон)",
+    "BT-TC (гидрокомпесирующий цанговый патрон)",
+    "BT-TER (гидрокомпесирующий цанговый патрон)"
+  ],
+  "expected_samples": {
+    "BT": [
+      "BT-APU Сверлильный патрон",
+      "BT-ATC Патрон для регулировки оси",
+      "BT-CPU (MAS-BT-STANDARD)",
+      "BT-D",
+      "BT-ER (цанговый патрон)",
+      "BT-FMA",
+      "BT-FMB (патрон для торцевых фрез)",
+      "BT-FMC",
+      "BT-GSK (цанговый патрон)",
+      "BT-GT (гидрокомпесирующий цанговый патрон)",
+      "BT-HY Гидропластовый патрон",
+      "BT-LBK",
+      "BT-MC (силовой цанговый патрон)",
+      "BT-MTA",
+      "BT-MTB",
+      "BT-OZ (цанговый патрон)",
+      "BT-SCA (патрон для дисковых фрез)",
+      "BT-SDC (цанговый патрон)",
+      "BT-SEMC",
+      "BT-SEMC (патрон для насадных фрез комбинированный)",
+      "BT-SF",
+      "BT-SLA",
+      "BT-TC (гидрокомпесирующий цанговый патрон)",
+      "BT-TER (гидрокомпесирующий цанговый патрон)",
+      "BT-VER (цанговый патрон для метчиков)"
+    ],
+    "SK": [
+      "SK-CPU",
+      "SK-D",
+      "SK-ER (цанговый патрон)",
+      "SK-FMB",
+      "SK-GER (высокоскоростной цанговый патрон)",
+      "SK-GT (Резьбонарезной патрон)",
+      "SK-HCS (гидропластивый патрон малого диаметра)",
+      "SK-MC (силовой цанговый патрон)",
+      "SK-MTA (конус морзе адаптер)",
+      "SK-MTB (конус морзе адаптер)",
+      "SK-OZ (цанговый патрон)",
+      "SK-PHC (гидропластивый патрон)",
+      "SK-SDC (цанговый патрон)",
+      "SK-SEMC (патроны для насадных фрез комбинированный)",
+      "SK-SF",
+      "SK-SK (высокоскоростной цанговый патрон)",
+      "SK-TC (Резьбонарезной патрон)",
+      "SK-TER (цанговый патрон)",
+      "SK-VER (цанговый патрон)",
+      "SK30-APU",
+      "SK30-CPU",
+      "SK30-D",
+      "SK30-ER",
+      "SK30-FMB",
+      "SK30-GER",
+      "SK30-GT",
+      "SK30-HCS",
+      "SK30-MC",
+      "SK30-MTA",
+      "SK30-MTB",
+      "SK30-OZ",
+      "SK30-PHC",
+      "SK30-SDC",
+      "SK30-SEMC",
+      "SK30-SF",
+      "SK30-SK",
+      "SK30-SLA",
+      "SK30-TC",
+      "SK30-TER",
+      "SK30-VER"
+    ],
+    "CAT": [
+      "CAT-APU",
+      "CAT-BOM",
+      "CAT-D",
+      "CAT-ER (цанговый патрон)",
+      "CAT-GSK",
+      "CAT-HY (Гидропластовый патрон)",
+      "CAT-JT",
+      "CAT-M",
+      "CAT-MC",
+      "CAT-OZ",
+      "CAT-SF (термозажимной патрон)",
+      "CAT-SLA",
+      "CAT30-D",
+      "CAT40-APU",
+      "CAT40-BOM",
+      "CAT40-D",
+      "CAT40-ER",
+      "CAT40-GSK",
+      "CAT40-HY",
+      "CAT40-JT",
+      "CAT40-M",
+      "CAT40-MC",
+      "CAT40-OZ",
+      "CAT40-SF",
+      "CAT50-APU",
+      "CAT50-BOM",
+      "CAT50-D",
+      "CAT50-ER",
+      "CAT50-GSK",
+      "CAT50-HY",
+      "CAT50-JT",
+      "CAT50-M",
+      "CAT50-MC",
+      "CAT50-OZ",
+      "CAT50-SF",
+      "CAT50-SLA"
+    ],
+    "HSK-A": [
+      "HSK-A (тестовый патрон)",
+      "HSK-A APU Сверлильные патроны",
+      "HSK-A ATC (патрон для настройки оси)",
+      "HSK-A BOM",
+      "HSK-A CPU Сверлильные патроны",
+      "HSK-A ER (цанговый патрон)",
+      "HSK-A ER-M (цанговый патрон)",
+      "HSK-A FMA (патроны для насадных фрез)",
+      "HSK-A FMB (патроны для насадных фрез)",
+      "HSK-A GER (высокоскоростной цанговый патрон)",
+      "HSK-A GSK (высокоскоростной цанговый патрон)",
+      "HSK-A GT (Резьбонарезной патрон)",
+      "HSK-A M",
+      "HSK-A MC (силовой цанговый патрон)",
+      "HSK-A MTA (конус морзе адаптер)",
+      "HSK-A MTB (конус морзе адаптер)",
+      "HSK-A OZ (цанговый патрон)",
+      "HSK-A SDC (цанговый патрон)",
+      "HSK-A SEMC (патроны для насадных фрез комбинированный)",
+      "HSK-A SF 3° (Термо-зажимные патроны)",
+      "HSK-A SF 4.5° (Термо-зажимные патроны)",
+      "HSK-A SLA (Патроны Weldon)",
+      "HSK-A TC (Резьбонарезной патрон)",
+      "HSK-A TER (цанговый патрон)",
+      "HSK-A VER (цанговый патрон)",
+      "HSK-A-HCS (гидропластивый патрон малого диаметра)",
+      "HSK-A-PHC (гидропластивый патрон)"
+    ],
+    "HSK-E": [
+      "HSK-E APU Сверлильные патроны",
+      "HSK-E ER (цанговый патрон)",
+      "HSK-E FMB (патроны для насадных фрез)",
+      "HSK-E GER (высокоскоростной цанговый патрон)",
+      "HSK-E GSK (высокоскоростной цанговый патрон)",
+      "HSK-E MC (силовой цанговый патрон)",
+      "HSK-E OZ (цанговый патрон)",
+      "HSK-E SDC (цанговый патрон)",
+      "HSK-E SLA (Патроны Weldon)",
+      "HSK-E-D Тестовая оправка",
+      "HSK-E-HCS (гидропластивый патрон малого диаметра)",
+      "HSK-E-PHC (гидропластивый патрон)"
+    ],
+    "HSK-F": [
+      "HSK-F APU Сверлильные патроны",
+      "HSK-F ER (цанговый патрон)",
+      "HSK-F FMB (патроны для насадных фрез)",
+      "HSK-F GER (высокоскоростной цанговый патрон)",
+      "HSK-F GSK (высокоскоростной цанговый патрон)",
+      "HSK-F MC (силовой цанговый патрон)",
+      "HSK-F OZ (цанговый патрон)",
+      "HSK-F SF 4.5° (Термо-зажимные патроны)",
+      "HSK-F SFS 3° (Термо-зажимные патроны)",
+      "HSK-F-D Тестовая оправка",
+      "HSK-F-PHC (гидропластивый патрон)"
+    ],
+    "ISO": [
+      "ISO Точение"
+    ],
+    "NT": []
+  },
+  "live_snapshot": {
+    "Фрезерные патроны BT/BBT": [
+      {
+        "id": 394,
+        "name": "BBT-ER",
+        "children": [
+          "BBT30-ER",
+          "BBT40-ER",
+          "BBT50-ER"
+        ]
+      },
+      {
+        "id": 395,
+        "name": "BBT-SF",
+        "children": [
+          "BBT30-SF",
+          "BBT40-SF",
+          "BBT50-SF"
+        ]
+      },
+      {
+        "id": 114,
+        "name": "BT-APU (сверлильный быстрозажимной патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 122,
+        "name": "BT-ATC (калибровочный патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 129,
+        "name": "BT-BASIC (базовый инструмент) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 121,
+        "name": "BT-BOM (оправка с винтовым держателем концевой фрезы) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 115,
+        "name": "BT-CPU (прецизионный сверлильный патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 72,
+        "name": "BT-ER (цанговый патрон) MAS 403",
+        "children": [
+          "BT30-ER (цанговый патрон) конус MAS 403",
+          "BT40-ER (цанговый патрон) конус MAS 403",
+          "BT50-ER"
+        ]
+      },
+      {
+        "id": 108,
+        "name": "BT-ERM (цанговый патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 112,
+        "name": "BT-FMA (патрон для насадных фрез) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 77,
+        "name": "BT-FMB (патрон для торцевых фрез) MAS 403",
+        "children": [
+          "BT30-FMB",
+          "BT40-FMB",
+          "BT50-FMB"
+        ]
+      },
+      {
+        "id": 113,
+        "name": "BT-FMC",
+        "children": []
+      },
+      {
+        "id": 73,
+        "name": "BT-GER (высокоскоростной цанговый патрон) MAS 403",
+        "children": []
+      },
+      {
+        "id": 74,
+        "name": "BT-GSK (цанговый патрон)",
+        "children": []
+      },
+      {
+        "id": 117,
+        "name": "BT-GT (компенсационный резьбонарезной патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 69,
+        "name": "BT-HCS (гидравлический фрезерный патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 132,
+        "name": "BT-LBK (патрон для крепления расточного инструмента) конус MAS 403",
+        "children": [
+          "LBK (редуцирующий удлинитель)",
+          "LBK (удлинитель постоянного диаметра)"
+        ]
+      },
+      {
+        "id": 120,
+        "name": "BT-M",
+        "children": []
+      },
+      {
+        "id": 76,
+        "name": "BT-MC (силовой цанговый патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 126,
+        "name": "BT-MTA (сверлильный патрон с конусом Морзе и лапкой) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 127,
+        "name": "BT-MTB",
+        "children": []
+      },
+      {
+        "id": 123,
+        "name": "BT-OZ (цанговый патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 68,
+        "name": "BT-PHC (гидропластовый патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 130,
+        "name": "BT-SCA (патрон для крепления дисковых фрез) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 75,
+        "name": "BT-SDC (цанговый патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 124,
+        "name": "BT-SEMC (патрон комбинированный для торцевых фрез) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 71,
+        "name": "BT-SF 3° (гидропластовый патрон) конус MAS 403",
+        "children": [
+          "BT30-SF (термозажимной патрон) конус MAS 403",
+          "BT40-SF (термозажимной патрон) конус MAS 403",
+          "BT50-SF (термозажимной патрон) конус MAS 403"
+        ]
+      },
+      {
+        "id": 70,
+        "name": "BT-SF 4.5° (гидропластовый патрон) конус MAS 403",
+        "children": [
+          "BT30-SF (термозажимной патрон) конус MAS 403",
+          "BT40-SF (термозажимной патрон) конус MAS 403",
+          "BT50-SF (термозажимной патрон) конус MAS 403"
+        ]
+      },
+      {
+        "id": 125,
+        "name": "BT-SLA (патрон Weldon) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 131,
+        "name": "BT-SLK (термоусадочный патрон) конус MAS 403",
+        "children": []
+      },
+      {
+        "id": 116,
+        "name": "BT-TC",
+        "children": []
+      },
+      {
+        "id": 118,
+        "name": "BT-TER",
+        "children": []
+      },
+      {
+        "id": 128,
+        "name": "BT-TEST BAR (тестовая оплавка)",
+        "children": []
+      },
+      {
+        "id": 119,
+        "name": "BT-VER (резьбонарезной патрон с осевой компенсацией)",
+        "children": []
+      }
+    ],
+    "Фрезерные патроны SK": [
+      {
+        "id": 638,
+        "name": "SK-CPU",
+        "children": [
+          "SK30-CPU",
+          "SK40-CPU",
+          "SK50-CPU"
+        ]
+      },
+      {
+        "id": 646,
+        "name": "SK-D",
+        "children": [
+          "SK30-D",
+          "SK40-D",
+          "SK50-D"
+        ]
+      },
+      {
+        "id": 141,
+        "name": "SK-ER",
+        "children": [
+          "SK30-ER",
+          "SK40-ER",
+          "SK50-ER"
+        ]
+      },
+      {
+        "id": 630,
+        "name": "SK-FMB",
+        "children": [
+          "SK30-FMB",
+          "SK40-FMB",
+          "SK50-FMB"
+        ]
+      },
+      {
+        "id": 142,
+        "name": "SK-GER",
+        "children": [
+          "SK30-GER",
+          "SK40-GER",
+          "SK50-GER"
+        ]
+      },
+      {
+        "id": 143,
+        "name": "SK-GSK",
+        "children": [
+          "SK30-GSK",
+          "SK40-GSK",
+          "SK50-GSK"
+        ]
+      },
+      {
+        "id": 614,
+        "name": "SK-GT",
+        "children": [
+          "SK30-GT",
+          "SK40-GT",
+          "SK50-GT"
+        ]
+      },
+      {
+        "id": 137,
+        "name": "SK-HCS",
+        "children": [
+          "SK30-HCS",
+          "SK40-HCS",
+          "SK50-HCS"
+        ]
+      },
+      {
+        "id": 138,
+        "name": "SK-HY",
+        "children": []
+      },
+      {
+        "id": 145,
+        "name": "SK-MC",
+        "children": [
+          "SK30-MC",
+          "SK40-MC",
+          "SK50-MC"
+        ]
+      },
+      {
+        "id": 642,
+        "name": "SK-MTA",
+        "children": [
+          "SK30-MTA",
+          "SK40-MTA",
+          "SK50-MTA"
+        ]
+      },
+      {
+        "id": 650,
+        "name": "SK-MTB",
+        "children": [
+          "SK30-MTB",
+          "SK40-MTB",
+          "SK50-MTB"
+        ]
+      },
+      {
+        "id": 626,
+        "name": "SK-OZ",
+        "children": [
+          "SK30-OZ",
+          "SK40-OZ",
+          "SK50-OZ"
+        ]
+      },
+      {
+        "id": 136,
+        "name": "SK-PHC",
+        "children": [
+          "SK30-PHC",
+          "SK40-PHC",
+          "SK50-PHC"
+        ]
+      },
+      {
+        "id": 144,
+        "name": "SK-SDC",
+        "children": [
+          "SK30-SDC",
+          "SK40-SDC",
+          "SK50-SDC"
+        ]
+      },
+      {
+        "id": 634,
+        "name": "SK-SEMC",
+        "children": [
+          "SK30-SEMC",
+          "SK40-SEMC",
+          "SK50-SEMC"
+        ]
+      },
+      {
+        "id": 139,
+        "name": "SK-SF",
+        "children": [
+          "SK30-SF",
+          "SK40-SF",
+          "SK50-SF"
+        ]
+      },
+      {
+        "id": 140,
+        "name": "SK-SF 3°",
+        "children": [
+          "SK30-SF",
+          "SK40-SF",
+          "SK50-SF"
+        ]
+      },
+      {
+        "id": 610,
+        "name": "SK-TC",
+        "children": [
+          "SK30-TC",
+          "SK40-TC",
+          "SK50-TC"
+        ]
+      },
+      {
+        "id": 618,
+        "name": "SK-TER",
+        "children": [
+          "SK30-TER",
+          "SK40-TER",
+          "SK50-TER"
+        ]
+      },
+      {
+        "id": 622,
+        "name": "SK-VER",
+        "children": [
+          "SK30-VER",
+          "SK40-VER",
+          "SK50-VER"
+        ]
+      }
+    ],
+    "Фрезерные патроны CAT": [
+      {
+        "id": 182,
+        "name": "CAT-APU",
+        "children": [
+          "CAT40-APU",
+          "CAT50-APU"
+        ]
+      },
+      {
+        "id": 184,
+        "name": "CAT-BOM",
+        "children": [
+          "CAT40-BOM",
+          "CAT50-BOM"
+        ]
+      },
+      {
+        "id": 675,
+        "name": "CAT-D",
+        "children": [
+          "CAT40-D",
+          "CAT50-D"
+        ]
+      },
+      {
+        "id": 176,
+        "name": "CAT-ER",
+        "children": [
+          "CAT40-ER",
+          "CAT50-ER"
+        ]
+      },
+      {
+        "id": 179,
+        "name": "CAT-GSK",
+        "children": [
+          "CAT40-GSK",
+          "CAT50-GSK"
+        ]
+      },
+      {
+        "id": 174,
+        "name": "CAT-HY",
+        "children": [
+          "CAT40-HY",
+          "CAT50-HY"
+        ]
+      },
+      {
+        "id": 181,
+        "name": "CAT-JT",
+        "children": [
+          "CAT40-JT",
+          "CAT50-JT"
+        ]
+      },
+      {
+        "id": 183,
+        "name": "CAT-M",
+        "children": [
+          "CAT40-M",
+          "CAT50-M"
+        ]
+      },
+      {
+        "id": 177,
+        "name": "CAT-MC",
+        "children": [
+          "CAT40-MC",
+          "CAT50-MC"
+        ]
+      },
+      {
+        "id": 178,
+        "name": "CAT-OZ",
+        "children": [
+          "CAT40-OZ",
+          "CAT50-OZ"
+        ]
+      },
+      {
+        "id": 175,
+        "name": "CAT-SF",
+        "children": [
+          "CAT40-SF",
+          "CAT50-SF"
+        ]
+      },
+      {
+        "id": 180,
+        "name": "CAT-SLA",
+        "children": [
+          "CAT50-SLA"
+        ]
+      },
+      {
+        "id": 185,
+        "name": "CAT-TEST BAR",
+        "children": [
+          "CAT40-D",
+          "CAT50-D"
+        ]
+      }
+    ],
+    "Фрезерные патроны HSK-A": [
+      {
+        "id": 95,
+        "name": "HSK-A APU",
+        "children": [
+          "HSK100A-APU",
+          "HSK50A-APU",
+          "HSK63A-APU"
+        ]
+      },
+      {
+        "id": 104,
+        "name": "HSK-A ATC",
+        "children": []
+      },
+      {
+        "id": 102,
+        "name": "HSK-A BOM",
+        "children": [
+          "HSK100A-BOM",
+          "HSK63A-BOM"
+        ]
+      },
+      {
+        "id": 96,
+        "name": "HSK-A CPU",
+        "children": [
+          "HSK100A-CPU",
+          "HSK50A-CPU",
+          "HSK63A-CPU"
+        ]
+      },
+      {
+        "id": 106,
+        "name": "HSK-A D",
+        "children": []
+      },
+      {
+        "id": 84,
+        "name": "HSK-A ER",
+        "children": [
+          "HSK100A-ER",
+          "HSK32A-ER",
+          "HSK40A-ER",
+          "HSK50A-ER",
+          "HSK63A-ER"
+        ]
+      },
+      {
+        "id": 85,
+        "name": "HSK-A ER-M",
+        "children": [
+          "HSK100A-ER-M",
+          "HSK32A-ER-M",
+          "HSK40A-ER-M",
+          "HSK50A-ER-M",
+          "HSK63A-ER-M"
+        ]
+      },
+      {
+        "id": 92,
+        "name": "HSK-A FMA",
+        "children": [
+          "HSK100A-FMA",
+          "HSK50A-FMA",
+          "HSK63A-FMA"
+        ]
+      },
+      {
+        "id": 91,
+        "name": "HSK-A FMB",
+        "children": [
+          "HSK100A-FMB",
+          "HSK32A-FMB",
+          "HSK40A-FMB",
+          "HSK50A-FMB",
+          "HSK63A-FMB"
+        ]
+      },
+      {
+        "id": 86,
+        "name": "HSK-A GER",
+        "children": [
+          "HSK100A-GER",
+          "HSK32A-GER",
+          "HSK40A-GER",
+          "HSK50A-GER",
+          "HSK63A-GER"
+        ]
+      },
+      {
+        "id": 87,
+        "name": "HSK-A GSK",
+        "children": [
+          "HSK100A-GSK",
+          "HSK40A-GSK",
+          "HSK50A-GSK",
+          "HSK63A-GSK"
+        ]
+      },
+      {
+        "id": 505,
+        "name": "HSK-A GT",
+        "children": [
+          "HSK100A-GT",
+          "HSK50A-GT",
+          "HSK63A-GT"
+        ]
+      },
+      {
+        "id": 81,
+        "name": "HSK-A HY SLIM",
+        "children": []
+      },
+      {
+        "id": 103,
+        "name": "HSK-A M",
+        "children": [
+          "HSK100A-M",
+          "HSK50A-M",
+          "HSK63A-M"
+        ]
+      },
+      {
+        "id": 90,
+        "name": "HSK-A MC",
+        "children": [
+          "HSK100A-MC",
+          "HSK50A-MC",
+          "HSK63A-MC"
+        ]
+      },
+      {
+        "id": 97,
+        "name": "HSK-A MTA",
+        "children": [
+          "HSK100A-MTA",
+          "HSK50A-MTA",
+          "HSK63A-MTA"
+        ]
+      },
+      {
+        "id": 98,
+        "name": "HSK-A MTB",
+        "children": [
+          "HSK100A-MTB",
+          "HSK50A-MTB",
+          "HSK63A-MTB"
+        ]
+      },
+      {
+        "id": 89,
+        "name": "HSK-A OZ",
+        "children": []
+      },
+      {
+        "id": 80,
+        "name": "HSK-A PHC",
+        "children": [
+          "HSK100A-PHC",
+          "HSK50A-PHC",
+          "HSK63A-PHC"
+        ]
+      },
+      {
+        "id": 88,
+        "name": "HSK-A SDC",
+        "children": [
+          "HSK100A-SDC",
+          "HSK50A-SDC",
+          "HSK63A-SDC"
+        ]
+      },
+      {
+        "id": 93,
+        "name": "HSK-A SEMC",
+        "children": [
+          "HSK100A-SEMC",
+          "HSK32A-SEMC",
+          "HSK40A-SEMC",
+          "HSK50A-SEMC",
+          "HSK63A-SEMC"
+        ]
+      },
+      {
+        "id": 83,
+        "name": "HSK-A SF 3°",
+        "children": [
+          "HSK100A-SF",
+          "HSK32A-SF",
+          "HSK40A-SF",
+          "HSK50A-SF",
+          "HSK63A-SF"
+        ]
+      },
+      {
+        "id": 82,
+        "name": "HSK-A SF 4.5°",
+        "children": [
+          "HSK100A-SF",
+          "HSK32A-SF",
+          "HSK40A-SF",
+          "HSK50A-SF",
+          "HSK63A-SF"
+        ]
+      },
+      {
+        "id": 94,
+        "name": "HSK-A SLA",
+        "children": [
+          "HSK100A-SLA",
+          "HSK32A-SLA",
+          "HSK40A-SLA",
+          "HSK50A-SLA",
+          "HSK63A-SLA"
+        ]
+      },
+      {
+        "id": 107,
+        "name": "HSK-A SLK",
+        "children": [
+          "HSK100A-SLK",
+          "HSK63A-SLK"
+        ]
+      },
+      {
+        "id": 99,
+        "name": "HSK-A TC",
+        "children": [
+          "HSK100A-TC",
+          "HSK50A-TC",
+          "HSK63A-TC"
+        ]
+      },
+      {
+        "id": 100,
+        "name": "HSK-A TER",
+        "children": [
+          "HSK100A-TER",
+          "HSK63A-TER"
+        ]
+      },
+      {
+        "id": 105,
+        "name": "HSK-A TEST BAR",
+        "children": []
+      },
+      {
+        "id": 101,
+        "name": "HSK-A VER",
+        "children": [
+          "HSK100A-VER",
+          "HSK63A-VER"
+        ]
+      },
+      {
+        "id": 197,
+        "name": "HSK-T",
+        "children": []
+      }
+    ],
+    "Фрезерные патроны HSK-E": [
+      {
+        "id": 408,
+        "name": "HSK-E APU",
+        "children": [
+          "HSK50E-APU",
+          "HSK63E-APU"
+        ]
+      },
+      {
+        "id": 409,
+        "name": "HSK-E D",
+        "children": [
+          "HSK25EA-D",
+          "HSK40E-D",
+          "HSK50E-D",
+          "HSK63E-D"
+        ]
+      },
+      {
+        "id": 400,
+        "name": "HSK-E ER",
+        "children": [
+          "HSK25E-ER",
+          "HSK32E-ER",
+          "HSK40E-ER",
+          "HSK50E-ER",
+          "HSK63E-ER"
+        ]
+      },
+      {
+        "id": 406,
+        "name": "HSK-E FMB",
+        "children": [
+          "HSK32E-FMB",
+          "HSK40E-FMB",
+          "HSK50E-FMB",
+          "HSK63E-FMB"
+        ]
+      },
+      {
+        "id": 401,
+        "name": "HSK-E GER",
+        "children": [
+          "HSK25E-GER",
+          "HSK32E-GER",
+          "HSK40E-GER",
+          "HSK50E-GER",
+          "HSK63E-GER"
+        ]
+      },
+      {
+        "id": 402,
+        "name": "HSK-E GSK",
+        "children": [
+          "HSK40E-GSK",
+          "HSK50E-GSK",
+          "HSK63E-GSK"
+        ]
+      },
+      {
+        "id": 404,
+        "name": "HSK-E MC",
+        "children": [
+          "HSK50E-MC",
+          "HSK63E-MC"
+        ]
+      },
+      {
+        "id": 405,
+        "name": "HSK-E OZ",
+        "children": [
+          "HSK63E-OZ"
+        ]
+      },
+      {
+        "id": 403,
+        "name": "HSK-E SDC",
+        "children": [
+          "HSK50E-SDC",
+          "HSK63E-SDC"
+        ]
+      },
+      {
+        "id": 399,
+        "name": "HSK-E SF 3°",
+        "children": [
+          "HSK32E-SF",
+          "HSK40E-SF",
+          "HSK50E-SF"
+        ]
+      },
+      {
+        "id": 398,
+        "name": "HSK-E SF 4.5°",
+        "children": [
+          "HSK32E-SF",
+          "HSK40E-SF",
+          "HSK50E-SF",
+          "HSK63E-SF"
+        ]
+      },
+      {
+        "id": 407,
+        "name": "HSK-E SLA",
+        "children": [
+          "HSK32E-SLA",
+          "HSK40E-SLA",
+          "HSK50E-SLA",
+          "HSK63E-SLA"
+        ]
+      },
+      {
+        "id": 397,
+        "name": "HSK-E-HCS",
+        "children": [
+          "HSK100E-HCS",
+          "HSK50E-HCS",
+          "HSK63E-HCS"
+        ]
+      },
+      {
+        "id": 396,
+        "name": "HSK-E-PHC",
+        "children": [
+          "HSK32E-PHC",
+          "HSK40E-PHC",
+          "HSK50E-PHC",
+          "HSK63E-PHC"
+        ]
+      }
+    ],
+    "Фрезерные патроны HSK-F": [
+      {
+        "id": 196,
+        "name": "HSK-F APU",
+        "children": []
+      },
+      {
+        "id": 190,
+        "name": "HSK-F ER",
+        "children": []
+      },
+      {
+        "id": 194,
+        "name": "HSK-F FMB",
+        "children": []
+      },
+      {
+        "id": 191,
+        "name": "HSK-F GER",
+        "children": []
+      },
+      {
+        "id": 192,
+        "name": "HSK-F GSK",
+        "children": []
+      },
+      {
+        "id": 193,
+        "name": "HSK-F MC",
+        "children": []
+      },
+      {
+        "id": 195,
+        "name": "HSK-F OZ",
+        "children": []
+      },
+      {
+        "id": 187,
+        "name": "HSK-F PHC",
+        "children": []
+      },
+      {
+        "id": 189,
+        "name": "HSK-F SF 3°",
+        "children": []
+      },
+      {
+        "id": 188,
+        "name": "HSK-F SF 4.5°",
+        "children": []
+      }
+    ],
+    "Фрезерные патроны ISO": [
+      {
+        "id": 150,
+        "name": "ISO-APU",
+        "children": []
+      },
+      {
+        "id": 165,
+        "name": "ISO-ER",
+        "children": []
+      },
+      {
+        "id": 149,
+        "name": "ISO-FMB",
+        "children": []
+      },
+      {
+        "id": 147,
+        "name": "ISO-GER",
+        "children": []
+      },
+      {
+        "id": 148,
+        "name": "ISO-GSK",
+        "children": []
+      }
+    ],
+    "Фрезерные патроны NT по DIN (2080)": [
+      {
+        "id": 163,
+        "name": "NT-APU",
+        "children": []
+      },
+      {
+        "id": 155,
+        "name": "NT-ER",
+        "children": []
+      },
+      {
+        "id": 157,
+        "name": "NT-FMB",
+        "children": []
+      },
+      {
+        "id": 160,
+        "name": "NT-MC",
+        "children": []
+      },
+      {
+        "id": 161,
+        "name": "NT-MTA",
+        "children": []
+      },
+      {
+        "id": 162,
+        "name": "NT-MTB",
+        "children": []
+      },
+      {
+        "id": 156,
+        "name": "NT-OZ",
+        "children": []
+      },
+      {
+        "id": 159,
+        "name": "NT-SEMC",
+        "children": []
+      },
+      {
+        "id": 158,
+        "name": "NT-SLA",
+        "children": []
+      },
+      {
+        "id": 164,
+        "name": "NT-TC",
+        "children": []
+      }
+    ]
+  }
+}

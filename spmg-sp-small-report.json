@@ -1,0 +1,11 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "action": "updated",
+      "id": 8089,
+      "name": "SP10.0-12.0-C20-SP04 — Корпуса сверл со сменными пластинами",
+      "variations": 40
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-05-23",
+  "site": "https://dpt-chel.ru",
+  "notes": "Read-only backup of current catalog-related public pages and WP API objects",
+  "files": [
+    {
+      "file": "catalog-public.html",
+      "size": 770740,
+      "sha256": "22e07b855a19ae12afb2c7285b0687be8c297fb4b3dba73476ec84a2b01faa9a"
+    },
+    {
+      "file": "home-public.html",
+      "size": 797358,
+      "sha256": "5c73e23ca1aff6bc904dedbc8e8b549e95929a1b4dd153cb6227d002de2fdff1"
+    },
+    {
+      "file": "store-categories-public.json",
+      "size": 140050,
+      "sha256": "fd4e44521f027fc29166ab8ebac63e218885b0a8c1eadee95b625708ba15c401"
+    },
+    {
+      "file": "wp-page-3848-edit.json",
+      "size": 11966,
+      "sha256": "f1d8c0b0da6f8d792f94388d1bec22ef3c0b8cc6d42a0a2c28cb1b8102044493"
+    },
+    {
+      "file": "wp-widget-custom_html-2-edit.json",
+      "size": 21743,
+      "sha256": "9260b1d98ee365ceceb9ef32fc735aaad3381a63130c98650f8fdb9c923ec374"
+    }
+  ]
+}

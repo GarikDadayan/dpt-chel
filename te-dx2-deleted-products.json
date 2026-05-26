@@ -1,0 +1,38 @@
+[
+  {
+    "id": 4197,
+    "sku": "TE20.5-23.5-2D-C25",
+    "name": "TE 20.5-23.5 Dx2 Fast Drill Bit",
+    "deleted": 4197
+  },
+  {
+    "id": 4205,
+    "sku": "TE24-30-2D-C32",
+    "name": "TE 24-30 Dx2 Fast Drill Bit",
+    "deleted": 4205
+  },
+  {
+    "id": 4219,
+    "sku": "TE31-35-2D-C32",
+    "name": "TE 31-35 Dx2 Fast Drill Bit",
+    "deleted": 4219
+  },
+  {
+    "id": 4225,
+    "sku": "TE36-42-2D-C40",
+    "name": "TE 36-42 Dx2 Fast Drill Bit",
+    "deleted": 4225
+  },
+  {
+    "id": 4233,
+    "sku": "TE43-50-2D-C40",
+    "name": "TE 43-50 Dx2 Fast Drill Bit",
+    "deleted": 4233
+  },
+  {
+    "id": 4242,
+    "sku": "TE51-60-2D-C40",
+    "name": "TE 51-60 Dx2 Fast Drill Bit",
+    "deleted": 4242
+  }
+]

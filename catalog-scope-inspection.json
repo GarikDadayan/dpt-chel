@@ -1,0 +1,6326 @@
+{
+  "categories": [
+    {
+      "id": 16,
+      "name": "Точение",
+      "slug": "%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+      "parent": 0,
+      "count": 18
+    },
+    {
+      "id": 26,
+      "name": "Фрезерование",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+      "parent": 0,
+      "count": 0
+    },
+    {
+      "id": 27,
+      "name": "Обработка отверстий",
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+      "parent": 0,
+      "count": 269
+    },
+    {
+      "id": 28,
+      "name": "Расточные системы",
+      "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 29,
+      "name": "Оснастка для станков",
+      "slug": "%d0%be%d1%81%d0%bd%d0%b0%d1%81%d1%82%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2",
+      "parent": 0,
+      "count": 531
+    },
+    {
+      "id": 30,
+      "name": "Специальный инструмент",
+      "slug": "%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82",
+      "parent": 0,
+      "count": 3
+    },
+    {
+      "id": 31,
+      "name": "Запчасти",
+      "slug": "%d0%b7%d0%b0%d0%bf%d1%87%d0%b0%d1%81%d1%82%d0%b8",
+      "parent": 44,
+      "count": 0
+    },
+    {
+      "id": 32,
+      "name": "Пластины",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d0%b8-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be",
+      "parent": 36,
+      "count": 0
+    },
+    {
+      "id": 35,
+      "name": "Пластины",
+      "slug": "plasti%d0%bd%d1%8b-korpusa-sverl",
+      "parent": 44,
+      "count": 10
+    },
+    {
+      "id": 36,
+      "name": "Наружные канавки",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5",
+      "parent": 254,
+      "count": 0
+    },
+    {
+      "id": 37,
+      "name": "CBN и PCD пластины",
+      "slug": "cbn-%d0%b8-pcd-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+      "parent": 251,
+      "count": 0
+    },
+    {
+      "id": 38,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+      "parent": 252,
+      "count": 0
+    },
+    {
+      "id": 39,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f",
+      "parent": 291,
+      "count": 0
+    },
+    {
+      "id": 40,
+      "name": "Внутренние канавки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%bd%d1%8b%d0%b5-%d0%b8-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d1%87%d0%bd%d1%8b%d0%b5",
+      "parent": 254,
+      "count": 0
+    },
+    {
+      "id": 44,
+      "name": "Корпуса сверл со сменными пластинами",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd",
+      "parent": 27,
+      "count": 212
+    },
+    {
+      "id": 45,
+      "name": "Корпуса сверл со сменными головками",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8",
+      "parent": 27,
+      "count": 39
+    },
+    {
+      "id": 50,
+      "name": "Сверла монолитные твердосплавные",
+      "slug": "%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 51,
+      "name": "Центровки",
+      "slug": "%d1%86%d0%b5%d0%bd%d1%82%d1%80%d0%be%d0%b2%d0%ba%d0%b8",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 52,
+      "name": "Расточные системы для черновой обработки",
+      "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b5%d1%80%d0%bd%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+      "parent": 28,
+      "count": 0
+    },
+    {
+      "id": 53,
+      "name": "Расточные системы для чистовой обработки",
+      "slug": "%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%87%d0%b8%d1%81%d1%82%d0%be%d0%b2%d0%be%d0%b9-%d0%be%d0%b1%d1%80%d0%b0%d0%b1",
+      "parent": 28,
+      "count": 0
+    },
+    {
+      "id": 54,
+      "name": "Корпуса фрез",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8",
+      "parent": 266,
+      "count": 0
+    },
+    {
+      "id": 66,
+      "name": "Фрезерные патроны",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b",
+      "parent": 29,
+      "count": 531
+    },
+    {
+      "id": 67,
+      "name": "Фрезерные патроны BT/BBT",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt",
+      "parent": 66,
+      "count": 332
+    },
+    {
+      "id": 68,
+      "name": "BT-PHC (гидропластовый патрон) конус MAS 403",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-phc",
+      "parent": 67,
+      "count": 47
+    },
+    {
+      "id": 69,
+      "name": "BT-HCS (гидравлический фрезерный патрон) конус MAS 403",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-bt-hcs",
+      "parent": 67,
+      "count": 20
+    },
+    {
+      "id": 70,
+      "name": "BT-SF 4.5° (гидропластовый патрон) конус MAS 403",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf",
+      "parent": 67,
+      "count": 42
+    },
+    {
+      "id": 71,
+      "name": "BT-SF 3° (гидропластовый патрон) конус MAS 403",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+      "parent": 67,
+      "count": 30
+    },
+    {
+      "id": 72,
+      "name": "BT-ER (цанговый патрон) MAS 403",
+      "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-er",
+      "parent": 67,
+      "count": 30
+    },
+    {
+      "id": 73,
+      "name": "BT-GER (высокоскоростной цанговый патрон) MAS 403",
+      "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-ger",
+      "parent": 67,
+      "count": 15
+    },
+    {
+      "id": 74,
+      "name": "BT-GSK (цанговый патрон)",
+      "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-gsk",
+      "parent": 67,
+      "count": 12
+    },
+    {
+      "id": 75,
+      "name": "BT-SDC (цанговый патрон) конус MAS 403",
+      "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sdc",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 76,
+      "name": "BT-MC (силовой цанговый патрон) конус MAS 403",
+      "slug": "%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-mc",
+      "parent": 67,
+      "count": 8
+    },
+    {
+      "id": 77,
+      "name": "BT-FMB (патрон для торцевых фрез) MAS 403",
+      "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-bt-fmb",
+      "parent": 67,
+      "count": 21
+    },
+    {
+      "id": 79,
+      "name": "Фрезерные патроны HSK-A",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk",
+      "parent": 66,
+      "count": 161
+    },
+    {
+      "id": 80,
+      "name": "HSK-A PHC",
+      "slug": "hsk-a-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 81,
+      "name": "HSK-A HY SLIM",
+      "slug": "hsk-a-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%82%d0%be%d0%bd%d0%ba%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 82,
+      "name": "HSK-A SF 4.5°",
+      "slug": "hsk-a-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 63
+    },
+    {
+      "id": 83,
+      "name": "HSK-A SF 3°",
+      "slug": "hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 22
+    },
+    {
+      "id": 84,
+      "name": "HSK-A ER",
+      "slug": "hsk-a-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 12
+    },
+    {
+      "id": 85,
+      "name": "HSK-A ER-M",
+      "slug": "hsk-a-er-m-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bc%d0%b0%d0%bb%d0%be%d0%b3%d0%be-%d1%82%d0%b8%d0%bf%d0%b0",
+      "parent": 79,
+      "count": 9
+    },
+    {
+      "id": 86,
+      "name": "HSK-A GER",
+      "slug": "hsk-a-ger-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 87,
+      "name": "HSK-A GSK",
+      "slug": "hsk-a-gsk-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 88,
+      "name": "HSK-A SDC",
+      "slug": "hsk-a-sdc-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 89,
+      "name": "HSK-A OZ",
+      "slug": "hsk-a-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 90,
+      "name": "HSK-A MC",
+      "slug": "hsk-a-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 6
+    },
+    {
+      "id": 91,
+      "name": "HSK-A FMB",
+      "slug": "hsk-a-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 79,
+      "count": 4
+    },
+    {
+      "id": 92,
+      "name": "HSK-A FMA",
+      "slug": "hsk-a-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d1%8b%d0%bc-%d0%b2%d0%b8",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 93,
+      "name": "HSK-A SEMC",
+      "slug": "hsk-a-semc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be",
+      "parent": 79,
+      "count": 2
+    },
+    {
+      "id": 94,
+      "name": "HSK-A SLA",
+      "slug": "hsk-a-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+      "parent": 79,
+      "count": 6
+    },
+    {
+      "id": 95,
+      "name": "HSK-A APU",
+      "slug": "hsk-a-apu-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9",
+      "parent": 79,
+      "count": 5
+    },
+    {
+      "id": 96,
+      "name": "HSK-A CPU",
+      "slug": "hsk-a-cpu-%d0%bf%d1%80%d0%b5%d1%81%d0%b8%d0%ba%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 4
+    },
+    {
+      "id": 97,
+      "name": "HSK-A MTA",
+      "slug": "hsk-a-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%be%d0%bf%d0%b0%d1%82%d0%ba%d0%be%d0%b9",
+      "parent": 79,
+      "count": 5
+    },
+    {
+      "id": 98,
+      "name": "HSK-A MTB",
+      "slug": "hsk-a-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b9",
+      "parent": 79,
+      "count": 1
+    },
+    {
+      "id": 99,
+      "name": "HSK-A TC",
+      "slug": "hsk-a-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 2
+    },
+    {
+      "id": 100,
+      "name": "HSK-A TER",
+      "slug": "hsk-a-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86%d0%b8",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 101,
+      "name": "HSK-A VER",
+      "slug": "hsk-a-ver-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 102,
+      "name": "HSK-A BOM",
+      "slug": "hsk-a-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%be%d0%ba",
+      "parent": 79,
+      "count": 3
+    },
+    {
+      "id": 103,
+      "name": "HSK-A M",
+      "slug": "hsk-a-m-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b5%d0%b6%d1%83%d1%89%d0%b5%d0%b3%d0%be-%d0%b8%d0%bd",
+      "parent": 79,
+      "count": 5
+    },
+    {
+      "id": 104,
+      "name": "HSK-A ATC",
+      "slug": "hsk-a-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b8-%d0%b8-%d0%ba%d0%b0%d0%bb%d0%b8%d0%b1%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 105,
+      "name": "HSK-A TEST BAR",
+      "slug": "hsk-a-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 106,
+      "name": "HSK-A D",
+      "slug": "hsk-a-d-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b7%d0%b0%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 107,
+      "name": "HSK-A SLK",
+      "slug": "%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 79,
+      "count": 6
+    },
+    {
+      "id": 108,
+      "name": "BT-ERM (цанговый патрон) конус MAS 403",
+      "slug": "bt-em%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 67,
+      "count": 3
+    },
+    {
+      "id": 112,
+      "name": "BT-FMA (патрон для насадных фрез) конус MAS 403",
+      "slug": "bt-fma-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 67,
+      "count": 14
+    },
+    {
+      "id": 113,
+      "name": "BT-FMC",
+      "slug": "bt-fmc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 67,
+      "count": 2
+    },
+    {
+      "id": 114,
+      "name": "BT-APU (сверлильный быстрозажимной патрон) конус MAS 403",
+      "slug": "bt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b1%d1%8b%d1%81%d1%82%d1%80%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be",
+      "parent": 67,
+      "count": 7
+    },
+    {
+      "id": 115,
+      "name": "BT-CPU (прецизионный сверлильный патрон) конус MAS 403",
+      "slug": "bt-cpu-%d0%bf%d1%80%d0%b5%d1%86%d0%b8%d0%b7%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 67,
+      "count": 4
+    },
+    {
+      "id": 116,
+      "name": "BT-TC",
+      "slug": "bt-tc-%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d1%81%d0%b8%d0%bd%d1%85%d1%80%d0%be%d0%bd%d0%b8%d0%b7%d0%b8%d1%80%d0%be%d0%b2",
+      "parent": 67,
+      "count": 3
+    },
+    {
+      "id": 117,
+      "name": "BT-GT (компенсационный резьбонарезной патрон) конус MAS 403",
+      "slug": "bt-gt-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%ba%d0%be%d0%bc%d0%bf%d0%b5%d0%bd%d1%81%d0%b0%d1%86",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 118,
+      "name": "BT-TER",
+      "slug": "bt-ter-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 119,
+      "name": "BT-VER (резьбонарезной патрон с осевой компенсацией)",
+      "slug": "bt-ver-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc%d0%bf",
+      "parent": 67,
+      "count": 8
+    },
+    {
+      "id": 120,
+      "name": "BT-M",
+      "slug": "bt-m-screwed-holder-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%b2",
+      "parent": 67,
+      "count": 3
+    },
+    {
+      "id": 121,
+      "name": "BT-BOM (оправка с винтовым держателем концевой фрезы) конус MAS 403",
+      "slug": "bt-bom-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%b2%d0%b8%d0%bd%d1%82%d0%be%d0%b2%d1%8b%d0%bc-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d0%b5%d0%bc-%d0%ba%d0%be%d0%bd%d1%86%d0%b5",
+      "parent": 67,
+      "count": 3
+    },
+    {
+      "id": 122,
+      "name": "BT-ATC (калибровочный патрон) конус MAS 403",
+      "slug": "bt-atc-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d0%b8-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d1%81%d0%be",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 123,
+      "name": "BT-OZ (цанговый патрон) конус MAS 403",
+      "slug": "bt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 124,
+      "name": "BT-SEMC (патрон комбинированный для торцевых фрез) конус MAS 403",
+      "slug": "bt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 125,
+      "name": "BT-SLA (патрон Weldon) конус MAS 403",
+      "slug": "bt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+      "parent": 67,
+      "count": 9
+    },
+    {
+      "id": 126,
+      "name": "BT-MTA (сверлильный патрон с конусом Морзе и лапкой) конус MAS 403",
+      "slug": "bt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d1%81%d0%b2%d1%91%d1%80%d0%bb-%d1%81-%d1%85%d0%b2%d0%be%d1%81%d1%82%d0%be%d0%b2%d0%b8",
+      "parent": 67,
+      "count": 10
+    },
+    {
+      "id": 127,
+      "name": "BT-MTB",
+      "slug": "bt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%84%d0%b8%d0%ba%d1%81%d0%b0%d1%86%d0%b8%d0%b8-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7-%d1%81-%d1%85",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 128,
+      "name": "BT-TEST BAR (тестовая оплавка)",
+      "slug": "bt-test-bar-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d0%ba%d0%b8-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b1%d0%b8",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 129,
+      "name": "BT-BASIC (базовый инструмент) конус MAS 403",
+      "slug": "bt-basic-tool-holder-%d0%b1%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 130,
+      "name": "BT-SCA (патрон для крепления дисковых фрез) конус MAS 403",
+      "slug": "bt-sca-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%ba%d1%80%d0%b5%d0%bf%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%b8%d1%81%d0%ba%d0%be%d0%b2%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 67,
+      "count": 8
+    },
+    {
+      "id": 131,
+      "name": "BT-SLK (термоусадочный патрон) конус MAS 403",
+      "slug": "bt-slk-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d1%83%d1%81%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 67,
+      "count": 12
+    },
+    {
+      "id": 132,
+      "name": "BT-LBK (патрон для крепления расточного инструмента) конус MAS 403",
+      "slug": "bt-lbk-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d0%be%d0%b9-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b8",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 133,
+      "name": "LBK (удлинитель постоянного диаметра)",
+      "slug": "lbk-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c-%d0%bf%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%bd%d0%be%d0%b3%d0%be-%d0%b4%d0%b8%d0%b0%d0%bc%d0%b5%d1%82%d1%80%d0%b0",
+      "parent": 132,
+      "count": 0
+    },
+    {
+      "id": 134,
+      "name": "LBK (редуцирующий удлинитель)",
+      "slug": "lbk-%d1%80%d0%b5%d0%b4%d1%83%d1%86%d0%b8%d1%80%d1%83%d1%8e%d1%89%d0%b8%d0%b9-%d1%83%d0%b4%d0%bb%d0%b8%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c",
+      "parent": 132,
+      "count": 0
+    },
+    {
+      "id": 135,
+      "name": "Фрезерные патроны SK",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-sk",
+      "parent": 66,
+      "count": 10
+    },
+    {
+      "id": 136,
+      "name": "SK-PHC",
+      "slug": "sk-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 137,
+      "name": "SK-HCS",
+      "slug": "sk-hcs-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 138,
+      "name": "SK-HY",
+      "slug": "sk-hydraulic-chuck-%d0%b3%d0%b8%d0%b4%d1%80%d0%b0%d0%b2%d0%bb%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d1%80%d0%b5%d0%b4%d0%bd%d0%b0%d0%b7%d0%bd%d0%b0",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 139,
+      "name": "SK-SF",
+      "slug": "sk-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 140,
+      "name": "SK-SF 3°",
+      "slug": "sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 141,
+      "name": "SK-ER",
+      "slug": "sk-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 10
+    },
+    {
+      "id": 142,
+      "name": "SK-GER",
+      "slug": "sk-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 143,
+      "name": "SK-GSK",
+      "slug": "sk-sk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 144,
+      "name": "SK-SDC",
+      "slug": "sk-sdc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 145,
+      "name": "SK-MC",
+      "slug": "sk-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 146,
+      "name": "Фрезерные патроны ISO",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso",
+      "parent": 66,
+      "count": 32
+    },
+    {
+      "id": 147,
+      "name": "ISO-GER",
+      "slug": "iso-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 146,
+      "count": 0
+    },
+    {
+      "id": 148,
+      "name": "ISO-GSK",
+      "slug": "iso-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 146,
+      "count": 0
+    },
+    {
+      "id": 149,
+      "name": "ISO-FMB",
+      "slug": "iso-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 146,
+      "count": 0
+    },
+    {
+      "id": 150,
+      "name": "ISO-APU",
+      "slug": "iso-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 146,
+      "count": 0
+    },
+    {
+      "id": 151,
+      "name": "VDI (Verein Deutscher Ingenieure) — стандарт инструментальных блоков для станков с ЧПУ",
+      "slug": "vdi-verein-deutscher-ingenieure-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b1",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 152,
+      "name": "B1 (радиальный держатель инструмента)",
+      "slug": "b1-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+      "parent": 151,
+      "count": 0
+    },
+    {
+      "id": 153,
+      "name": "B2 (радиальный держатель инструмента)",
+      "slug": "b2-%d1%80%d0%b0%d0%b4%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d1%82%d0%b5%d0%bb%d1%8c-%d0%b8%d0%bd%d1%81%d1%82%d1%80%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%b0",
+      "parent": 151,
+      "count": 0
+    },
+    {
+      "id": 154,
+      "name": "Фрезерные патроны NT по DIN (2080)",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-nt",
+      "parent": 66,
+      "count": 0
+    },
+    {
+      "id": 155,
+      "name": "NT-ER",
+      "slug": "nt-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 156,
+      "name": "NT-OZ",
+      "slug": "nt-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 157,
+      "name": "NT-FMB",
+      "slug": "nt-fmb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 158,
+      "name": "NT-SLA",
+      "slug": "nt-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 159,
+      "name": "NT-SEMC",
+      "slug": "nt-semc-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 160,
+      "name": "NT-MC",
+      "slug": "nt-mc-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 161,
+      "name": "NT-MTA",
+      "slug": "nt-mta-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5-%d1%81-%d0%bb%d0%b0%d0%bf%d0%ba%d0%be%d0%b9",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 162,
+      "name": "NT-MTB",
+      "slug": "nt-mtb-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%82%d0%b2%d0%b5%d1%80%d1%81%d1%82%d0%b8%d0%b5%d0%bc-%d0%bf%d0%be%d0%b4-%d0%ba%d0%be%d0%bd%d1%83%d1%81-%d0%bc%d0%be%d1%80%d0%b7%d0%b5",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 163,
+      "name": "NT-APU",
+      "slug": "nt-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 164,
+      "name": "NT-TC",
+      "slug": "nt-tc-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1%d0%be%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-%d1%81-%d0%be%d1%81%d0%b5%d0%b2%d0%be%d0%b9-%d0%ba%d0%be%d0%bc",
+      "parent": 154,
+      "count": 0
+    },
+    {
+      "id": 165,
+      "name": "ISO-ER",
+      "slug": "iso-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 146,
+      "count": 3
+    },
+    {
+      "id": 173,
+      "name": "Фрезерные патроны CAT",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-cat",
+      "parent": 66,
+      "count": 0
+    },
+    {
+      "id": 174,
+      "name": "CAT-HY",
+      "slug": "cat-hc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b0%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 175,
+      "name": "CAT-SF",
+      "slug": "cat-sf-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 176,
+      "name": "CAT-ER",
+      "slug": "cat-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 177,
+      "name": "CAT-MC",
+      "slug": "cat-mc-%d1%83%d1%81%d0%b8%d0%bb%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 178,
+      "name": "CAT-OZ",
+      "slug": "cat-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 179,
+      "name": "CAT-GSK",
+      "slug": "cat-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 180,
+      "name": "CAT-SLA",
+      "slug": "cat-sla-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-weldon",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 181,
+      "name": "CAT-JT",
+      "slug": "cat-jt-%d0%b0%d0%b4%d0%b0%d0%bf%d1%82%d0%b5%d1%80-%d0%bf%d0%be%d0%b4-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 182,
+      "name": "CAT-APU",
+      "slug": "cat-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 183,
+      "name": "CAT-M",
+      "slug": "cat-m-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%b7%d0%b0%d0%ba%d1%80%d1%83%d1%87%d0%b8%d0%b2%d0%b0%d1%8e%d1%89%d0%b8%d1%85%d1%81%d1%8f-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 184,
+      "name": "CAT-BOM",
+      "slug": "cat-bom-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%ba%d0%be%d0%bd%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d1%84",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 185,
+      "name": "CAT-TEST BAR",
+      "slug": "cat-test-bar-%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d0%b0%d1%8f-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 186,
+      "name": "Фрезерные патроны HSK-F",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-f-%d0%bf%d0%be-din-69893-f",
+      "parent": 66,
+      "count": 0
+    },
+    {
+      "id": 187,
+      "name": "HSK-F PHC",
+      "slug": "hsk-f-phc-%d0%b3%d0%b8%d0%b4%d1%80%d0%be%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 188,
+      "name": "HSK-F SF 4.5°",
+      "slug": "hsk-f-sf-4-5-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 189,
+      "name": "HSK-F SF 3°",
+      "slug": "hsk-f-sfs-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 190,
+      "name": "HSK-F ER",
+      "slug": "hsk-f-er-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 191,
+      "name": "HSK-F GER",
+      "slug": "hsk-f-ger-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 192,
+      "name": "HSK-F GSK",
+      "slug": "hsk-f-gsk-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%81%d0%ba%d0%be%d1%80%d0%be%d1%81%d1%82%d0%bd%d0%be%d0%b9-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 193,
+      "name": "HSK-F MC",
+      "slug": "hsk-f-mc-%d0%b2%d1%8b%d1%81%d0%be%d0%ba%d0%be%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%81%d0%b8%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 194,
+      "name": "HSK-F FMB",
+      "slug": "hsk-f-fmb-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b0-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%81%d0%b0%d0%b4%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 195,
+      "name": "HSK-F OZ",
+      "slug": "hsk-f-oz-%d1%86%d0%b0%d0%bd%d0%b3%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 196,
+      "name": "HSK-F APU",
+      "slug": "hsk-f-apu-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 186,
+      "count": 0
+    },
+    {
+      "id": 197,
+      "name": "HSK-T",
+      "slug": "%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b5-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-hsk-t",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 243,
+      "name": "2DSP",
+      "slug": "2d",
+      "parent": 690,
+      "count": 8
+    },
+    {
+      "id": 244,
+      "name": "3D",
+      "slug": "3d",
+      "parent": 44,
+      "count": 15
+    },
+    {
+      "id": 245,
+      "name": "4D",
+      "slug": "4d",
+      "parent": 44,
+      "count": 6
+    },
+    {
+      "id": 246,
+      "name": "5D",
+      "slug": "5d",
+      "parent": 44,
+      "count": 5
+    },
+    {
+      "id": 247,
+      "name": "6D",
+      "slug": "6d",
+      "parent": 44,
+      "count": 4
+    },
+    {
+      "id": 249,
+      "name": "Корпуса сверл под пластины Korloy",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d0%b0%d0%bc%d0%b8-kor",
+      "parent": 488,
+      "count": 28
+    },
+    {
+      "id": 251,
+      "name": "ISO Точение",
+      "slug": "iso-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+      "parent": 16,
+      "count": 0
+    },
+    {
+      "id": 252,
+      "name": "Наружное точение",
+      "slug": "%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+      "parent": 251,
+      "count": 0
+    },
+    {
+      "id": 253,
+      "name": "Пластины",
+      "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be",
+      "parent": 252,
+      "count": 0
+    },
+    {
+      "id": 254,
+      "name": "Обработка канавок",
+      "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+      "parent": 16,
+      "count": 0
+    },
+    {
+      "id": 255,
+      "name": "Нарезание резьб",
+      "slug": "%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+      "parent": 16,
+      "count": 0
+    },
+    {
+      "id": 259,
+      "name": "Корпуса сверл с картриджами",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81-%d0%ba%d0%b0%d1%80%d1%82%d1%80%d0%b8%d0%b4%d0%b6%d0%b0%d0%bc%d0%b8",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 260,
+      "name": "Сверла ГОСТ",
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b3%d0%be%d1%81%d1%82",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 261,
+      "name": "Развертки",
+      "slug": "%d1%80%d0%b0%d0%b7%d0%b2%d0%b5%d1%80%d1%82%d0%ba%d0%b8",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 262,
+      "name": "Ружейные сверла",
+      "slug": "%d1%80%d1%83%d0%b6%d0%b5%d0%b9%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 263,
+      "name": "Пушечные сверла",
+      "slug": "%d0%bf%d1%83%d1%88%d0%b5%d1%87%d0%bd%d1%8b%d0%b5-%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0",
+      "parent": 27,
+      "count": 0
+    },
+    {
+      "id": 266,
+      "name": "Обработка плоскостей",
+      "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d0%bf%d0%bb%d0%be%d1%81%d0%ba%d0%be%d1%81%d1%82%d0%b5%d0%b9",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 267,
+      "name": "Обработка уступов",
+      "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%83%d1%81%d1%82%d1%83%d0%bf%d0%be%d0%b2",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 268,
+      "name": "Профильная обработка",
+      "slug": "%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb%d1%8c%d0%bd%d0%b0%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 269,
+      "name": "Обработка фасок",
+      "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 270,
+      "name": "Обработка резьб",
+      "slug": "%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 271,
+      "name": "Червячно-модульные фрезы",
+      "slug": "%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 272,
+      "name": "Нарезание зуба",
+      "slug": "%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b7%d1%83%d0%b1%d0%b0",
+      "parent": 26,
+      "count": 0
+    },
+    {
+      "id": 277,
+      "name": "Токарные оправки",
+      "slug": "%d1%82%d0%be%d0%ba%d0%b0%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 278,
+      "name": "Фрезерные оправки",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 279,
+      "name": "Антивибрационные оправки",
+      "slug": "%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 280,
+      "name": "Прижимы для фрезерных станков",
+      "slug": "%d0%bf%d1%80%d0%b8%d0%b6%d0%b8%d0%bc%d1%8b-%d0%b4%d0%bb%d1%8f-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d1%85-%d1%81%d1%82%d0%b0%d0%bd%d0%ba%d0%be%d0%b2",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 281,
+      "name": "Тиски",
+      "slug": "%d1%82%d0%b8%d1%81%d0%ba%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 282,
+      "name": "Цанги",
+      "slug": "%d1%86%d0%b0%d0%bd%d0%b3%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 283,
+      "name": "Ключи",
+      "slug": "%d0%ba%d0%bb%d1%8e%d1%87%d0%b8",
+      "parent": 29,
+      "count": 0
+    },
+    {
+      "id": 284,
+      "name": "Фрезерные патроны HSK-E",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-hsk-e",
+      "parent": 66,
+      "count": 0
+    },
+    {
+      "id": 285,
+      "name": "Фрезы монолитные",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d1%8b-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 286,
+      "name": "Сверла монолитные",
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 287,
+      "name": "Фрезерные оправки",
+      "slug": "special-frezernye-opravki",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 288,
+      "name": "Токарные оправки",
+      "slug": "special-tokarnye-opravki",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 289,
+      "name": "Резьбовые пластины",
+      "slug": "special-rezbovye-plastiny",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 290,
+      "name": "Корпуса сверл",
+      "slug": "special-korpusa-sverl",
+      "parent": 30,
+      "count": 0
+    },
+    {
+      "id": 291,
+      "name": "Внутреннее точение",
+      "slug": "%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b5-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d0%b5",
+      "parent": 251,
+      "count": 0
+    },
+    {
+      "id": 292,
+      "name": "Пластины",
+      "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+      "parent": 291,
+      "count": 0
+    },
+    {
+      "id": 293,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d1%80%d1%83%d0%b6%d0%bd%d0%be%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2",
+      "parent": 36,
+      "count": 0
+    },
+    {
+      "id": 294,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d0%b4%d0%bb%d1%8f-%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d0%b5%d0%b3%d0%be-%d1%82%d0%be%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%ba%d0%b0%d0%bd",
+      "parent": 40,
+      "count": 0
+    },
+    {
+      "id": 298,
+      "name": "Торцевые канавки",
+      "slug": "%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 254,
+      "count": 0
+    },
+    {
+      "id": 299,
+      "name": "Пластины",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b",
+      "parent": 40,
+      "count": 0
+    },
+    {
+      "id": 300,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 298,
+      "count": 0
+    },
+    {
+      "id": 301,
+      "name": "Пластины",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d0%b5-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 298,
+      "count": 0
+    },
+    {
+      "id": 304,
+      "name": "2D",
+      "slug": "head-body-2d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 305,
+      "name": "3D",
+      "slug": "head-body-3d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 306,
+      "name": "5D",
+      "slug": "head-body-5d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 307,
+      "name": "8D",
+      "slug": "head-body-8d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 308,
+      "name": "10D",
+      "slug": "head-body-10d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 309,
+      "name": "12D",
+      "slug": "head-body-12d",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 310,
+      "name": "Пластины",
+      "slug": "head-body-plastiny",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 311,
+      "name": "Запчасти",
+      "slug": "head-body-zapchasti",
+      "parent": 45,
+      "count": 0
+    },
+    {
+      "id": 312,
+      "name": "3D",
+      "slug": "cartridge-body-3d",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 313,
+      "name": "5D",
+      "slug": "cartridge-body-5d",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 314,
+      "name": "8D",
+      "slug": "cartridge-body-8d",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 315,
+      "name": "10D",
+      "slug": "cartridge-body-10d",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 316,
+      "name": "12D",
+      "slug": "cartridge-body-12d",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 317,
+      "name": "Пластины",
+      "slug": "cartridge-body-plastiny",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 318,
+      "name": "Запчасти",
+      "slug": "cartridge-body-zapchasti",
+      "parent": 259,
+      "count": 0
+    },
+    {
+      "id": 319,
+      "name": "Сверла без СОЖ",
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d0%b1%d0%b5%d0%b7-%d1%81%d0%be%d0%b6",
+      "parent": 50,
+      "count": 0
+    },
+    {
+      "id": 320,
+      "name": "Сверла с СОЖ",
+      "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0-%d1%81-%d1%81%d0%be%d0%b6",
+      "parent": 50,
+      "count": 0
+    },
+    {
+      "id": 321,
+      "name": "2D",
+      "slug": "dry-drills-2d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 322,
+      "name": "3D",
+      "slug": "dry-drills-3d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 323,
+      "name": "5D",
+      "slug": "dry-drills-5d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 324,
+      "name": "8D",
+      "slug": "dry-drills-8d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 325,
+      "name": "10D",
+      "slug": "dry-drills-10d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 326,
+      "name": "12D",
+      "slug": "dry-drills-12d",
+      "parent": 319,
+      "count": 0
+    },
+    {
+      "id": 327,
+      "name": "2D",
+      "slug": "coolant-drills-2d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 328,
+      "name": "3D",
+      "slug": "coolant-drills-3d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 329,
+      "name": "5D",
+      "slug": "coolant-drills-5d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 330,
+      "name": "8D",
+      "slug": "coolant-drills-8d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 331,
+      "name": "10D",
+      "slug": "coolant-drills-10d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 332,
+      "name": "12D",
+      "slug": "coolant-drills-12d",
+      "parent": 320,
+      "count": 0
+    },
+    {
+      "id": 333,
+      "name": "Пластины",
+      "slug": "gundrill-plastiny",
+      "parent": 262,
+      "count": 0
+    },
+    {
+      "id": 334,
+      "name": "Запчасти",
+      "slug": "gundrill-zapchasti",
+      "parent": 262,
+      "count": 0
+    },
+    {
+      "id": 335,
+      "name": "Пластины",
+      "slug": "deepdrill-plastiny",
+      "parent": 263,
+      "count": 0
+    },
+    {
+      "id": 336,
+      "name": "Запчасти",
+      "slug": "deepdrill-zapchasti",
+      "parent": 263,
+      "count": 0
+    },
+    {
+      "id": 337,
+      "name": "Пластины",
+      "slug": "boring-plastiny",
+      "parent": 28,
+      "count": 0
+    },
+    {
+      "id": 338,
+      "name": "Запчасти",
+      "slug": "boring-zapchasti",
+      "parent": 28,
+      "count": 0
+    },
+    {
+      "id": 339,
+      "name": "Монолитные фрезы",
+      "slug": "milling-planes-monolitnye-frezy",
+      "parent": 266,
+      "count": 0
+    },
+    {
+      "id": 340,
+      "name": "Пластины",
+      "slug": "milling-planes-plastiny",
+      "parent": 266,
+      "count": 0
+    },
+    {
+      "id": 341,
+      "name": "Запчасти",
+      "slug": "milling-planes-zapchasti",
+      "parent": 266,
+      "count": 0
+    },
+    {
+      "id": 342,
+      "name": "Оправки для фрез",
+      "slug": "milling-planes-opravki-dlya-frez",
+      "parent": 266,
+      "count": 0
+    },
+    {
+      "id": 343,
+      "name": "Монолитные фрезы",
+      "slug": "milling-obrabotka-ustupov-monolitnye-frezy",
+      "parent": 267,
+      "count": 0
+    },
+    {
+      "id": 344,
+      "name": "Корпуса фрез",
+      "slug": "milling-obrabotka-ustupov-korpusa-frez",
+      "parent": 267,
+      "count": 0
+    },
+    {
+      "id": 345,
+      "name": "Пластины",
+      "slug": "milling-obrabotka-ustupov-plastiny",
+      "parent": 267,
+      "count": 0
+    },
+    {
+      "id": 346,
+      "name": "Запчасти",
+      "slug": "milling-obrabotka-ustupov-zapchasti",
+      "parent": 267,
+      "count": 0
+    },
+    {
+      "id": 347,
+      "name": "Оправки для фрез",
+      "slug": "milling-obrabotka-ustupov-opravki-dlya-frez",
+      "parent": 267,
+      "count": 0
+    },
+    {
+      "id": 348,
+      "name": "Монолитные фрезы",
+      "slug": "milling-profilnaya-obrabotka-monolitnye-frezy",
+      "parent": 268,
+      "count": 0
+    },
+    {
+      "id": 349,
+      "name": "Корпуса фрез",
+      "slug": "milling-profilnaya-obrabotka-korpusa-frez",
+      "parent": 268,
+      "count": 0
+    },
+    {
+      "id": 350,
+      "name": "Пластины",
+      "slug": "milling-profilnaya-obrabotka-plastiny",
+      "parent": 268,
+      "count": 0
+    },
+    {
+      "id": 351,
+      "name": "Запчасти",
+      "slug": "milling-profilnaya-obrabotka-zapchasti",
+      "parent": 268,
+      "count": 0
+    },
+    {
+      "id": 352,
+      "name": "Оправки для фрез",
+      "slug": "milling-profilnaya-obrabotka-opravki-dlya-frez",
+      "parent": 268,
+      "count": 0
+    },
+    {
+      "id": 353,
+      "name": "Монолитные фрезы",
+      "slug": "milling-chamfers-monolitnye-frezy",
+      "parent": 269,
+      "count": 0
+    },
+    {
+      "id": 354,
+      "name": "Корпуса фрез",
+      "slug": "milling-chamfers-korpusa-frez",
+      "parent": 269,
+      "count": 0
+    },
+    {
+      "id": 355,
+      "name": "Пластины",
+      "slug": "milling-chamfers-plastiny",
+      "parent": 269,
+      "count": 0
+    },
+    {
+      "id": 356,
+      "name": "Запчасти",
+      "slug": "milling-chamfers-zapchasti",
+      "parent": 269,
+      "count": 0
+    },
+    {
+      "id": 357,
+      "name": "Внутренняя обработка",
+      "slug": "%d0%b2%d0%bd%d1%83%d1%82%d1%80%d0%b5%d0%bd%d0%bd%d1%8f%d1%8f-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0",
+      "parent": 270,
+      "count": 0
+    },
+    {
+      "id": 358,
+      "name": "Пластины",
+      "slug": "milling-thread-inner-plastiny",
+      "parent": 357,
+      "count": 0
+    },
+    {
+      "id": 359,
+      "name": "Корпуса",
+      "slug": "milling-thread-inner-korpusa",
+      "parent": 357,
+      "count": 0
+    },
+    {
+      "id": 360,
+      "name": "Запчасти",
+      "slug": "milling-thread-inner-zapchasti",
+      "parent": 357,
+      "count": 0
+    },
+    {
+      "id": 361,
+      "name": "Корпуса червячно-модульных фрез",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d1%84%d1%80%d0%b5%d0%b7",
+      "parent": 271,
+      "count": 0
+    },
+    {
+      "id": 362,
+      "name": "Пластины",
+      "slug": "worm-bodies-plastiny",
+      "parent": 361,
+      "count": 0
+    },
+    {
+      "id": 363,
+      "name": "Запчасти",
+      "slug": "worm-bodies-zapchasti",
+      "parent": 361,
+      "count": 0
+    },
+    {
+      "id": 364,
+      "name": "Монолитные червячно-модульные фрезы",
+      "slug": "%d0%bc%d0%be%d0%bd%d0%be%d0%bb%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%87%d0%b5%d1%80%d0%b2%d1%8f%d1%87%d0%bd%d0%be-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d1%84%d1%80%d0%b5%d0%b7%d1%8b",
+      "parent": 271,
+      "count": 0
+    },
+    {
+      "id": 365,
+      "name": "Долбяки",
+      "slug": "%d0%b4%d0%be%d0%bb%d0%b1%d1%8f%d0%ba%d0%b8",
+      "parent": 271,
+      "count": 0
+    },
+    {
+      "id": 366,
+      "name": "Пластины",
+      "slug": "worm-dolbyaki-plastiny",
+      "parent": 365,
+      "count": 0
+    },
+    {
+      "id": 367,
+      "name": "Запчасти",
+      "slug": "worm-dolbyaki-zapchasti",
+      "parent": 365,
+      "count": 0
+    },
+    {
+      "id": 368,
+      "name": "Обработка отверстий средних и малых размеров",
+      "slug": "tochenie-srednie-i-malye-razmery",
+      "parent": 16,
+      "count": 0
+    },
+    {
+      "id": 369,
+      "name": "Расточка мини резцами",
+      "slug": "tochenie-%d1%80%d0%b0%d1%81%d1%82%d0%be%d1%87%d0%ba%d0%b0-%d0%bc%d0%b8%d0%bd%d0%b8-%d1%80%d0%b5%d0%b7%d1%86%d0%b0%d0%bc%d0%b8",
+      "parent": 368,
+      "count": 0
+    },
+    {
+      "id": 370,
+      "name": "Резцы",
+      "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b",
+      "parent": 369,
+      "count": 0
+    },
+    {
+      "id": 371,
+      "name": "Оправки",
+      "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 369,
+      "count": 0
+    },
+    {
+      "id": 372,
+      "name": "Обработка торцевых канавок",
+      "slug": "tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+      "parent": 368,
+      "count": 0
+    },
+    {
+      "id": 373,
+      "name": "Резцы",
+      "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+      "parent": 372,
+      "count": 0
+    },
+    {
+      "id": 374,
+      "name": "Оправки",
+      "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%82%d0%be%d1%80%d1%86%d0%b5%d0%b2%d1%8b%d1%85-%d0%ba%d0%b0%d0%bd%d0%b0%d0%b2%d0%be%d0%ba",
+      "parent": 372,
+      "count": 0
+    },
+    {
+      "id": 375,
+      "name": "Подготовка к отрезке",
+      "slug": "tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+      "parent": 368,
+      "count": 0
+    },
+    {
+      "id": 376,
+      "name": "Резцы",
+      "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+      "parent": 375,
+      "count": 0
+    },
+    {
+      "id": 377,
+      "name": "Оправки",
+      "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%ba%d0%b0-%d0%ba-%d0%be%d1%82%d1%80%d0%b5%d0%b7%d0%ba%d0%b5",
+      "parent": 375,
+      "count": 0
+    },
+    {
+      "id": 378,
+      "name": "Нарезание резьб",
+      "slug": "tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+      "parent": 368,
+      "count": 0
+    },
+    {
+      "id": 379,
+      "name": "Резцы",
+      "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+      "parent": 378,
+      "count": 0
+    },
+    {
+      "id": 380,
+      "name": "Оправки",
+      "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%bd%d0%b0%d1%80%d0%b5%d0%b7%d0%b0%d0%bd%d0%b8%d0%b5-%d1%80%d0%b5%d0%b7%d1%8c%d0%b1",
+      "parent": 378,
+      "count": 0
+    },
+    {
+      "id": 381,
+      "name": "Обработка фасок",
+      "slug": "tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+      "parent": 368,
+      "count": 0
+    },
+    {
+      "id": 382,
+      "name": "Резцы",
+      "slug": "%d1%80%d0%b5%d0%b7%d1%86%d1%8b-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+      "parent": 381,
+      "count": 0
+    },
+    {
+      "id": 383,
+      "name": "Оправки",
+      "slug": "%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-tochenie-%d0%be%d0%b1%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b0-%d1%84%d0%b0%d1%81%d0%be%d0%ba",
+      "parent": 381,
+      "count": 0
+    },
+    {
+      "id": 384,
+      "name": "Наружная резьба",
+      "slug": "narezanie-rezby-naruzhnaya",
+      "parent": 255,
+      "count": 0
+    },
+    {
+      "id": 385,
+      "name": "Внутренняя резьба",
+      "slug": "narezanie-rezby-vnutrennyaya",
+      "parent": 255,
+      "count": 0
+    },
+    {
+      "id": 386,
+      "name": "Мелкоразмерная обработка резьбы",
+      "slug": "narezanie-rezby-melkorazmernaya",
+      "parent": 255,
+      "count": 0
+    },
+    {
+      "id": 387,
+      "name": "Пластины",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-naruzhnaya",
+      "parent": 384,
+      "count": 0
+    },
+    {
+      "id": 388,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 384,
+      "count": 0
+    },
+    {
+      "id": 389,
+      "name": "Пластины",
+      "slug": "%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-narezanie-rezby-vnutrennyaya",
+      "parent": 385,
+      "count": 0
+    },
+    {
+      "id": 390,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-vnutrennyaya",
+      "parent": 385,
+      "count": 0
+    },
+    {
+      "id": 391,
+      "name": "Вставки",
+      "slug": "%d0%b2%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 386,
+      "count": 0
+    },
+    {
+      "id": 392,
+      "name": "Державки",
+      "slug": "%d0%b4%d0%b5%d1%80%d0%b6%d0%b0%d0%b2%d0%ba%d0%b8-narezanie-rezby-melkorazmernaya",
+      "parent": 386,
+      "count": 0
+    },
+    {
+      "id": 393,
+      "name": "Оправки для разверток",
+      "slug": "opravki-dlya-razvertok",
+      "parent": 261,
+      "count": 0
+    },
+    {
+      "id": 394,
+      "name": "BBT-ER",
+      "slug": "bbt-er",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 395,
+      "name": "BBT-SF",
+      "slug": "bbt-sf",
+      "parent": 67,
+      "count": 0
+    },
+    {
+      "id": 396,
+      "name": "HSK-E-PHC",
+      "slug": "hsk-e-phc",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 397,
+      "name": "HSK-E-HCS",
+      "slug": "hsk-e-hcs",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 398,
+      "name": "HSK-E SF 4.5°",
+      "slug": "hsk-e-sf-45",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 399,
+      "name": "HSK-E SF 3°",
+      "slug": "hsk-e-sf-3",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 400,
+      "name": "HSK-E ER",
+      "slug": "hsk-e-er",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 401,
+      "name": "HSK-E GER",
+      "slug": "hsk-e-ger",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 402,
+      "name": "HSK-E GSK",
+      "slug": "hsk-e-gsk",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 403,
+      "name": "HSK-E SDC",
+      "slug": "hsk-e-sdc",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 404,
+      "name": "HSK-E MC",
+      "slug": "hsk-e-mc",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 405,
+      "name": "HSK-E OZ",
+      "slug": "hsk-e-oz",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 406,
+      "name": "HSK-E FMB",
+      "slug": "hsk-e-fmb",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 407,
+      "name": "HSK-E SLA",
+      "slug": "hsk-e-sla",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 408,
+      "name": "HSK-E APU",
+      "slug": "hsk-e-apu",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 409,
+      "name": "HSK-E D",
+      "slug": "hsk-e-d",
+      "parent": 284,
+      "count": 0
+    },
+    {
+      "id": 410,
+      "name": "BT30-ER (цанговый патрон) конус MAS 403",
+      "slug": "bt30-er",
+      "parent": 72,
+      "count": 5
+    },
+    {
+      "id": 411,
+      "name": "BT40-ER (цанговый патрон) конус MAS 403",
+      "slug": "bt40-er",
+      "parent": 72,
+      "count": 14
+    },
+    {
+      "id": 412,
+      "name": "BT50-ER",
+      "slug": "bt50-er",
+      "parent": 72,
+      "count": 11
+    },
+    {
+      "id": 413,
+      "name": "BBT30-ER",
+      "slug": "bbt30-er",
+      "parent": 394,
+      "count": 0
+    },
+    {
+      "id": 414,
+      "name": "BBT40-ER",
+      "slug": "bbt40-er",
+      "parent": 394,
+      "count": 0
+    },
+    {
+      "id": 415,
+      "name": "BBT50-ER",
+      "slug": "bbt50-er",
+      "parent": 394,
+      "count": 0
+    },
+    {
+      "id": 416,
+      "name": "BT30-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt30-sf",
+      "parent": 70,
+      "count": 12
+    },
+    {
+      "id": 417,
+      "name": "BT40-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt40-sf",
+      "parent": 70,
+      "count": 13
+    },
+    {
+      "id": 418,
+      "name": "BT50-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt50-sf",
+      "parent": 70,
+      "count": 17
+    },
+    {
+      "id": 419,
+      "name": "BT30-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt30-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+      "parent": 71,
+      "count": 7
+    },
+    {
+      "id": 420,
+      "name": "BT40-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt40-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+      "parent": 71,
+      "count": 12
+    },
+    {
+      "id": 421,
+      "name": "BT50-SF (термозажимной патрон) конус MAS 403",
+      "slug": "bt50-sf-%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd-bt-sf-3",
+      "parent": 71,
+      "count": 11
+    },
+    {
+      "id": 422,
+      "name": "BBT30-SF",
+      "slug": "bbt30-sf",
+      "parent": 395,
+      "count": 0
+    },
+    {
+      "id": 423,
+      "name": "BBT40-SF",
+      "slug": "bbt40-sf",
+      "parent": 395,
+      "count": 0
+    },
+    {
+      "id": 424,
+      "name": "BBT50-SF",
+      "slug": "bbt50-sf",
+      "parent": 395,
+      "count": 0
+    },
+    {
+      "id": 425,
+      "name": "BT30-FMB",
+      "slug": "bt30-fmb",
+      "parent": 77,
+      "count": 5
+    },
+    {
+      "id": 426,
+      "name": "BT40-FMB",
+      "slug": "bt40-fmb",
+      "parent": 77,
+      "count": 9
+    },
+    {
+      "id": 427,
+      "name": "BT50-FMB",
+      "slug": "bt50-fmb",
+      "parent": 77,
+      "count": 7
+    },
+    {
+      "id": 428,
+      "name": "SK30-ER",
+      "slug": "sk30-er",
+      "parent": 141,
+      "count": 5
+    },
+    {
+      "id": 429,
+      "name": "SK40-ER",
+      "slug": "sk40-er",
+      "parent": 141,
+      "count": 5
+    },
+    {
+      "id": 430,
+      "name": "SK50-ER",
+      "slug": "sk50-er",
+      "parent": 141,
+      "count": 0
+    },
+    {
+      "id": 431,
+      "name": "CAT40-ER",
+      "slug": "cat40-er",
+      "parent": 176,
+      "count": 0
+    },
+    {
+      "id": 432,
+      "name": "CAT50-ER",
+      "slug": "cat50-er",
+      "parent": 176,
+      "count": 0
+    },
+    {
+      "id": 433,
+      "name": "HSK32A-ER",
+      "slug": "hsk32a-er",
+      "parent": 84,
+      "count": 0
+    },
+    {
+      "id": 434,
+      "name": "HSK40A-ER",
+      "slug": "hsk40a-er",
+      "parent": 84,
+      "count": 0
+    },
+    {
+      "id": 435,
+      "name": "HSK50A-ER",
+      "slug": "hsk50a-er",
+      "parent": 84,
+      "count": 0
+    },
+    {
+      "id": 436,
+      "name": "HSK63A-ER",
+      "slug": "hsk63a-er",
+      "parent": 84,
+      "count": 6
+    },
+    {
+      "id": 437,
+      "name": "HSK100A-ER",
+      "slug": "hsk100a-er",
+      "parent": 84,
+      "count": 6
+    },
+    {
+      "id": 438,
+      "name": "HSK32E-PHC",
+      "slug": "hsk32e-phc",
+      "parent": 396,
+      "count": 0
+    },
+    {
+      "id": 439,
+      "name": "HSK40E-PHC",
+      "slug": "hsk40e-phc",
+      "parent": 396,
+      "count": 0
+    },
+    {
+      "id": 440,
+      "name": "HSK50E-PHC",
+      "slug": "hsk50e-phc",
+      "parent": 396,
+      "count": 0
+    },
+    {
+      "id": 441,
+      "name": "HSK63E-PHC",
+      "slug": "hsk63e-phc",
+      "parent": 396,
+      "count": 0
+    },
+    {
+      "id": 442,
+      "name": "HSK50E-HCS",
+      "slug": "hsk50e-hcs",
+      "parent": 397,
+      "count": 0
+    },
+    {
+      "id": 443,
+      "name": "HSK63E-HCS",
+      "slug": "hsk63e-hcs",
+      "parent": 397,
+      "count": 0
+    },
+    {
+      "id": 444,
+      "name": "HSK100E-HCS",
+      "slug": "hsk100e-hcs",
+      "parent": 397,
+      "count": 0
+    },
+    {
+      "id": 445,
+      "name": "HSK32E-SF",
+      "slug": "hsk32e-sf",
+      "parent": 398,
+      "count": 0
+    },
+    {
+      "id": 446,
+      "name": "HSK40E-SF",
+      "slug": "hsk40e-sf",
+      "parent": 398,
+      "count": 0
+    },
+    {
+      "id": 447,
+      "name": "HSK50E-SF",
+      "slug": "hsk50e-sf",
+      "parent": 398,
+      "count": 0
+    },
+    {
+      "id": 448,
+      "name": "HSK63E-SF",
+      "slug": "hsk63e-sf",
+      "parent": 398,
+      "count": 0
+    },
+    {
+      "id": 449,
+      "name": "HSK32E-SF",
+      "slug": "hsk32e-sf-hsk-e-sf-3",
+      "parent": 399,
+      "count": 0
+    },
+    {
+      "id": 450,
+      "name": "HSK40E-SF",
+      "slug": "hsk40e-sf-hsk-e-sf-3",
+      "parent": 399,
+      "count": 0
+    },
+    {
+      "id": 451,
+      "name": "HSK50E-SF",
+      "slug": "hsk50e-sf-hsk-e-sf-3",
+      "parent": 399,
+      "count": 0
+    },
+    {
+      "id": 452,
+      "name": "HSK25E-ER",
+      "slug": "hsk25e-er",
+      "parent": 400,
+      "count": 0
+    },
+    {
+      "id": 453,
+      "name": "HSK32E-ER",
+      "slug": "hsk32e-er",
+      "parent": 400,
+      "count": 0
+    },
+    {
+      "id": 454,
+      "name": "HSK40E-ER",
+      "slug": "hsk40e-er",
+      "parent": 400,
+      "count": 0
+    },
+    {
+      "id": 455,
+      "name": "HSK50E-ER",
+      "slug": "hsk50e-er",
+      "parent": 400,
+      "count": 0
+    },
+    {
+      "id": 456,
+      "name": "HSK63E-ER",
+      "slug": "hsk63e-er",
+      "parent": 400,
+      "count": 0
+    },
+    {
+      "id": 457,
+      "name": "HSK25E-GER",
+      "slug": "hsk25e-ger",
+      "parent": 401,
+      "count": 0
+    },
+    {
+      "id": 458,
+      "name": "HSK32E-GER",
+      "slug": "hsk32e-ger",
+      "parent": 401,
+      "count": 0
+    },
+    {
+      "id": 459,
+      "name": "HSK40E-GER",
+      "slug": "hsk40e-ger",
+      "parent": 401,
+      "count": 0
+    },
+    {
+      "id": 460,
+      "name": "HSK50E-GER",
+      "slug": "hsk50e-ger",
+      "parent": 401,
+      "count": 0
+    },
+    {
+      "id": 461,
+      "name": "HSK63E-GER",
+      "slug": "hsk63e-ger",
+      "parent": 401,
+      "count": 0
+    },
+    {
+      "id": 462,
+      "name": "HSK40E-GSK",
+      "slug": "hsk40e-gsk",
+      "parent": 402,
+      "count": 0
+    },
+    {
+      "id": 463,
+      "name": "HSK50E-GSK",
+      "slug": "hsk50e-gsk",
+      "parent": 402,
+      "count": 0
+    },
+    {
+      "id": 464,
+      "name": "HSK63E-GSK",
+      "slug": "hsk63e-gsk",
+      "parent": 402,
+      "count": 0
+    },
+    {
+      "id": 465,
+      "name": "HSK50E-SDC",
+      "slug": "hsk50e-sdc",
+      "parent": 403,
+      "count": 0
+    },
+    {
+      "id": 466,
+      "name": "HSK63E-SDC",
+      "slug": "hsk63e-sdc",
+      "parent": 403,
+      "count": 0
+    },
+    {
+      "id": 467,
+      "name": "HSK50E-MC",
+      "slug": "hsk50e-mc",
+      "parent": 404,
+      "count": 0
+    },
+    {
+      "id": 468,
+      "name": "HSK63E-MC",
+      "slug": "hsk63e-mc",
+      "parent": 404,
+      "count": 0
+    },
+    {
+      "id": 469,
+      "name": "HSK63E-OZ",
+      "slug": "hsk63e-oz",
+      "parent": 405,
+      "count": 0
+    },
+    {
+      "id": 470,
+      "name": "HSK32E-FMB",
+      "slug": "hsk32e-fmb",
+      "parent": 406,
+      "count": 0
+    },
+    {
+      "id": 471,
+      "name": "HSK40E-FMB",
+      "slug": "hsk40e-fmb",
+      "parent": 406,
+      "count": 0
+    },
+    {
+      "id": 472,
+      "name": "HSK50E-FMB",
+      "slug": "hsk50e-fmb",
+      "parent": 406,
+      "count": 0
+    },
+    {
+      "id": 473,
+      "name": "HSK63E-FMB",
+      "slug": "hsk63e-fmb",
+      "parent": 406,
+      "count": 0
+    },
+    {
+      "id": 474,
+      "name": "HSK32E-SLA",
+      "slug": "hsk32e-sla",
+      "parent": 407,
+      "count": 0
+    },
+    {
+      "id": 475,
+      "name": "HSK40E-SLA",
+      "slug": "hsk40e-sla",
+      "parent": 407,
+      "count": 0
+    },
+    {
+      "id": 476,
+      "name": "HSK50E-SLA",
+      "slug": "hsk50e-sla",
+      "parent": 407,
+      "count": 0
+    },
+    {
+      "id": 477,
+      "name": "HSK63E-SLA",
+      "slug": "hsk63e-sla",
+      "parent": 407,
+      "count": 0
+    },
+    {
+      "id": 478,
+      "name": "HSK50E-APU",
+      "slug": "hsk50e-apu",
+      "parent": 408,
+      "count": 0
+    },
+    {
+      "id": 479,
+      "name": "HSK63E-APU",
+      "slug": "hsk63e-apu",
+      "parent": 408,
+      "count": 0
+    },
+    {
+      "id": 480,
+      "name": "HSK25EA-D",
+      "slug": "hsk25ea-d",
+      "parent": 409,
+      "count": 0
+    },
+    {
+      "id": 481,
+      "name": "HSK40E-D",
+      "slug": "hsk40e-d",
+      "parent": 409,
+      "count": 0
+    },
+    {
+      "id": 482,
+      "name": "HSK50E-D",
+      "slug": "hsk50e-d",
+      "parent": 409,
+      "count": 0
+    },
+    {
+      "id": 483,
+      "name": "HSK63E-D",
+      "slug": "hsk63e-d",
+      "parent": 409,
+      "count": 0
+    },
+    {
+      "id": 484,
+      "name": "Антивибрационные оправки",
+      "slug": "%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8-2",
+      "parent": 0,
+      "count": 0
+    },
+    {
+      "id": 485,
+      "name": "Токарные антивибрационные оправки",
+      "slug": "%d1%82%d0%be%d0%ba%d0%b0%d1%80%d0%bd%d1%8b%d0%b5-%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 484,
+      "count": 0
+    },
+    {
+      "id": 486,
+      "name": "Фрезерные антивибрационные оправки",
+      "slug": "%d1%84%d1%80%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba%d0%b8",
+      "parent": 484,
+      "count": 0
+    },
+    {
+      "id": 487,
+      "name": "Специальные антивибрационные оправки по чертежам заказчика",
+      "slug": "%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d0%b0%d0%bd%d1%82%d0%b8%d0%b2%d0%b8%d0%b1%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d1%8b%d0%b5-%d0%be%d0%bf%d1%80%d0%b0%d0%b2%d0%ba",
+      "parent": 484,
+      "count": 0
+    },
+    {
+      "id": 488,
+      "name": "Корпуса сверл под пластины ISO",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso",
+      "parent": 44,
+      "count": 41
+    },
+    {
+      "id": 489,
+      "name": "Корпуса сверл под пластины WC",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-wc",
+      "parent": 488,
+      "count": 5
+    },
+    {
+      "id": 495,
+      "name": "Твердосплавные пластины WC",
+      "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-wc",
+      "parent": 489,
+      "count": 0
+    },
+    {
+      "id": 496,
+      "name": "Корпуса сверл под пластины SP",
+      "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-sp",
+      "parent": 488,
+      "count": 8
+    },
+    {
+      "id": 502,
+      "name": "Твердосплавные пластины SP",
+      "slug": "%d1%82%d0%b2%d0%b5%d1%80%d0%b4%d0%be%d1%81%d0%bf%d0%bb%d0%b0%d0%b2%d0%bd%d1%8b%d0%b5-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-sp",
+      "parent": 496,
+      "count": 0
+    },
+    {
+      "id": 503,
+      "name": "Внутренние",
+      "slug": "tokarnye-opravki-vnutrennie",
+      "parent": 277,
+      "count": 0
+    },
+    {
+      "id": 504,
+      "name": "Запчасти",
+      "slug": "tokarnye-opravki-zapchasti",
+      "parent": 277,
+      "count": 0
+    },
+    {
+      "id": 505,
+      "name": "HSK-A GT",
+      "slug": "hsk-a-gt",
+      "parent": 79,
+      "count": 0
+    },
+    {
+      "id": 506,
+      "name": "HSK50A-PHC",
+      "slug": "hsk50a-phc",
+      "parent": 80,
+      "count": 0
+    },
+    {
+      "id": 507,
+      "name": "HSK63A-PHC",
+      "slug": "hsk63a-phc",
+      "parent": 80,
+      "count": 0
+    },
+    {
+      "id": 508,
+      "name": "HSK100A-PHC",
+      "slug": "hsk100a-phc",
+      "parent": 80,
+      "count": 0
+    },
+    {
+      "id": 509,
+      "name": "HSK32A-SF",
+      "slug": "hsk32a-sf",
+      "parent": 82,
+      "count": 7
+    },
+    {
+      "id": 510,
+      "name": "HSK40A-SF",
+      "slug": "hsk40a-sf",
+      "parent": 82,
+      "count": 8
+    },
+    {
+      "id": 511,
+      "name": "HSK50A-SF",
+      "slug": "hsk50a-sf",
+      "parent": 82,
+      "count": 11
+    },
+    {
+      "id": 512,
+      "name": "HSK63A-SF",
+      "slug": "hsk63a-sf",
+      "parent": 82,
+      "count": 18
+    },
+    {
+      "id": 513,
+      "name": "HSK100A-SF",
+      "slug": "hsk100a-sf",
+      "parent": 82,
+      "count": 10
+    },
+    {
+      "id": 514,
+      "name": "HSK32A-SF",
+      "slug": "hsk32a-sf-hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 83,
+      "count": 0
+    },
+    {
+      "id": 515,
+      "name": "HSK40A-SF",
+      "slug": "hsk40a-sf-hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 83,
+      "count": 4
+    },
+    {
+      "id": 516,
+      "name": "HSK50A-SF",
+      "slug": "hsk50a-sf-hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 83,
+      "count": 13
+    },
+    {
+      "id": 517,
+      "name": "HSK63A-SF",
+      "slug": "hsk63a-sf-hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 83,
+      "count": 5
+    },
+    {
+      "id": 518,
+      "name": "HSK100A-SF",
+      "slug": "hsk100a-sf-hsk-a-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 83,
+      "count": 0
+    },
+    {
+      "id": 519,
+      "name": "HSK32A-ER-M",
+      "slug": "hsk32a-er-m",
+      "parent": 85,
+      "count": 0
+    },
+    {
+      "id": 520,
+      "name": "HSK40A-ER-M",
+      "slug": "hsk40a-er-m",
+      "parent": 85,
+      "count": 0
+    },
+    {
+      "id": 521,
+      "name": "HSK50A-ER-M",
+      "slug": "hsk50a-er-m",
+      "parent": 85,
+      "count": 0
+    },
+    {
+      "id": 522,
+      "name": "HSK63A-ER-M",
+      "slug": "hsk63a-er-m",
+      "parent": 85,
+      "count": 5
+    },
+    {
+      "id": 523,
+      "name": "HSK100A-ER-M",
+      "slug": "hsk100a-er-m",
+      "parent": 85,
+      "count": 4
+    },
+    {
+      "id": 524,
+      "name": "HSK32A-GER",
+      "slug": "hsk32a-ger",
+      "parent": 86,
+      "count": 0
+    },
+    {
+      "id": 525,
+      "name": "HSK40A-GER",
+      "slug": "hsk40a-ger",
+      "parent": 86,
+      "count": 0
+    },
+    {
+      "id": 526,
+      "name": "HSK50A-GER",
+      "slug": "hsk50a-ger",
+      "parent": 86,
+      "count": 0
+    },
+    {
+      "id": 527,
+      "name": "HSK63A-GER",
+      "slug": "hsk63a-ger",
+      "parent": 86,
+      "count": 0
+    },
+    {
+      "id": 528,
+      "name": "HSK100A-GER",
+      "slug": "hsk100a-ger",
+      "parent": 86,
+      "count": 0
+    },
+    {
+      "id": 529,
+      "name": "HSK40A-GSK",
+      "slug": "hsk40a-gsk",
+      "parent": 87,
+      "count": 0
+    },
+    {
+      "id": 530,
+      "name": "HSK50A-GSK",
+      "slug": "hsk50a-gsk",
+      "parent": 87,
+      "count": 0
+    },
+    {
+      "id": 531,
+      "name": "HSK63A-GSK",
+      "slug": "hsk63a-gsk",
+      "parent": 87,
+      "count": 0
+    },
+    {
+      "id": 532,
+      "name": "HSK100A-GSK",
+      "slug": "hsk100a-gsk",
+      "parent": 87,
+      "count": 0
+    },
+    {
+      "id": 533,
+      "name": "HSK50A-SDC",
+      "slug": "hsk50a-sdc",
+      "parent": 88,
+      "count": 0
+    },
+    {
+      "id": 534,
+      "name": "HSK63A-SDC",
+      "slug": "hsk63a-sdc",
+      "parent": 88,
+      "count": 0
+    },
+    {
+      "id": 535,
+      "name": "HSK100A-SDC",
+      "slug": "hsk100a-sdc",
+      "parent": 88,
+      "count": 0
+    },
+    {
+      "id": 536,
+      "name": "HSK50A-MC",
+      "slug": "hsk50a-mc",
+      "parent": 90,
+      "count": 0
+    },
+    {
+      "id": 537,
+      "name": "HSK63A-MC",
+      "slug": "hsk63a-mc",
+      "parent": 90,
+      "count": 6
+    },
+    {
+      "id": 538,
+      "name": "HSK100A-MC",
+      "slug": "hsk100a-mc",
+      "parent": 90,
+      "count": 0
+    },
+    {
+      "id": 539,
+      "name": "HSK32A-FMB",
+      "slug": "hsk32a-fmb",
+      "parent": 91,
+      "count": 0
+    },
+    {
+      "id": 540,
+      "name": "HSK40A-FMB",
+      "slug": "hsk40a-fmb",
+      "parent": 91,
+      "count": 0
+    },
+    {
+      "id": 541,
+      "name": "HSK50A-FMB",
+      "slug": "hsk50a-fmb",
+      "parent": 91,
+      "count": 0
+    },
+    {
+      "id": 542,
+      "name": "HSK63A-FMB",
+      "slug": "hsk63a-fmb",
+      "parent": 91,
+      "count": 4
+    },
+    {
+      "id": 543,
+      "name": "HSK100A-FMB",
+      "slug": "hsk100a-fmb",
+      "parent": 91,
+      "count": 0
+    },
+    {
+      "id": 544,
+      "name": "HSK50A-FMA",
+      "slug": "hsk50a-fma",
+      "parent": 92,
+      "count": 0
+    },
+    {
+      "id": 545,
+      "name": "HSK63A-FMA",
+      "slug": "hsk63a-fma",
+      "parent": 92,
+      "count": 0
+    },
+    {
+      "id": 546,
+      "name": "HSK100A-FMA",
+      "slug": "hsk100a-fma",
+      "parent": 92,
+      "count": 0
+    },
+    {
+      "id": 547,
+      "name": "HSK32A-SEMC",
+      "slug": "hsk32a-semc",
+      "parent": 93,
+      "count": 0
+    },
+    {
+      "id": 548,
+      "name": "HSK40A-SEMC",
+      "slug": "hsk40a-semc",
+      "parent": 93,
+      "count": 0
+    },
+    {
+      "id": 549,
+      "name": "HSK50A-SEMC",
+      "slug": "hsk50a-semc",
+      "parent": 93,
+      "count": 0
+    },
+    {
+      "id": 550,
+      "name": "HSK63A-SEMC",
+      "slug": "hsk63a-semc",
+      "parent": 93,
+      "count": 2
+    },
+    {
+      "id": 551,
+      "name": "HSK100A-SEMC",
+      "slug": "hsk100a-semc",
+      "parent": 93,
+      "count": 0
+    },
+    {
+      "id": 552,
+      "name": "HSK32A-SLA",
+      "slug": "hsk32a-sla",
+      "parent": 94,
+      "count": 0
+    },
+    {
+      "id": 553,
+      "name": "HSK40A-SLA",
+      "slug": "hsk40a-sla",
+      "parent": 94,
+      "count": 0
+    },
+    {
+      "id": 554,
+      "name": "HSK50A-SLA",
+      "slug": "hsk50a-sla",
+      "parent": 94,
+      "count": 0
+    },
+    {
+      "id": 555,
+      "name": "HSK63A-SLA",
+      "slug": "hsk63a-sla",
+      "parent": 94,
+      "count": 6
+    },
+    {
+      "id": 556,
+      "name": "HSK100A-SLA",
+      "slug": "hsk100a-sla",
+      "parent": 94,
+      "count": 0
+    },
+    {
+      "id": 557,
+      "name": "HSK50A-APU",
+      "slug": "hsk50a-apu",
+      "parent": 95,
+      "count": 0
+    },
+    {
+      "id": 558,
+      "name": "HSK63A-APU",
+      "slug": "hsk63a-apu",
+      "parent": 95,
+      "count": 4
+    },
+    {
+      "id": 559,
+      "name": "HSK100A-APU",
+      "slug": "hsk100a-apu",
+      "parent": 95,
+      "count": 1
+    },
+    {
+      "id": 560,
+      "name": "HSK50A-CPU",
+      "slug": "hsk50a-cpu",
+      "parent": 96,
+      "count": 0
+    },
+    {
+      "id": 561,
+      "name": "HSK63A-CPU",
+      "slug": "hsk63a-cpu",
+      "parent": 96,
+      "count": 3
+    },
+    {
+      "id": 562,
+      "name": "HSK100A-CPU",
+      "slug": "hsk100a-cpu",
+      "parent": 96,
+      "count": 1
+    },
+    {
+      "id": 563,
+      "name": "HSK50A-MTA",
+      "slug": "hsk50a-mta",
+      "parent": 97,
+      "count": 0
+    },
+    {
+      "id": 564,
+      "name": "HSK63A-MTA",
+      "slug": "hsk63a-mta",
+      "parent": 97,
+      "count": 5
+    },
+    {
+      "id": 565,
+      "name": "HSK100A-MTA",
+      "slug": "hsk100a-mta",
+      "parent": 97,
+      "count": 0
+    },
+    {
+      "id": 566,
+      "name": "HSK50A-MTB",
+      "slug": "hsk50a-mtb",
+      "parent": 98,
+      "count": 0
+    },
+    {
+      "id": 567,
+      "name": "HSK63A-MTB",
+      "slug": "hsk63a-mtb",
+      "parent": 98,
+      "count": 1
+    },
+    {
+      "id": 568,
+      "name": "HSK100A-MTB",
+      "slug": "hsk100a-mtb",
+      "parent": 98,
+      "count": 0
+    },
+    {
+      "id": 569,
+      "name": "HSK50A-TC",
+      "slug": "hsk50a-tc",
+      "parent": 99,
+      "count": 0
+    },
+    {
+      "id": 570,
+      "name": "HSK63A-TC",
+      "slug": "hsk63a-tc",
+      "parent": 99,
+      "count": 1
+    },
+    {
+      "id": 571,
+      "name": "HSK100A-TC",
+      "slug": "hsk100a-tc",
+      "parent": 99,
+      "count": 1
+    },
+    {
+      "id": 572,
+      "name": "HSK63A-TER",
+      "slug": "hsk63a-ter",
+      "parent": 100,
+      "count": 0
+    },
+    {
+      "id": 573,
+      "name": "HSK100A-TER",
+      "slug": "hsk100a-ter",
+      "parent": 100,
+      "count": 0
+    },
+    {
+      "id": 574,
+      "name": "HSK63A-VER",
+      "slug": "hsk63a-ver",
+      "parent": 101,
+      "count": 0
+    },
+    {
+      "id": 575,
+      "name": "HSK100A-VER",
+      "slug": "hsk100a-ver",
+      "parent": 101,
+      "count": 0
+    },
+    {
+      "id": 576,
+      "name": "HSK63A-BOM",
+      "slug": "hsk63a-bom",
+      "parent": 102,
+      "count": 3
+    },
+    {
+      "id": 577,
+      "name": "HSK100A-BOM",
+      "slug": "hsk100a-bom",
+      "parent": 102,
+      "count": 0
+    },
+    {
+      "id": 578,
+      "name": "HSK50A-M",
+      "slug": "hsk50a-m",
+      "parent": 103,
+      "count": 0
+    },
+    {
+      "id": 579,
+      "name": "HSK63A-M",
+      "slug": "hsk63a-m",
+      "parent": 103,
+      "count": 5
+    },
+    {
+      "id": 580,
+      "name": "HSK100A-M",
+      "slug": "hsk100a-m",
+      "parent": 103,
+      "count": 0
+    },
+    {
+      "id": 581,
+      "name": "HSK63A-SLK",
+      "slug": "hsk63a-slk",
+      "parent": 107,
+      "count": 0
+    },
+    {
+      "id": 582,
+      "name": "HSK100A-SLK",
+      "slug": "hsk100a-slk",
+      "parent": 107,
+      "count": 6
+    },
+    {
+      "id": 583,
+      "name": "HSK50A-GT",
+      "slug": "hsk50a-gt",
+      "parent": 505,
+      "count": 0
+    },
+    {
+      "id": 584,
+      "name": "HSK63A-GT",
+      "slug": "hsk63a-gt",
+      "parent": 505,
+      "count": 0
+    },
+    {
+      "id": 585,
+      "name": "HSK100A-GT",
+      "slug": "hsk100a-gt",
+      "parent": 505,
+      "count": 0
+    },
+    {
+      "id": 586,
+      "name": "SK30-PHC",
+      "slug": "sk30-phc",
+      "parent": 136,
+      "count": 0
+    },
+    {
+      "id": 587,
+      "name": "SK40-PHC",
+      "slug": "sk40-phc",
+      "parent": 136,
+      "count": 0
+    },
+    {
+      "id": 588,
+      "name": "SK50-PHC",
+      "slug": "sk50-phc",
+      "parent": 136,
+      "count": 0
+    },
+    {
+      "id": 589,
+      "name": "SK30-HCS",
+      "slug": "sk30-hcs",
+      "parent": 137,
+      "count": 0
+    },
+    {
+      "id": 590,
+      "name": "SK40-HCS",
+      "slug": "sk40-hcs",
+      "parent": 137,
+      "count": 0
+    },
+    {
+      "id": 591,
+      "name": "SK50-HCS",
+      "slug": "sk50-hcs",
+      "parent": 137,
+      "count": 0
+    },
+    {
+      "id": 592,
+      "name": "SK30-SF",
+      "slug": "sk30-sf",
+      "parent": 139,
+      "count": 0
+    },
+    {
+      "id": 593,
+      "name": "SK40-SF",
+      "slug": "sk40-sf",
+      "parent": 139,
+      "count": 0
+    },
+    {
+      "id": 594,
+      "name": "SK50-SF",
+      "slug": "sk50-sf",
+      "parent": 139,
+      "count": 0
+    },
+    {
+      "id": 595,
+      "name": "SK30-SF",
+      "slug": "sk30-sf-sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 140,
+      "count": 0
+    },
+    {
+      "id": 596,
+      "name": "SK40-SF",
+      "slug": "sk40-sf-sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 140,
+      "count": 0
+    },
+    {
+      "id": 597,
+      "name": "SK50-SF",
+      "slug": "sk50-sf-sk-sf-3-%d1%82%d0%b5%d1%80%d0%bc%d0%be%d0%b7%d0%b0%d0%b6%d0%b8%d0%bc%d0%bd%d0%be%d0%b9-%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd",
+      "parent": 140,
+      "count": 0
+    },
+    {
+      "id": 598,
+      "name": "SK30-GER",
+      "slug": "sk30-ger",
+      "parent": 142,
+      "count": 0
+    },
+    {
+      "id": 599,
+      "name": "SK40-GER",
+      "slug": "sk40-ger",
+      "parent": 142,
+      "count": 0
+    },
+    {
+      "id": 600,
+      "name": "SK50-GER",
+      "slug": "sk50-ger",
+      "parent": 142,
+      "count": 0
+    },
+    {
+      "id": 601,
+      "name": "SK30-GSK",
+      "slug": "sk30-gsk",
+      "parent": 143,
+      "count": 0
+    },
+    {
+      "id": 602,
+      "name": "SK40-GSK",
+      "slug": "sk40-gsk",
+      "parent": 143,
+      "count": 0
+    },
+    {
+      "id": 603,
+      "name": "SK50-GSK",
+      "slug": "sk50-gsk",
+      "parent": 143,
+      "count": 0
+    },
+    {
+      "id": 604,
+      "name": "SK30-SDC",
+      "slug": "sk30-sdc",
+      "parent": 144,
+      "count": 0
+    },
+    {
+      "id": 605,
+      "name": "SK40-SDC",
+      "slug": "sk40-sdc",
+      "parent": 144,
+      "count": 0
+    },
+    {
+      "id": 606,
+      "name": "SK50-SDC",
+      "slug": "sk50-sdc",
+      "parent": 144,
+      "count": 0
+    },
+    {
+      "id": 607,
+      "name": "SK30-MC",
+      "slug": "sk30-mc",
+      "parent": 145,
+      "count": 0
+    },
+    {
+      "id": 608,
+      "name": "SK40-MC",
+      "slug": "sk40-mc",
+      "parent": 145,
+      "count": 0
+    },
+    {
+      "id": 609,
+      "name": "SK50-MC",
+      "slug": "sk50-mc",
+      "parent": 145,
+      "count": 0
+    },
+    {
+      "id": 610,
+      "name": "SK-TC",
+      "slug": "sk-tc",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 611,
+      "name": "SK30-TC",
+      "slug": "sk30-tc",
+      "parent": 610,
+      "count": 0
+    },
+    {
+      "id": 612,
+      "name": "SK40-TC",
+      "slug": "sk40-tc",
+      "parent": 610,
+      "count": 0
+    },
+    {
+      "id": 613,
+      "name": "SK50-TC",
+      "slug": "sk50-tc",
+      "parent": 610,
+      "count": 0
+    },
+    {
+      "id": 614,
+      "name": "SK-GT",
+      "slug": "sk-gt",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 615,
+      "name": "SK30-GT",
+      "slug": "sk30-gt",
+      "parent": 614,
+      "count": 0
+    },
+    {
+      "id": 616,
+      "name": "SK40-GT",
+      "slug": "sk40-gt",
+      "parent": 614,
+      "count": 0
+    },
+    {
+      "id": 617,
+      "name": "SK50-GT",
+      "slug": "sk50-gt",
+      "parent": 614,
+      "count": 0
+    },
+    {
+      "id": 618,
+      "name": "SK-TER",
+      "slug": "sk-ter",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 619,
+      "name": "SK30-TER",
+      "slug": "sk30-ter",
+      "parent": 618,
+      "count": 0
+    },
+    {
+      "id": 620,
+      "name": "SK40-TER",
+      "slug": "sk40-ter",
+      "parent": 618,
+      "count": 0
+    },
+    {
+      "id": 621,
+      "name": "SK50-TER",
+      "slug": "sk50-ter",
+      "parent": 618,
+      "count": 0
+    },
+    {
+      "id": 622,
+      "name": "SK-VER",
+      "slug": "sk-ver",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 623,
+      "name": "SK30-VER",
+      "slug": "sk30-ver",
+      "parent": 622,
+      "count": 0
+    },
+    {
+      "id": 624,
+      "name": "SK40-VER",
+      "slug": "sk40-ver",
+      "parent": 622,
+      "count": 0
+    },
+    {
+      "id": 625,
+      "name": "SK50-VER",
+      "slug": "sk50-ver",
+      "parent": 622,
+      "count": 0
+    },
+    {
+      "id": 626,
+      "name": "SK-OZ",
+      "slug": "sk-oz",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 627,
+      "name": "SK30-OZ",
+      "slug": "sk30-oz",
+      "parent": 626,
+      "count": 0
+    },
+    {
+      "id": 628,
+      "name": "SK40-OZ",
+      "slug": "sk40-oz",
+      "parent": 626,
+      "count": 0
+    },
+    {
+      "id": 629,
+      "name": "SK50-OZ",
+      "slug": "sk50-oz",
+      "parent": 626,
+      "count": 0
+    },
+    {
+      "id": 630,
+      "name": "SK-FMB",
+      "slug": "sk-fmb",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 631,
+      "name": "SK30-FMB",
+      "slug": "sk30-fmb",
+      "parent": 630,
+      "count": 0
+    },
+    {
+      "id": 632,
+      "name": "SK40-FMB",
+      "slug": "sk40-fmb",
+      "parent": 630,
+      "count": 0
+    },
+    {
+      "id": 633,
+      "name": "SK50-FMB",
+      "slug": "sk50-fmb",
+      "parent": 630,
+      "count": 0
+    },
+    {
+      "id": 634,
+      "name": "SK-SEMC",
+      "slug": "sk-semc",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 635,
+      "name": "SK30-SEMC",
+      "slug": "sk30-semc",
+      "parent": 634,
+      "count": 0
+    },
+    {
+      "id": 636,
+      "name": "SK40-SEMC",
+      "slug": "sk40-semc",
+      "parent": 634,
+      "count": 0
+    },
+    {
+      "id": 637,
+      "name": "SK50-SEMC",
+      "slug": "sk50-semc",
+      "parent": 634,
+      "count": 0
+    },
+    {
+      "id": 638,
+      "name": "SK-CPU",
+      "slug": "sk-cpu",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 639,
+      "name": "SK30-CPU",
+      "slug": "sk30-cpu",
+      "parent": 638,
+      "count": 0
+    },
+    {
+      "id": 640,
+      "name": "SK40-CPU",
+      "slug": "sk40-cpu",
+      "parent": 638,
+      "count": 0
+    },
+    {
+      "id": 641,
+      "name": "SK50-CPU",
+      "slug": "sk50-cpu",
+      "parent": 638,
+      "count": 0
+    },
+    {
+      "id": 642,
+      "name": "SK-MTA",
+      "slug": "sk-mta",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 643,
+      "name": "SK30-MTA",
+      "slug": "sk30-mta",
+      "parent": 642,
+      "count": 0
+    },
+    {
+      "id": 644,
+      "name": "SK40-MTA",
+      "slug": "sk40-mta",
+      "parent": 642,
+      "count": 0
+    },
+    {
+      "id": 645,
+      "name": "SK50-MTA",
+      "slug": "sk50-mta",
+      "parent": 642,
+      "count": 0
+    },
+    {
+      "id": 646,
+      "name": "SK-D",
+      "slug": "sk-d",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 647,
+      "name": "SK30-D",
+      "slug": "sk30-d",
+      "parent": 646,
+      "count": 0
+    },
+    {
+      "id": 648,
+      "name": "SK40-D",
+      "slug": "sk40-d",
+      "parent": 646,
+      "count": 0
+    },
+    {
+      "id": 649,
+      "name": "SK50-D",
+      "slug": "sk50-d",
+      "parent": 646,
+      "count": 0
+    },
+    {
+      "id": 650,
+      "name": "SK-MTB",
+      "slug": "sk-mtb",
+      "parent": 135,
+      "count": 0
+    },
+    {
+      "id": 651,
+      "name": "SK30-MTB",
+      "slug": "sk30-mtb",
+      "parent": 650,
+      "count": 0
+    },
+    {
+      "id": 652,
+      "name": "SK40-MTB",
+      "slug": "sk40-mtb",
+      "parent": 650,
+      "count": 0
+    },
+    {
+      "id": 653,
+      "name": "SK50-MTB",
+      "slug": "sk50-mtb",
+      "parent": 650,
+      "count": 0
+    },
+    {
+      "id": 654,
+      "name": "CAT40-HY",
+      "slug": "cat40-hy",
+      "parent": 174,
+      "count": 0
+    },
+    {
+      "id": 655,
+      "name": "CAT50-HY",
+      "slug": "cat50-hy",
+      "parent": 174,
+      "count": 0
+    },
+    {
+      "id": 656,
+      "name": "CAT40-SF",
+      "slug": "cat40-sf",
+      "parent": 175,
+      "count": 0
+    },
+    {
+      "id": 657,
+      "name": "CAT50-SF",
+      "slug": "cat50-sf",
+      "parent": 175,
+      "count": 0
+    },
+    {
+      "id": 658,
+      "name": "CAT40-MC",
+      "slug": "cat40-mc",
+      "parent": 177,
+      "count": 0
+    },
+    {
+      "id": 659,
+      "name": "CAT50-MC",
+      "slug": "cat50-mc",
+      "parent": 177,
+      "count": 0
+    },
+    {
+      "id": 660,
+      "name": "CAT40-OZ",
+      "slug": "cat40-oz",
+      "parent": 178,
+      "count": 0
+    },
+    {
+      "id": 661,
+      "name": "CAT50-OZ",
+      "slug": "cat50-oz",
+      "parent": 178,
+      "count": 0
+    },
+    {
+      "id": 662,
+      "name": "CAT40-GSK",
+      "slug": "cat40-gsk",
+      "parent": 179,
+      "count": 0
+    },
+    {
+      "id": 663,
+      "name": "CAT50-GSK",
+      "slug": "cat50-gsk",
+      "parent": 179,
+      "count": 0
+    },
+    {
+      "id": 664,
+      "name": "CAT50-SLA",
+      "slug": "cat50-sla",
+      "parent": 180,
+      "count": 0
+    },
+    {
+      "id": 665,
+      "name": "CAT40-JT",
+      "slug": "cat40-jt",
+      "parent": 181,
+      "count": 0
+    },
+    {
+      "id": 666,
+      "name": "CAT50-JT",
+      "slug": "cat50-jt",
+      "parent": 181,
+      "count": 0
+    },
+    {
+      "id": 667,
+      "name": "CAT40-APU",
+      "slug": "cat40-apu",
+      "parent": 182,
+      "count": 0
+    },
+    {
+      "id": 668,
+      "name": "CAT50-APU",
+      "slug": "cat50-apu",
+      "parent": 182,
+      "count": 0
+    },
+    {
+      "id": 669,
+      "name": "CAT40-M",
+      "slug": "cat40-m",
+      "parent": 183,
+      "count": 0
+    },
+    {
+      "id": 670,
+      "name": "CAT50-M",
+      "slug": "cat50-m",
+      "parent": 183,
+      "count": 0
+    },
+    {
+      "id": 671,
+      "name": "CAT40-BOM",
+      "slug": "cat40-bom",
+      "parent": 184,
+      "count": 0
+    },
+    {
+      "id": 672,
+      "name": "CAT50-BOM",
+      "slug": "cat50-bom",
+      "parent": 184,
+      "count": 0
+    },
+    {
+      "id": 673,
+      "name": "CAT40-D",
+      "slug": "cat40-d",
+      "parent": 185,
+      "count": 0
+    },
+    {
+      "id": 674,
+      "name": "CAT50-D",
+      "slug": "cat50-d",
+      "parent": 185,
+      "count": 0
+    },
+    {
+      "id": 675,
+      "name": "CAT-D",
+      "slug": "cat-d",
+      "parent": 173,
+      "count": 0
+    },
+    {
+      "id": 676,
+      "name": "CAT40-D",
+      "slug": "cat40-d-cat-d",
+      "parent": 675,
+      "count": 0
+    },
+    {
+      "id": 677,
+      "name": "CAT50-D",
+      "slug": "cat50-d-cat-d",
+      "parent": 675,
+      "count": 0
+    },
+    {
+      "id": 678,
+      "name": "2D-WC",
+      "slug": "2d-wc",
+      "parent": 690,
+      "count": 5
+    },
+    {
+      "id": 679,
+      "name": "3D-WC",
+      "slug": "3d-wc",
+      "parent": 244,
+      "count": 0
+    },
+    {
+      "id": 680,
+      "name": "4D-WC",
+      "slug": "4d-wc",
+      "parent": 245,
+      "count": 0
+    },
+    {
+      "id": 681,
+      "name": "5D-WC",
+      "slug": "5d-wc",
+      "parent": 246,
+      "count": 0
+    },
+    {
+      "id": 682,
+      "name": "6D-WC",
+      "slug": "6d-wc",
+      "parent": 247,
+      "count": 0
+    },
+    {
+      "id": 683,
+      "name": "3D-SP",
+      "slug": "3d-sp",
+      "parent": 244,
+      "count": 0
+    },
+    {
+      "id": 684,
+      "name": "4D-SP",
+      "slug": "4d-sp",
+      "parent": 245,
+      "count": 0
+    },
+    {
+      "id": 685,
+      "name": "5D-SP",
+      "slug": "5d-sp",
+      "parent": 246,
+      "count": 0
+    },
+    {
+      "id": 686,
+      "name": "6D-SP",
+      "slug": "6d-sp",
+      "parent": 247,
+      "count": 0
+    },
+    {
+      "id": 687,
+      "name": "2D-TE",
+      "slug": "2d-te",
+      "parent": 690,
+      "count": 9
+    },
+    {
+      "id": 688,
+      "name": "3D-TE",
+      "slug": "3d-te",
+      "parent": 244,
+      "count": 10
+    },
+    {
+      "id": 689,
+      "name": "4D-TE",
+      "slug": "4d-te",
+      "parent": 245,
+      "count": 9
+    },
+    {
+      "id": 690,
+      "name": "2D",
+      "slug": "2d-insert-drill-bodies",
+      "parent": 44,
+      "count": 0
+    }
+  ],
+  "selectedProducts": [
+    {
+      "id": 3940,
+      "sku": "",
+      "name": "SF-BR-2.5D-C20 Сверло со сменной пластиной",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 3989,
+      "sku": "",
+      "name": "TPDB-16-3 Корончатое сверло",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 3990,
+      "sku": "",
+      "name": "TPDB-20-3 Корончатое сверло",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 3991,
+      "sku": "",
+      "name": "TPDB-25-3 Корончатое сверло",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "7906",
+      "regular_price": ""
+    },
+    {
+      "id": 3992,
+      "sku": "",
+      "name": "TPDB240-320-32-3 Корпус сверла 3D",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1000",
+      "regular_price": ""
+    },
+    {
+      "id": 4118,
+      "sku": "HLD125-135-16A-C",
+      "name": "HLD125-135-16A-C Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4122,
+      "sku": "HLD136-145-16A-B",
+      "name": "HLD136-145-16A-B Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4126,
+      "sku": "HLD146-156-16A-A",
+      "name": "HLD146-156-16A-A Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4180,
+      "sku": "",
+      "name": "TE13-14.5-2D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "1101.66",
+      "regular_price": ""
+    },
+    {
+      "id": 4332,
+      "sku": "HLD159-180-20A-1",
+      "name": "HLD159-180-20A-1 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4336,
+      "sku": "HLD183-198-25A-2",
+      "name": "HLD183-198-25A-2 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4340,
+      "sku": "HLD200-220-25A-3",
+      "name": "HLD200-220-25A-3 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4344,
+      "sku": "HLD222-240-25A-4",
+      "name": "HLD222-240-25A-4 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4348,
+      "sku": "HLD245-260-32A-5",
+      "name": "HLD245-260-32A-5 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4352,
+      "sku": "HLD262-280-32A-6",
+      "name": "HLD262-280-32A-6 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4356,
+      "sku": "HLD281-300-32A-7",
+      "name": "HLD281-300-32A-7 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4360,
+      "sku": "HLD302-320-32A-8",
+      "name": "HLD302-320-32A-8 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4364,
+      "sku": "HLD325-360-40A-9",
+      "name": "HLD325-360-40A-9 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4368,
+      "sku": "HLD370-400-40A-10",
+      "name": "HLD370-400-40A-10 Корпус корончатого сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4372,
+      "sku": "HLD125-135-16A-7D-C",
+      "name": "HLD125-135-16A-7D-C Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4373,
+      "sku": "HLD136-145-16A-7D-B",
+      "name": "HLD136-145-16A-7D-B Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4374,
+      "sku": "HLD146-156-16A-7D-A",
+      "name": "HLD146-156-16A-7D-A Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4375,
+      "sku": "HLD159-180-20A-7D-1",
+      "name": "HLD159-180-20A-7D-1 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4376,
+      "sku": "HLD183-198-25A-7D-2",
+      "name": "HLD183-198-25A-7D-2 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4377,
+      "sku": "HLD200-220-25A-7D-3",
+      "name": "HLD200-220-25A-7D-3 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4378,
+      "sku": "HLD222-240-25A-7D-4",
+      "name": "HLD222-240-25A-7D-4 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4379,
+      "sku": "HLD245-260-32A-7D-5",
+      "name": "HLD245-260-32A-7D-5 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4380,
+      "sku": "HLD262-280-32A-7D-6",
+      "name": "HLD262-280-32A-7D-6 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4381,
+      "sku": "HLD281-300-32A-7D-7",
+      "name": "HLD281-300-32A-7D-7 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4382,
+      "sku": "HLD302-320-32A-7D-8",
+      "name": "HLD302-320-32A-7D-8 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4383,
+      "sku": "HLD325-360-40A-7D-9",
+      "name": "HLD325-360-40A-7D-9 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4384,
+      "sku": "HLD370-400-40A-7D-10",
+      "name": "HLD370-400-40A-7D-10 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4385,
+      "sku": "HLD125-135-16A-10D-C",
+      "name": "HLD125-135-16A-10D-C Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4386,
+      "sku": "HLD136-145-16A-10D-B",
+      "name": "HLD136-145-16A-10D-B Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4387,
+      "sku": "HLD146-156-16A-10D-A",
+      "name": "HLD146-156-16A-10D-A Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4388,
+      "sku": "HLD159-180-20A-10D-1",
+      "name": "HLD159-180-20A-10D-1 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4389,
+      "sku": "HLD183-198-25A-10D-2",
+      "name": "HLD183-198-25A-10D-2 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4390,
+      "sku": "HLD200-220-25A-10D-3",
+      "name": "HLD200-220-25A-10D-3 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4391,
+      "sku": "HLD222-240-25A-10D-4",
+      "name": "HLD222-240-25A-10D-4 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4392,
+      "sku": "HLD245-260-32A-10D-5",
+      "name": "HLD245-260-32A-10D-5 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4393,
+      "sku": "HLD262-280-32A-10D-6",
+      "name": "HLD262-280-32A-10D-6 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4394,
+      "sku": "HLD281-300-32A-10D-7",
+      "name": "HLD281-300-32A-10D-7 Корпус корончатого сверла",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4395,
+      "sku": "HLD302-320-32A-10D-8",
+      "name": "HLD302-320-32A-10D-8 Корончатое сверло",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4396,
+      "sku": "HLD325-360-40A-10D-9",
+      "name": "HLD325-360-40A-10D-9 Корончатое сверло",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4397,
+      "sku": "HLD370-400-40A-10D-10",
+      "name": "HLD370-400-40A-10D-10 Корончатое сверло",
+      "type": "simple",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": "1680"
+    },
+    {
+      "id": 4398,
+      "sku": "HLC-DS28",
+      "name": "HLC DS28 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4407,
+      "sku": "HLC-DS32",
+      "name": "HLC DS32 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4416,
+      "sku": "HLC-DS36",
+      "name": "HLC DS36 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4425,
+      "sku": "HLC-DS40",
+      "name": "HLC DS40 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4443,
+      "sku": "HLC-DS45",
+      "name": "HLC DS45 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4454,
+      "sku": "HLC-DS50",
+      "name": "HLC DS50 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4467,
+      "sku": "HLC-DS56",
+      "name": "HLC DS56 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4476,
+      "sku": "HLC-DS63",
+      "name": "HLC DS63 Насадная головка",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4484,
+      "sku": "HLC-DRILL-3xD",
+      "name": "HLC drill 3xD Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4493,
+      "sku": "HLC-DRILL-5xD",
+      "name": "HLC drill 5xD Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4502,
+      "sku": "HLC-DRILL-8xD",
+      "name": "HLC drill 8xD Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4511,
+      "sku": "HLC-DRILL-10xD",
+      "name": "HLC drill 10xD Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "1680",
+      "regular_price": ""
+    },
+    {
+      "id": 4526,
+      "sku": "HLD-SPARE-WRENCH",
+      "name": "HLD Запасной ключ",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        },
+        {
+          "id": 30,
+          "name": "Специальный инструмент"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 4552,
+      "sku": "HLD-SPECIAL-SCREWS",
+      "name": "HLD Специальные винты с двойной резьбой",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        },
+        {
+          "id": 30,
+          "name": "Специальный инструмент"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 4593,
+      "sku": "TPD100B~109B",
+      "name": "TPDB 100-16-3 / TPDB 105-16-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4597,
+      "sku": "TPD110B~119B",
+      "name": "TPDB 110-16-3 / TPDB 115-16-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4601,
+      "sku": "TPD120B~129B",
+      "name": "TPDB 120-16-3 / TPDB 125-16-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4605,
+      "sku": "TPD130B~139B",
+      "name": "TPDB 130-16-3 / TPDB 135-16-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4609,
+      "sku": "TPD140B~149B",
+      "name": "TPDB 140-16-3 / TPDB 145-16-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4613,
+      "sku": "TPD150B~159B",
+      "name": "TPDB 150-20-3 / TPDB 155-20-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "7247",
+      "regular_price": ""
+    },
+    {
+      "id": 4617,
+      "sku": "TPD160B~169B",
+      "name": "TPDB 160-20-3 / TPDB 165-20-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4621,
+      "sku": "TPD170B~179B",
+      "name": "TPDB 170-20-3 / TPDB 175-20-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "6588",
+      "regular_price": ""
+    },
+    {
+      "id": 4625,
+      "sku": "TPD180B~189B",
+      "name": "TPDB 180-25-3 / TPDB 185-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "7906",
+      "regular_price": ""
+    },
+    {
+      "id": 4629,
+      "sku": "TPD190B~199B",
+      "name": "TPDB 190-25-3 / TPDB 195-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "7906",
+      "regular_price": ""
+    },
+    {
+      "id": 4633,
+      "sku": "TPD200B~209B",
+      "name": "TPDB 200-25-3 / TPDB 205-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "8564",
+      "regular_price": ""
+    },
+    {
+      "id": 4637,
+      "sku": "TPD210B~219B",
+      "name": "TPDB 210-25-3 / TPDB 215-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "8564",
+      "regular_price": ""
+    },
+    {
+      "id": 4641,
+      "sku": "TPD220B~229B",
+      "name": "TPDB 220-25-3 / TPDB 225-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "8564",
+      "regular_price": ""
+    },
+    {
+      "id": 4645,
+      "sku": "TPD230B~239B",
+      "name": "TPDB 230-25-3 / TPDB 235-25-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "8564",
+      "regular_price": ""
+    },
+    {
+      "id": 4649,
+      "sku": "TPD240B~249B",
+      "name": "TPDB 240-32-3 / TPDB 245-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "9882",
+      "regular_price": ""
+    },
+    {
+      "id": 4653,
+      "sku": "TPD250B~259B",
+      "name": "TPDB 250-32-3 / TPDB 255-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "9882",
+      "regular_price": ""
+    },
+    {
+      "id": 4657,
+      "sku": "TPD260B~269B",
+      "name": "TPDB 260-32-3 / TPDB 260-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "13176",
+      "regular_price": ""
+    },
+    {
+      "id": 4661,
+      "sku": "TPD270B~279B",
+      "name": "TPDB 270-32-3 / TPDB 270-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "13176",
+      "regular_price": ""
+    },
+    {
+      "id": 4665,
+      "sku": "TPD280B~289B",
+      "name": "TPDB 280-32-3 / TPDB 280-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "18446",
+      "regular_price": ""
+    },
+    {
+      "id": 4669,
+      "sku": "TPD290B~299B",
+      "name": "TPDB 290-32-3 / TPDB 290-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "18446",
+      "regular_price": ""
+    },
+    {
+      "id": 4673,
+      "sku": "TPD300B~309B",
+      "name": "TPDB 300-32-8 / TPDB 300-32-3 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "26352",
+      "regular_price": ""
+    },
+    {
+      "id": 4677,
+      "sku": "TPD310B~319B",
+      "name": "TPDB320-32 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "26352",
+      "regular_price": ""
+    },
+    {
+      "id": 4681,
+      "sku": "TPD320B~329B",
+      "name": "TPDB 320-32-3 / TPDB 320-32-8 Корпус сверла",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 45,
+          "name": "Корпуса сверл со сменными головками"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "26352",
+      "regular_price": ""
+    },
+    {
+      "id": 6919,
+      "sku": "TPD-PLATES",
+      "name": "TPD Сменные пластины для корпусов TPDB",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 6943,
+      "sku": "HLD-PLATES",
+      "name": "HLD Сменные корончатые пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 7033,
+      "sku": "TE-PLATES",
+      "name": "TE Сменные пластины XOMT/SPMT",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 7052,
+      "sku": "HLC-PLATES",
+      "name": "HLC Сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 8071,
+      "sku": "SPMG-PLATES",
+      "name": "SPMG Сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 8136,
+      "sku": "WCMT-PLATES",
+      "name": "WCMT Сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 9101,
+      "sku": "WDXT-PLATES",
+      "name": "WDXT Сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 9450,
+      "sku": "SOMT-PLATES",
+      "name": "SOMT Сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 9970,
+      "sku": "880N-PLATES",
+      "name": "880N Внутренние сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 9980,
+      "sku": "880E-PLATES",
+      "name": "880E Наружные сменные пластины",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Пластины"
+        },
+        {
+          "id": 16,
+          "name": "Точение"
+        }
+      ],
+      "price": "1111",
+      "regular_price": ""
+    },
+    {
+      "id": 9990,
+      "sku": "880-120-135-3D",
+      "name": "880-12.0-13.5-3D — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 9999,
+      "sku": "880-140-160-3D-C25",
+      "name": "880-14.0-16.0-3D-C25 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10010,
+      "sku": "880-165-195-3D-C25",
+      "name": "880-16.5-19.5-3D-C25 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10025,
+      "sku": "880-200-235-3D-C25",
+      "name": "880-20.0-23.5-3D-C25 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10042,
+      "sku": "880-240-295-3D",
+      "name": "880-24.0-29.5-3D — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10157,
+      "sku": "880-300-350-3D-C32",
+      "name": "880-30.0-35.0-3D-C32 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10174,
+      "sku": "880-360-420-3D",
+      "name": "880-36.0-42.0-3D — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10189,
+      "sku": "880-430-500-3D-C40",
+      "name": "880-43.0-50.0-3D-C40 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 244,
+          "name": "3D"
+        },
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10206,
+      "sku": "880-510-630-3D-C40",
+      "name": "880-51.0-63.0-3D-C40 — Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 44,
+          "name": "Корпуса сверл со сменными пластинами"
+        },
+        {
+          "id": 27,
+          "name": "Обработка отверстий"
+        }
+      ],
+      "price": "",
+      "regular_price": ""
+    },
+    {
+      "id": 10278,
+      "sku": "",
+      "name": "TE15-16.5-2D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "13219.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10287,
+      "sku": "",
+      "name": "TE16.5-20-2D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "13219.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10302,
+      "sku": "",
+      "name": "TE20.5-23.5-2D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "18446.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10317,
+      "sku": "",
+      "name": "TE24-31-2D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "21520.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10361,
+      "sku": "",
+      "name": "TE32-35-2D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "24595.20",
+      "regular_price": ""
+    },
+    {
+      "id": 10370,
+      "sku": "",
+      "name": "TE36-42-2D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "33818.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10399,
+      "sku": "",
+      "name": "TE43-50-2D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10437,
+      "sku": "",
+      "name": "TE51-60-2D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 687,
+          "name": "2D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10465,
+      "sku": "",
+      "name": "TE13-13.5-3D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "12605.04",
+      "regular_price": ""
+    },
+    {
+      "id": 10475,
+      "sku": "",
+      "name": "TE14-16-3D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "5313.60",
+      "regular_price": ""
+    },
+    {
+      "id": 10486,
+      "sku": "",
+      "name": "TE16.5-19.5-3D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "13219.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10501,
+      "sku": "",
+      "name": "TE20-23.5-3D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "18446.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10518,
+      "sku": "",
+      "name": "TE24-29.5-3D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "21520.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10547,
+      "sku": "",
+      "name": "TE24-29.5-3D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "21520.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10572,
+      "sku": "",
+      "name": "TE30-35-3D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "24595.20",
+      "regular_price": ""
+    },
+    {
+      "id": 10585,
+      "sku": "",
+      "name": "TE36-42-3D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "33818.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10600,
+      "sku": "",
+      "name": "TE43-50-3D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10617,
+      "sku": "",
+      "name": "TE51-60-3D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 688,
+          "name": "3D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10638,
+      "sku": "",
+      "name": "TE13-13.5-4D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "12605.04",
+      "regular_price": ""
+    },
+    {
+      "id": 10653,
+      "sku": "",
+      "name": "TE14-16-4D-C20 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "5788.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10664,
+      "sku": "",
+      "name": "TE16.5-19.5-4D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "13219.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10677,
+      "sku": "",
+      "name": "TE20-23.5-4D-C25 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "18446.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10694,
+      "sku": "",
+      "name": "TE24-29.5-4D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "21520.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10719,
+      "sku": "",
+      "name": "TE30-35-4D-C32 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "24595.20",
+      "regular_price": ""
+    },
+    {
+      "id": 10732,
+      "sku": "",
+      "name": "TE36-42-4D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "33818.40",
+      "regular_price": ""
+    },
+    {
+      "id": 10747,
+      "sku": "",
+      "name": "TE43-50-4D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    },
+    {
+      "id": 10764,
+      "sku": "",
+      "name": "TE51-60-4D-C40 Корпуса сверл со сменными пластинами",
+      "type": "variable",
+      "catalog_visibility": "visible",
+      "categories": [
+        {
+          "id": 689,
+          "name": "4D-TE"
+        }
+      ],
+      "price": "36892.80",
+      "regular_price": ""
+    }
+  ]
+}

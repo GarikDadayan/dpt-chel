@@ -1,0 +1,211 @@
+{
+  "dryRun": true,
+  "priceRows": 613,
+  "productsOnSite": 600,
+  "variationsOnSite": 1664,
+  "matches": 39,
+  "productMatches": 0,
+  "variationMatches": 39,
+  "sample": [
+    {
+      "kind": "variation",
+      "id": 4031,
+      "parentId": 3992,
+      "sku": "TPDB 320-32-3",
+      "source_sku": "TPDB320-32A-3D",
+      "old_price": "1476",
+      "new_price": "26352",
+      "price_cny": "2196"
+    },
+    {
+      "kind": "variation",
+      "id": 4030,
+      "parentId": 3992,
+      "sku": "TPDB 310-32-3",
+      "source_sku": "TPDB310-32A-3D",
+      "old_price": "1680",
+      "new_price": "26352",
+      "price_cny": "2196"
+    },
+    {
+      "kind": "variation",
+      "id": 4029,
+      "parentId": 3992,
+      "sku": "TPDB 300-32-3",
+      "source_sku": "TPDB300-32A-3D",
+      "old_price": "1680",
+      "new_price": "26352",
+      "price_cny": "2196"
+    },
+    {
+      "kind": "variation",
+      "id": 4028,
+      "parentId": 3992,
+      "sku": "TPDB 290-32-3",
+      "source_sku": "TPDB290-32A-3D",
+      "old_price": "1680",
+      "new_price": "18446",
+      "price_cny": "1537.17"
+    },
+    {
+      "kind": "variation",
+      "id": 4027,
+      "parentId": 3992,
+      "sku": "TPDB 280-32-3",
+      "source_sku": "TPDB280-32A-3D",
+      "old_price": "1680",
+      "new_price": "18446",
+      "price_cny": "1537.17"
+    },
+    {
+      "kind": "variation",
+      "id": 4026,
+      "parentId": 3992,
+      "sku": "TPDB 270-32-3",
+      "source_sku": "TPDB270-32A-3D",
+      "old_price": "1680",
+      "new_price": "13176",
+      "price_cny": "1098"
+    },
+    {
+      "kind": "variation",
+      "id": 4025,
+      "parentId": 3992,
+      "sku": "TPDB 260-32-3",
+      "source_sku": "TPDB260-32A-3D",
+      "old_price": "1680",
+      "new_price": "13176",
+      "price_cny": "1098"
+    },
+    {
+      "kind": "variation",
+      "id": 4024,
+      "parentId": 3992,
+      "sku": "TPDB 255-32-3",
+      "source_sku": "TPDB255-32A-3D",
+      "old_price": "1680",
+      "new_price": "9882",
+      "price_cny": "823.5"
+    },
+    {
+      "kind": "variation",
+      "id": 4023,
+      "parentId": 3992,
+      "sku": "TPDB 250-32-3",
+      "source_sku": "TPDB250-32A-3D",
+      "old_price": "1680",
+      "new_price": "9882",
+      "price_cny": "823.5"
+    },
+    {
+      "kind": "variation",
+      "id": 4022,
+      "parentId": 3992,
+      "sku": "TPDB 245-32-3",
+      "source_sku": "TPDB245-32A-3D",
+      "old_price": "5196",
+      "new_price": "9882",
+      "price_cny": "823.5"
+    },
+    {
+      "kind": "variation",
+      "id": 4021,
+      "parentId": 3992,
+      "sku": "TPDB 240-32-3",
+      "source_sku": "TPDB240-32A-3D",
+      "old_price": "1680",
+      "new_price": "9882",
+      "price_cny": "823.5"
+    },
+    {
+      "kind": "variation",
+      "id": 4020,
+      "parentId": 3991,
+      "sku": "TPDB 235-25-3",
+      "source_sku": "TPDB235-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4019,
+      "parentId": 3991,
+      "sku": "TPDB 230-25-3",
+      "source_sku": "TPDB230-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4018,
+      "parentId": 3991,
+      "sku": "TPDB 225-25-3",
+      "source_sku": "TPDB225-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4017,
+      "parentId": 3991,
+      "sku": "TPDB 220-25-3",
+      "source_sku": "TPDB220-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4016,
+      "parentId": 3991,
+      "sku": "TPDB 215-25-3",
+      "source_sku": "TPDB215-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4015,
+      "parentId": 3991,
+      "sku": "TPDB 210-25-3",
+      "source_sku": "TPDB210-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4014,
+      "parentId": 3991,
+      "sku": "TPDB 205-25-3",
+      "source_sku": "TPDB205-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4013,
+      "parentId": 3991,
+      "sku": "TPDB 200-25-3",
+      "source_sku": "TPDB200-25A-3D",
+      "old_price": "1680",
+      "new_price": "8564",
+      "price_cny": "713.67"
+    },
+    {
+      "kind": "variation",
+      "id": 4012,
+      "parentId": 3991,
+      "sku": "TPDB 195-25-3",
+      "source_sku": "TPDB195-25A-3D",
+      "old_price": "1680",
+      "new_price": "7906",
+      "price_cny": "658.83"
+    }
+  ]
+}

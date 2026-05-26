@@ -1,0 +1,1198 @@
+[
+  {
+    "id": 7372,
+    "name": "WC14.0-19.5-3D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7397,
+    "name": "WC20.0-24.5-3D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7418,
+    "name": "WC25.0-30.5-3D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7443,
+    "name": "WC31.0-32.5-3D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7528,
+    "name": "WC33.0-41.0-3D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7580,
+    "name": "WC42.0-60.0-3D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7619,
+    "name": "WC61.0-85.0-3D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 244,
+        "name": "3D",
+        "slug": "3d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7671,
+    "name": "WC14.0-19.5-4D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7696,
+    "name": "WC20.0-23.5-4D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7713,
+    "name": "WC24.0-30.5-4D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7742,
+    "name": "WC31.0-41.0-4D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7783,
+    "name": "WC42.0-60.0-4D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7822,
+    "name": "WC61.0-75.0-4D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 245,
+        "name": "4D",
+        "slug": "4d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7862,
+    "name": "WC15.0-19.0-5D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 246,
+        "name": "5D",
+        "slug": "5d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7873,
+    "name": "WC20.0-24.0-5D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 246,
+        "name": "5D",
+        "slug": "5d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7884,
+    "name": "WC25.0-30.0-5D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 246,
+        "name": "5D",
+        "slug": "5d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7897,
+    "name": "WC31.0-41.0-5D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 246,
+        "name": "5D",
+        "slug": "5d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 7939,
+    "name": "WC42.0-60.0-5D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 246,
+        "name": "5D",
+        "slug": "5d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 8009,
+    "name": "WC22.0-24.0-6D-C25 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 247,
+        "name": "6D",
+        "slug": "6d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 8016,
+    "name": "WC24.0-30.0-6D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 247,
+        "name": "6D",
+        "slug": "6d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 8029,
+    "name": "WC31.0-41.0-6D-C32 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 247,
+        "name": "6D",
+        "slug": "6d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 8052,
+    "name": "WC42.0-50.0-6D-C40 Корпуса сверл со сменными пластинами",
+    "old_category": 248,
+    "categories_before": [
+      {
+        "id": 247,
+        "name": "6D",
+        "slug": "6d"
+      },
+      {
+        "id": 248,
+        "name": "Корпуса сверл под пластины ISO",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%bf%d0%be%d0%b4-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 3989,
+    "name": "TPDB-16-3 Корончатое сверло",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 44,
+        "name": "Корпуса сверл со сменными пластинами",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 3990,
+    "name": "TPDB-20-3 Корончатое сверло",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 44,
+        "name": "Корпуса сверл со сменными пластинами",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 3991,
+    "name": "TPDB-25-3 Корончатое сверло",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 44,
+        "name": "Корпуса сверл со сменными пластинами",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d0%bf%d0%bb%d0%b0%d1%81%d1%82%d0%b8%d0%bd"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 3992,
+    "name": "TPDB240-320-32-3 Корпус сверла 3D",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4593,
+    "name": "TPDB 100-16-3 / TPDB 105-16-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4597,
+    "name": "TPDB 110-16-3 / TPDB 115-16-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4601,
+    "name": "TPDB 120-16-3 / TPDB 125-16-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4605,
+    "name": "TPDB 130-16-3 / TPDB 135-16-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4609,
+    "name": "TPDB 140-16-3 / TPDB 145-16-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4613,
+    "name": "TPDB 150-20-3 / TPDB 155-20-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4617,
+    "name": "TPDB 160-20-3 / TPDB 165-20-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4621,
+    "name": "TPDB 170-20-3 / TPDB 175-20-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4625,
+    "name": "TPDB 180-25-3 / TPDB 185-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4629,
+    "name": "TPDB 190-25-3 / TPDB 195-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4633,
+    "name": "TPDB 200-25-3 / TPDB 205-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4637,
+    "name": "TPDB 210-25-3 / TPDB 215-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4641,
+    "name": "TPDB 220-25-3 / TPDB 225-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4645,
+    "name": "TPDB 230-25-3 / TPDB 235-25-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4649,
+    "name": "TPDB 240-32-3 / TPDB 245-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4653,
+    "name": "TPDB 250-32-3 / TPDB 255-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4657,
+    "name": "TPDB 260-32-3 / TPDB 260-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4661,
+    "name": "TPDB 270-32-3 / TPDB 270-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4665,
+    "name": "TPDB 280-32-3 / TPDB 280-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4669,
+    "name": "TPDB 290-32-3 / TPDB 290-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4673,
+    "name": "TPDB 300-32-8 / TPDB 300-32-3 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4677,
+    "name": "TPDB320-32 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 4681,
+    "name": "TPDB 320-32-3 / TPDB 320-32-8 Корпус сверла",
+    "old_category": 48,
+    "categories_before": [
+      {
+        "id": 48,
+        "name": "Корпуса сверл со сменными головками (крепление винтом сбоку)",
+        "slug": "%d0%ba%d0%be%d1%80%d0%bf%d1%83%d1%81%d0%b0-%d1%81%d0%b2%d0%b5%d1%80%d0%bb-%d1%81%d0%be-%d1%81%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d0%b2%d0%ba%d0%b0%d0%bc%d0%b8-%d0%ba"
+      },
+      {
+        "id": 27,
+        "name": "Обработка отверстий",
+        "slug": "%d1%81%d0%b2%d0%b5%d1%80%d0%bb%d0%b0"
+      }
+    ]
+  },
+  {
+    "id": 1564,
+    "name": "Цанговый патрон ISO40 ER16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1571,
+    "name": "Цанговый патрон ISO40 ER20",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1575,
+    "name": "Цанговый патрон ISO40 ER25",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1579,
+    "name": "Цанговый патрон ISO40 ER32",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1583,
+    "name": "Цанговый патрон ISO40 ER40",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1587,
+    "name": "Цанговый патрон ISO50 ER16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1591,
+    "name": "Цанговый патрон ISO50 ER20",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1629,
+    "name": "Фрезерный патрон ISO40 EM6",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1633,
+    "name": "Фрезерный патрон ISO40 EM8",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1637,
+    "name": "Фрезерный патрон ISO40 EM10",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1641,
+    "name": "Фрезерный патрон ISO40 EM12",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1645,
+    "name": "Фрезерный патрон ISO40 EM16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1649,
+    "name": "Фрезерный патрон ISO40 EM20",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1657,
+    "name": "Фрезерный патрон ISO50 EM6",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1662,
+    "name": "Фрезерный патрон ISO50 EM8",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1666,
+    "name": "Фрезерный патрон ISO50 EM10",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1670,
+    "name": "Фрезерный патрон ISO50 EM12",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1674,
+    "name": "Фрезерный патрон ISO50 EM16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1678,
+    "name": "Фрезерный патрон ISO50 EM20",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1682,
+    "name": "Термоусадочный патрон ISO40 SF6",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1686,
+    "name": "Термоусадочный патрон ISO40 SF8",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1690,
+    "name": "Термоусадочный патрон ISO40 SF10",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1694,
+    "name": "Термоусадочный патрон ISO40 SF12",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1698,
+    "name": "Термоусадочный патрон ISO40 SF16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1706,
+    "name": "Термоусадочный патрон ISO50 SF8",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1710,
+    "name": "Термоусадочный патрон ISO50 SF10",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1714,
+    "name": "Термоусадочный патрон ISO50 SF12",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1718,
+    "name": "Термоусадочный патрон ISO50 SF16",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  },
+  {
+    "id": 1727,
+    "name": "Термоусадочный патрон ISO50 SF6",
+    "old_category": 111,
+    "categories_before": [
+      {
+        "id": 111,
+        "name": "Патроны ISO",
+        "slug": "%d0%bf%d0%b0%d1%82%d1%80%d0%be%d0%bd%d1%8b-iso"
+      }
+    ]
+  }
+]

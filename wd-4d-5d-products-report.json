@@ -1,0 +1,96 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "action": "created",
+      "id": 9236,
+      "name": "WD13.0-15.0-4D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 10,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9247,
+      "name": "WD15.5-18.0-4D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 12,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9260,
+      "name": "WD18.5-22.0-4D — Корпуса сверл со сменными пластинами",
+      "variations": 16,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9277,
+      "name": "WD22.5-28.5-4D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 26,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9304,
+      "name": "WD29.0-37.0-4D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 20,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9328,
+      "name": "WD38.0-44.0-4D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 14,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9347,
+      "name": "WD45.0-54.0-4D-C40 — Корпуса сверл со сменными пластинами",
+      "variations": 20,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9368,
+      "name": "WD15.0-18.0-5D-C25 — Корпуса сверл со сменными пластинами",
+      "variations": 8,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9378,
+      "name": "WD19.0-22.0-5D — Корпуса сверл со сменными пластинами",
+      "variations": 8,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9387,
+      "name": "WD23.0-28.0-5D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 12,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9400,
+      "name": "WD29.0-36.0-5D-C32 — Корпуса сверл со сменными пластинами",
+      "variations": 16,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9417,
+      "name": "WD37.0-45.0-5D — Корпуса сверл со сменными пластинами",
+      "variations": 18,
+      "images": 0
+    },
+    {
+      "action": "created",
+      "id": 9436,
+      "name": "WD46.0-50.0-5D-C40 — Корпуса сверл со сменными пластинами",
+      "variations": 10,
+      "images": 0
+    }
+  ]
+}

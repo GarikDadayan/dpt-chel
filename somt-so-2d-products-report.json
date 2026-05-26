@@ -1,0 +1,59 @@
+{
+  "apply": true,
+  "report": [
+    {
+      "action": "created",
+      "id": 9450,
+      "name": "SOMT Сменные пластины",
+      "variations": 9
+    },
+    {
+      "action": "created",
+      "id": 9460,
+      "name": "SO15.5-16.0-2D-C20-SOMT05 — Корпуса сверл со сменными пластинами",
+      "variations": 4
+    },
+    {
+      "action": "created",
+      "id": 9465,
+      "name": "SO16.5-19.0-2D-C25-SOMT06 — Корпуса сверл со сменными пластинами",
+      "variations": 12
+    },
+    {
+      "action": "created",
+      "id": 9478,
+      "name": "SO19.5-22.0-2D-C25-SOMT07 — Корпуса сверл со сменными пластинами",
+      "variations": 12
+    },
+    {
+      "action": "created",
+      "id": 9491,
+      "name": "SO22.5-26.0-2D-SOMT08 — Корпуса сверл со сменными пластинами",
+      "variations": 16
+    },
+    {
+      "action": "created",
+      "id": 9508,
+      "name": "SO26.5-31.0-2D-C32-SOMT09 — Корпуса сверл со сменными пластинами",
+      "variations": 20
+    },
+    {
+      "action": "created",
+      "id": 9529,
+      "name": "SO31.5-37.0-2D-C32-SOMT11 — Корпуса сверл со сменными пластинами",
+      "variations": 14
+    },
+    {
+      "action": "created",
+      "id": 9544,
+      "name": "SO38.0-42.0-2D-C32-SOMT13 — Корпуса сверл со сменными пластинами",
+      "variations": 10
+    },
+    {
+      "action": "created",
+      "id": 9555,
+      "name": "SO43.0-50.0-2D-C32-SOMT15 — Корпуса сверл со сменными пластинами",
+      "variations": 16
+    }
+  ]
+}

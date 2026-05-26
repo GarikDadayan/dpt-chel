@@ -1,0 +1,10 @@
+{
+  "id_base": "custom_html",
+  "sidebar": "shopire-footer-widget-4",
+  "instance": {
+    "raw": {
+      "title": "",
+      "content": "<style>\n/* Product page: quantity next to cart button */\n.single-product .woocommerce-variation-add-to-cart {\n  display: grid !important;\n  grid-template-columns: 96px minmax(0, 1fr) !important;\n  gap: 12px !important;\n  align-items: stretch !important;\n}\n\n.single-product .woocommerce-variation-add-to-cart .quantity {\n  margin: 0 !important;\n}\n\n.single-product .woocommerce-variation-add-to-cart .quantity .qty {\n  width: 96px !important;\n  height: 50px !important;\n  min-height: 50px !important;\n  text-align: center !important;\n  border-radius: 12px !important;\n  border: 1px solid #dfe4ec !important;\n  font-size: 16px !important;\n  font-weight: 800 !important;\n  color: #17273b !important;\n  background: #fff !important;\n}\n\n.single-product .woocommerce-variation-add-to-cart .single_add_to_cart_button {\n  width: 100% !important;\n  min-height: 50px !important;\n  margin: 0 !important;\n  border-radius: 12px !important;\n  background: #ff6a00 !important;\n  box-shadow: 0 12px 24px rgba(255, 106, 0, .22) !important;\n}\n\n@media (max-width: 520px) {\n  .single-product .woocommerce-variation-add-to-cart {\n    grid-template-columns: 1fr !important;\n  }\n\n  .single-product .woocommerce-variation-add-to-cart .quantity .qty {\n    width: 100% !important;\n  }\n}\n\n</style>"
+    }
+  }
+}

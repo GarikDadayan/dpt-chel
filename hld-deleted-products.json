@@ -1,0 +1,62 @@
+[
+  {
+    "id": 4130,
+    "sku": "HLD159-180-20A-1",
+    "name": "HLD159-180-20A-1 Crown Drill",
+    "deleted": 4130
+  },
+  {
+    "id": 4134,
+    "sku": "HLD183-198-25A-2",
+    "name": "HLD183-198-25A-2 Crown Drill",
+    "deleted": 4134
+  },
+  {
+    "id": 4138,
+    "sku": "HLD200-220-25A-3",
+    "name": "HLD200-220-25A-3 Crown Drill",
+    "deleted": 4138
+  },
+  {
+    "id": 4142,
+    "sku": "HLD222-240-25A-4",
+    "name": "HLD222-240-25A-4 Crown Drill",
+    "deleted": 4142
+  },
+  {
+    "id": 4146,
+    "sku": "HLD245-260-32A-5",
+    "name": "HLD245-260-32A-5 Crown Drill",
+    "deleted": 4146
+  },
+  {
+    "id": 4150,
+    "sku": "HLD262-280-32A-6",
+    "name": "HLD262-280-32A-6 Crown Drill",
+    "deleted": 4150
+  },
+  {
+    "id": 4154,
+    "sku": "HLD281-300-32A-7",
+    "name": "HLD281-300-32A-7 Crown Drill",
+    "deleted": 4154
+  },
+  {
+    "id": 4158,
+    "sku": "HLD302-320-32A-8",
+    "name": "HLD302-320-32A-8 Crown Drill",
+    "deleted": 4158
+  },
+  {
+    "id": 4162,
+    "sku": "HLD325-360-40A-9",
+    "name": "HLD325-360-40A-9 Crown Drill",
+    "deleted": 4162
+  },
+  {
+    "id": 4166,
+    "sku": "HLD370-400-40A-10",
+    "name": "HLD370-400-40A-10 Crown Drill",
+    "deleted": 4166
+  }
+]
