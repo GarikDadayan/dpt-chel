@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DPT Stage 1 Site Refresh
  * Description: Stage 1 visual refresh for header, catalog, homepage, and WooCommerce listing polish.
- * Version: 1.9.37
+ * Version: 1.9.38
  */
 
 if (!defined('ABSPATH')) {
@@ -15,23 +15,64 @@ function dpt_stage1_asset_url($file)
 }
 
 add_action('wp_enqueue_scripts', static function () {
-    if (is_front_page() || is_page(3848) || is_tax('product_cat') || is_singular('product')) {
+    $is_wc_account_stack = function_exists('is_cart') && (is_cart() || is_checkout() || is_account_page());
+    if (is_front_page() || is_page(3848) || is_tax('product_cat') || is_singular('product') || $is_wc_account_stack) {
         wp_enqueue_style(
             'dpt-stage1-site-refresh',
             dpt_stage1_asset_url('dpt-stage1-site-refresh.css'),
             array(),
-            '1.9.37'
+            '1.9.38'
         );
 
         wp_enqueue_script(
             'dpt-stage1-site-refresh',
             dpt_stage1_asset_url('dpt-stage1-site-refresh.js'),
             array(),
-            '1.9.37',
+            '1.9.38',
             true
         );
     }
 }, 120);
+
+add_action('init', static function () {
+    if (!function_exists('wc_get_page_id')) {
+        return;
+    }
+
+    $my_account_page_id = (int) wc_get_page_id('myaccount');
+    if ($my_account_page_id <= 0 || get_post_status($my_account_page_id) !== 'publish') {
+        $existing = get_page_by_path('my-account');
+        if ($existing instanceof WP_Post) {
+            $my_account_page_id = (int) $existing->ID;
+        } else {
+            $my_account_page_id = wp_insert_post(array(
+                'post_title' => 'Личный кабинет',
+                'post_name' => 'my-account',
+                'post_type' => 'page',
+                'post_status' => 'publish',
+                'post_content' => '[woocommerce_my_account]',
+            ));
+        }
+    }
+
+    if ($my_account_page_id > 0) {
+        update_option('woocommerce_myaccount_page_id', $my_account_page_id);
+    }
+
+    update_option('woocommerce_enable_myaccount_registration', 'yes');
+    update_option('woocommerce_enable_signup_and_login_from_checkout', 'yes');
+    update_option('woocommerce_registration_generate_username', 'yes');
+    update_option('woocommerce_registration_generate_password', 'no');
+}, 20);
+
+add_action('template_redirect', static function () {
+    $request_uri = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim((string) wp_parse_url($request_uri, PHP_URL_PATH), '/');
+    if ($path === 'my-accaunt') {
+        wp_safe_redirect(home_url('/my-account/'), 301);
+        exit;
+    }
+}, 2);
 
 add_action('wp_head', static function () {
     if (!(is_front_page() || is_page(3848) || is_tax('product_cat') || is_singular('product'))) {
@@ -1191,7 +1232,9 @@ function dpt_stage1_request_message($status)
     }
 
     if ($status === 'auth_required') {
-        return '<div class="dpt-form-status dpt-form-status--error">Чтобы оставить заявку, войдите в личный кабинет.</div>';
+        $account_url = function_exists('wc_get_page_permalink') ? wc_get_page_permalink('myaccount') : home_url('/my-account/');
+        $register_url = add_query_arg('register', '1', $account_url);
+        return '<div class="dpt-form-status dpt-form-status--error">Чтобы отправить заявку на подбор инструмента, войдите в личный кабинет.</div><div class="dpt-form-status__actions"><a class="dpt-button dpt-button--small" href="' . esc_url($account_url) . '">Войти</a><a class="dpt-button dpt-button--small dpt-button--ghost dpt-button--ghost-dark" href="' . esc_url($register_url) . '">Зарегистрироваться</a></div>';
     }
 
     return '';
@@ -1245,3 +1288,132 @@ add_action('woocommerce_after_shop_loop_item_title', static function () {
 
     echo '<div class="dpt-loop-sku">SKU: ' . esc_html($product->get_sku()) . '</div>';
 }, 7);
+
+add_action('woocommerce_before_main_content', static function () {
+    if (!(function_exists('is_cart') && (is_cart() || is_checkout() || is_account_page()))) {
+        return;
+    }
+
+    static $rendered = false;
+    if ($rendered) {
+        return;
+    }
+    $rendered = true;
+
+    $context = is_cart() ? 'cart' : (is_checkout() ? 'checkout' : 'account');
+    echo '<div class="dpt-wc-topbar dpt-shell">' . dpt_stage1_render_page_actions($context) . '</div>';
+}, 4);
+
+add_filter('woocommerce_return_to_shop_redirect', static function () {
+    return home_url('/catalog/');
+});
+
+add_action('woocommerce_cart_is_empty', static function () {
+    echo '<div class="dpt-cart-empty"><h2>Корзина пуста</h2><p>Добавьте товары из каталога, чтобы оформить заказ.</p><a class="dpt-button" href="' . esc_url(home_url('/catalog/')) . '">Перейти в каталог</a></div>';
+}, 4);
+
+add_filter('preprocess_comment', static function ($commentdata) {
+    if (!isset($commentdata['comment_post_ID'])) {
+        return $commentdata;
+    }
+
+    $post_id = (int) $commentdata['comment_post_ID'];
+    if ($post_id <= 0 || get_post_type($post_id) !== 'product') {
+        return $commentdata;
+    }
+
+    if (!is_user_logged_in()) {
+        wp_die('Чтобы оставить отзыв, войдите в личный кабинет.');
+    }
+
+    return $commentdata;
+});
+
+add_filter('comment_form_defaults', static function ($defaults) {
+    if (!is_singular('product') || is_user_logged_in()) {
+        return $defaults;
+    }
+
+    $account_url = function_exists('wc_get_page_permalink') ? wc_get_page_permalink('myaccount') : home_url('/my-account/');
+    $register_url = add_query_arg('register', '1', $account_url);
+
+    $defaults['title_reply'] = 'Отзывы';
+    $defaults['must_log_in'] = '<div class="dpt-auth-gate dpt-auth-gate--review"><h3 class="dpt-auth-gate__title">Чтобы оставить отзыв, войдите в личный кабинет</h3><div class="dpt-auth-gate__actions"><a class="dpt-button dpt-button--small" href="' . esc_url($account_url) . '">Войти</a><a class="dpt-button dpt-button--small dpt-button--ghost dpt-button--ghost-dark" href="' . esc_url($register_url) . '">Зарегистрироваться</a></div></div>';
+    $defaults['logged_in_as'] = '';
+
+    return $defaults;
+}, 20);
+
+add_filter('woocommerce_checkout_fields', static function ($fields) {
+    if (!isset($fields['billing'])) {
+        return $fields;
+    }
+
+    if (isset($fields['billing']['billing_first_name'])) {
+        $fields['billing']['billing_first_name']['label'] = 'Имя';
+        $fields['billing']['billing_first_name']['required'] = true;
+    }
+    if (isset($fields['billing']['billing_last_name'])) {
+        $fields['billing']['billing_last_name']['label'] = 'Фамилия';
+        $fields['billing']['billing_last_name']['required'] = true;
+    }
+    if (isset($fields['billing']['billing_phone'])) {
+        $fields['billing']['billing_phone']['label'] = 'Телефон';
+        $fields['billing']['billing_phone']['required'] = true;
+    }
+    if (isset($fields['billing']['billing_email'])) {
+        $fields['billing']['billing_email']['label'] = 'Email';
+        $fields['billing']['billing_email']['required'] = true;
+    }
+    if (isset($fields['billing']['billing_city'])) {
+        $fields['billing']['billing_city']['label'] = 'Город';
+        $fields['billing']['billing_city']['required'] = true;
+    }
+    if (isset($fields['billing']['billing_address_1'])) {
+        $fields['billing']['billing_address_1']['label'] = 'Адрес';
+        $fields['billing']['billing_address_1']['required'] = true;
+    }
+    if (isset($fields['order']['order_comments'])) {
+        $fields['order']['order_comments']['label'] = 'Комментарий к заказу';
+    }
+
+    return $fields;
+}, 20);
+
+add_filter('gettext', static function ($translated, $text, $domain) {
+    if ($domain !== 'woocommerce') {
+        return $translated;
+    }
+
+    $map = array(
+        'My account' => 'Личный кабинет',
+        'My Account' => 'Личный кабинет',
+        'Login' => 'Вход',
+        'Register' => 'Регистрация',
+        'Cart' => 'Корзина',
+        'Checkout' => 'Оформление заказа',
+        'Username or email address' => 'Email или логин',
+        'Password' => 'Пароль',
+        'Remember me' => 'Запомнить меня',
+        'Lost your password?' => 'Забыли пароль?',
+        'Email address' => 'Email',
+        'Log in' => 'Войти',
+    );
+
+    return array_key_exists($text, $map) ? $map[$text] : $translated;
+}, 20, 3);
+
+add_filter('gettext', static function ($translated, $text) {
+    $map = array(
+        'Home' => 'Главная',
+        'Shop' => 'Каталог',
+        'My Account' => 'Личный кабинет',
+        'Quick Links' => 'Быстрые ссылки',
+        'Opening Hours' => 'Часы работы',
+        'Official Info' => 'Официальная информация',
+        'We work' => 'Режим работы',
+        'Cart' => 'Корзина',
+    );
+
+    return array_key_exists($text, $map) ? $map[$text] : $translated;
+}, 20, 2);
