@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "woocommerce_cart_page_id",
+    "label": "Страница корзины",
+    "description": "Страница, на которой покупатели просматривают товары, помещённые в корзину",
+    "type": "select",
+    "default": "",
+    "tip": "Страница, на которой покупатели просматривают товары, помещённые в корзину",
+    "value": "28",
+    "options": {
+      "2": "Пример страницы",
+      "10": "Home",
+      "11": "О магазине",
+      "27": "О компании АрсДи",
+      "28": "Корзина",
+      "29": "Оформление заказа",
+      "30": "Мой аккаунт",
+      "32": "Compare",
+      "33": "Wishlist",
+      "103": "Помощь и поддержка",
+      "3848": "Каталог"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_cart_page_id",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_checkout_page_id",
+    "label": "Страница оформления заказа",
+    "description": "Страница, на которую переходят покупатели, чтобы завершить оформление своей покупки",
+    "type": "select",
+    "default": 29,
+    "tip": "Страница, на которую переходят покупатели, чтобы завершить оформление своей покупки",
+    "value": "29",
+    "options": {
+      "2": "Пример страницы",
+      "10": "Home",
+      "11": "О магазине",
+      "27": "О компании АрсДи",
+      "28": "Корзина",
+      "29": "Оформление заказа",
+      "30": "Мой аккаунт",
+      "32": "Compare",
+      "33": "Wishlist",
+      "103": "Помощь и поддержка",
+      "3848": "Каталог"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_checkout_page_id",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_page_id",
+    "label": "Страница учётной записи",
+    "description": "Содержимое страницы: [woocommerce_my_account]",
+    "type": "select",
+    "default": "",
+    "tip": "Содержимое страницы: [woocommerce_my_account]",
+    "value": "30",
+    "options": {
+      "2": "Пример страницы",
+      "10": "Home",
+      "11": "О магазине",
+      "27": "О компании АрсДи",
+      "28": "Корзина",
+      "29": "Оформление заказа",
+      "30": "Мой аккаунт",
+      "32": "Compare",
+      "33": "Wishlist",
+      "103": "Помощь и поддержка",
+      "3848": "Каталог"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_page_id",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_terms_page_id",
+    "label": "Правила и условия",
+    "description": "Если на сайте определена страница \"Условий\", то клиент должен будет принять их перед оплатой заказа.",
+    "type": "select",
+    "default": "",
+    "tip": "Если на сайте определена страница \"Условий\", то клиент должен будет принять их перед оплатой заказа.",
+    "value": "",
+    "options": {
+      "2": "Пример страницы",
+      "10": "Home",
+      "11": "О магазине",
+      "27": "О компании АрсДи",
+      "28": "Корзина",
+      "29": "Оформление заказа",
+      "30": "Мой аккаунт",
+      "32": "Compare",
+      "33": "Wishlist",
+      "103": "Помощь и поддержка",
+      "3848": "Каталог"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_terms_page_id",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_checkout_pay_endpoint",
+    "label": "Оплатить",
+    "description": "Эндпоинт страницы «Оформление заказа &rarr; Оплата».",
+    "type": "text",
+    "default": "order-pay",
+    "tip": "Эндпоинт страницы «Оформление заказа &rarr; Оплата».",
+    "value": "order-pay",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_checkout_pay_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_checkout_order_received_endpoint",
+    "label": "Заказ принят",
+    "description": "Эндпоинт страницы «Оформление заказа &rarr; Заказ принят».",
+    "type": "text",
+    "default": "order-received",
+    "tip": "Эндпоинт страницы «Оформление заказа &rarr; Заказ принят».",
+    "value": "order-received",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_checkout_order_received_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_add_payment_method_endpoint",
+    "label": "Добавить способ оплаты",
+    "description": "Эндпоинт страницы «Оформление заказа &rarr; Добавление способа оплаты».",
+    "type": "text",
+    "default": "add-payment-method",
+    "tip": "Эндпоинт страницы «Оформление заказа &rarr; Добавление способа оплаты».",
+    "value": "add-payment-method",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_add_payment_method_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_delete_payment_method_endpoint",
+    "label": "Удаление способа оплаты",
+    "description": "Эндпоинт для страницы удаления способа оплаты.",
+    "type": "text",
+    "default": "delete-payment-method",
+    "tip": "Эндпоинт для страницы удаления способа оплаты.",
+    "value": "delete-payment-method",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_delete_payment_method_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_set_default_payment_method_endpoint",
+    "label": "Стандартный способ оплаты",
+    "description": "Эндпоинт страницы настройки способа оплаты по умолчанию.",
+    "type": "text",
+    "default": "set-default-payment-method",
+    "tip": "Эндпоинт страницы настройки способа оплаты по умолчанию.",
+    "value": "set-default-payment-method",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_set_default_payment_method_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_orders_endpoint",
+    "label": "Заказы",
+    "description": "Эндпоинт для страницы \"Мой аккаунт &rarr; Заказы\".",
+    "type": "text",
+    "default": "orders",
+    "tip": "Эндпоинт для страницы \"Мой аккаунт &rarr; Заказы\".",
+    "value": "orders",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_orders_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_view_order_endpoint",
+    "label": "Посмотреть заказ",
+    "description": "Эндпоинты для страницы \"Мой аккаунт &rarr; Просмотреть заказ\".",
+    "type": "text",
+    "default": "view-order",
+    "tip": "Эндпоинты для страницы \"Мой аккаунт &rarr; Просмотреть заказ\".",
+    "value": "view-order",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_view_order_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_downloads_endpoint",
+    "label": "Загрузки",
+    "description": "Эндпоинт для страницы \"Мой аккаунт &rarr; Загрузки\".",
+    "type": "text",
+    "default": "downloads",
+    "tip": "Эндпоинт для страницы \"Мой аккаунт &rarr; Загрузки\".",
+    "value": "downloads",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_downloads_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_edit_account_endpoint",
+    "label": "Редактировать аккаунт",
+    "description": "Эндпоинт для страницы \"Мой аккаунт &rarr; Редактировать аккаунт\".",
+    "type": "text",
+    "default": "edit-account",
+    "tip": "Эндпоинт для страницы \"Мой аккаунт &rarr; Редактировать аккаунт\".",
+    "value": "edit-account",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_edit_account_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_edit_address_endpoint",
+    "label": "Адреса",
+    "description": "Эндпоинт страницы «Мой аккаунт &rarr; Адреса».",
+    "type": "text",
+    "default": "edit-address",
+    "tip": "Эндпоинт страницы «Мой аккаунт &rarr; Адреса».",
+    "value": "edit-address",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_edit_address_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_payment_methods_endpoint",
+    "label": "Способы оплаты",
+    "description": "Эндпоинт для страницы \"Мой аккаунт &rarr; Способы оплаты\".",
+    "type": "text",
+    "default": "payment-methods",
+    "tip": "Эндпоинт для страницы \"Мой аккаунт &rarr; Способы оплаты\".",
+    "value": "payment-methods",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_payment_methods_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_myaccount_lost_password_endpoint",
+    "label": "Забыли пароль",
+    "description": "Эндпоинт для страницы \"Мой аккаунт &rarr; Забыли пароль\".",
+    "type": "text",
+    "default": "lost-password",
+    "tip": "Эндпоинт для страницы \"Мой аккаунт &rarr; Забыли пароль\".",
+    "value": "lost-password",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_myaccount_lost_password_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_logout_endpoint",
+    "label": "Выйти",
+    "description": "Эндпоинт для срабатывания выхода. Вы можете добавить это в свои меню с помощью ссылки типа: yoursite.ru/?customer-logout=true",
+    "type": "text",
+    "default": "customer-logout",
+    "tip": "Эндпоинт для срабатывания выхода. Вы можете добавить это в свои меню с помощью ссылки типа: yoursite.ru/?customer-logout=true",
+    "value": "customer-logout",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_logout_endpoint",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_api_enabled",
+    "label": "Устаревший API",
+    "description": "Устаревшее расширение REST API НЕ включено",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "⚠️ Устаревшее расширение WooCommerce REST API перемещено в <a target=”_blank” href=\"https://wordpress.org/plugins/woocommerce-legacy-rest-api/\">указанное расширение</a>. <b><a target=”_blank” href=\"https://developer.woocommerce.com/2023/10/03/the-legacy-rest-api-will-move-to-a-dedicated-extension-in-woocommerce-9-0/\">Подробнее об этом изменении.</a></b>",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_api_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_allow_tracking",
+    "label": "Разрешить отслеживание",
+    "description": "Разрешить отслеживание использования WooCommerce",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "При отключенной опции отслеживание не производится и данные не собираются. <a href=\"https://woocommerce.com/usage-tracking\" target=\"_blank\">Документация WooCommerce.com по отслеживанию использования</a>.",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_allow_tracking",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_show_marketplace_suggestions",
+    "label": "Показывать рекомендации",
+    "description": "Отображать рекомендации WooCommerce",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Выключите эту опцию, если вы не хотите получать предлагаемые расширения с сайта WooCommerce.com.",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_show_marketplace_suggestions",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_custom_orders_table_enabled",
+    "label": "Хранилище данных заказов",
+    "description": "",
+    "type": "radio",
+    "default": "no",
+    "options": {
+      "no": "Хранилище записей WordPress (устаревшая функция)",
+      "yes": "Высокопроизводительное хранилище заказов (рекомендуется)"
+    },
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_custom_orders_table_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_custom_orders_table_data_sync_enabled",
+    "label": "",
+    "description": "Режим совместимости (синхронизация высокопроизводительного хранилища с хранилищем записей WordPress).",
+    "type": "checkbox",
+    "tip": "Хранилище данных заказов можно изменить, <strong>только когда таблицы записей и заказов синхронизированы</strong>. Имеются несинхронизированные заказы.<br /><a href=\"https://dpt-chel.ru/wp-admin/admin.php?page=wc-settings&#038;tab=advanced&#038;section=features&#038;wc_hpos_sync_now=1&#038;_wpnonce=a177d62f44\" class=\"button-link\">Синхронизировать заказы</a>",
+    "value": "",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_custom_orders_table_data_sync_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_analytics_enabled",
+    "label": "Аналитика",
+    "description": "Включение аналитики WooCommerce",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_analytics_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_rate_limit_checkout_enabled",
+    "label": "Ограничение количества запросов при оформлении заказа",
+    "description": "Ограничивать количество запросов размещения заказов на странице оформления заказа и в Store API / эндпоинте оформления заказа. Для дальнейшего управления этим параметром смотрите <a href=\"https://developer.woocommerce.com/docs/apis/store-api/rate-limiting/\" target=\"_blank\">документацию по ограничению количества запросов</a>.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_rate_limit_checkout_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_order_attribution_enabled",
+    "label": "Источник заказа",
+    "description": "Включите эту функцию, чтобы отслеживать и упоминать каналы и кампании, способствующие оформлению заказов на вашем сайте",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_order_attribution_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_site_visibility_badge_enabled",
+    "label": "Значок видимости сайта",
+    "description": "Индикатор видимости сайта в панели администратора WordPress",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_site_visibility_badge_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_hpos_datastore_caching_enabled",
+    "label": "Кеширование данных HPOS",
+    "description": "Включить кэширование данных заказов в хранилище данных. Эта функция работает только с высокопроизводительным хранилищем заказов и рекомендуется для магазинов, использующих объектное кэширование.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_hpos_datastore_caching_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_remote_logging_enabled",
+    "label": "Ведение удалённых журналов",
+    "description": "Разрешить WooCommerce отправлять журналы ошибок и не конфиденциальные диагностические данные для улучшения WooCommerce. Для работы этой функции необходимо включить <a href=\"https://dpt-chel.ru/wp-admin/admin.php?page=wc-settings&tab=advanced&section=woocommerce_com\">отслеживание использования</a>.",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_remote_logging_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_email_improvements_enabled",
+    "label": "Улучшения рассылки",
+    "description": "Включить современное оформления транзакционных писем",
+    "type": "checkbox",
+    "default": "no",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_email_improvements_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_blueprint_enabled",
+    "label": "Проект (бета)",
+    "description": "Включить функцию массового импорта и экспорта настроек",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_blueprint_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_cost_of_goods_sold_enabled",
+    "label": "Себестоимость реализованных товаров (COGS)",
+    "description": "Позволяет добавлять информацию о себестоимости проданных товаров.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_cost_of_goods_sold_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_hpos_fts_index_enabled",
+    "label": "Индексы полнотекстового поиска HPOS",
+    "description": "Создавать и использовать полнотекстовые индексы поиска для заказов. Работает только при использовании высокопроизводительного хранилища заказов.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_hpos_fts_index_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_block_email_editor_enabled",
+    "label": "Блочный редактор электронных писем (альфа-версия)",
+    "description": "Включить редактор электронных транзакционных писем на основе блоков.<span class=\"learn-more-link\"><a href=\"https://github.com/woocommerce/woocommerce/discussions/52897#discussioncomment-11630256\" target=\"_blank\">Подробнее</a></span>",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_block_email_editor_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_point_of_sale_enabled",
+    "label": "Пункт продажи",
+    "description": "Включить функции POS-терминала в мобильных приложениях WooCommerce.",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_point_of_sale_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_mcp_integration_enabled",
+    "label": "WooCommerce MCP",
+    "description": "Включить WooCommerce MCP (Model Context Protocol) для управления магазином с помощью ИИ. Результаты и действия, генерируемые ИИ, могут быть непредсказуемыми – пожалуйста, проверяйте их перед применением на своём сайте. <a href=\"https://github.com/woocommerce/woocommerce/blob/trunk/docs/features/mcp/README.md\" target=\"_blank\">Подробнее</a>",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_mcp_integration_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_destroy-empty-sessions_enabled",
+    "label": "Очищать пустые сессии клиентов",
+    "description": "[Производительность] Удаляет сессионные куки неавторизованных клиентов, когда данные сессии пусты, что повышает производительность кэширования страниц. Может вызвать проблемы совместимости с расширениями, зависящими от сессионных куки, но не используют данные сессии.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_destroy-empty-sessions_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_rest_api_caching_enabled",
+    "label": "Кэширование REST API",
+    "description": "Включить серверное кэширование и заголовки управления кэшированием для ответов REST API с помощью функции <code>RestApiCache</code>. ⚙️ <a href=\"https://dpt-chel.ru/wp-admin/admin.php?page=wc-settings&tab=advanced&section=rest_api_caching\">Конфигурация</a>",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_rest_api_caching_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_feature_product_instance_caching_enabled",
+    "label": "Кэширование объектов товара",
+    "description": "[Производительность] Ускоряет работу магазина за счёт кэширования объектов товаров при каждом запросе, предотвращая повторную загрузку товара. Может увеличить время загрузки страниц с большим количеством товаров.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced/woocommerce_feature_product_instance_caching_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/advanced"
+        }
+      ]
+    }
+  }
+]

@@ -5,223 +5,155 @@
 
 get_header();
 
-$request_status = isset($_GET['dpt_request']) ? sanitize_key(wp_unslash($_GET['dpt_request'])) : '';
-$hero_primary_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg';
-$hero_secondary_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/Снимок-экрана-от-2026-04-26-18-47-06.png';
-$home_nav_items = array(
-    array('label' => 'Бренды', 'url' => dpt_stage1_find_menu_link(array('Бренды'), home_url('/'))),
-    array('label' => 'Условия заказа', 'url' => dpt_stage1_find_menu_link(array('Условия заказа'), home_url('/'))),
-    array('label' => 'Контакты', 'url' => dpt_stage1_find_menu_link(array('Контакты'), home_url('/'))),
-    array('label' => 'Помощь и поддержка', 'url' => dpt_stage1_find_menu_link(array('Помощь и поддержка', 'Помощь'), home_url('/'))),
-);
 $account_url = function_exists('wc_get_page_permalink') ? wc_get_page_permalink('myaccount') : home_url('/my-account/');
-$register_url = add_query_arg('register', '1', $account_url);
 $cart_url = function_exists('wc_get_cart_url') ? wc_get_cart_url() : home_url('/cart/');
 $cart_count = function_exists('WC') && WC()->cart ? WC()->cart->get_cart_contents_count() : 0;
-$is_logged_in = is_user_logged_in();
+
 $custom_logo_id = (int) get_theme_mod('custom_logo');
-$logo_image = $custom_logo_id ? wp_get_attachment_image_url($custom_logo_id, 'full') : '';
-if (!$logo_image) {
-    $logo_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/лого.png';
-}
-$catalog_terms = array();
-if (function_exists('dpt_stage1_catalog_root_items')) {
-    foreach (dpt_stage1_catalog_root_items() as $root_item) {
-        $term = get_term((int) $root_item['term_id'], 'product_cat');
-        if ($term instanceof WP_Term) {
-            $catalog_terms[] = $term;
-        }
-    }
-}
+$logo_image = $custom_logo_id ? wp_get_attachment_image_url($custom_logo_id, 'full') : 'https://dpt-chel.ru/wp-content/uploads/2026/04/лого.png';
+
+$root_cards = array(
+    array('slug' => 'точение', 'title' => 'Точение', 'desc' => 'Сборные резцы, державки, пластины и комплектующие', 'img' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/turning-card.png'),
+    array('slug' => 'обработка-отверстий', 'title' => 'Обработка отверстий', 'desc' => 'Сверление, растачивание, развертывание и комплектующие', 'img' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/drill-card.png'),
+    array('slug' => 'фрезерование', 'title' => 'Фрезерование', 'desc' => 'Фрезы, головки, пластины и комплектующие', 'img' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/milling-card.png'),
+    array('slug' => 'оснастка-для-станков', 'title' => 'Оснастка для станков', 'desc' => 'Патроны, оправки, цанги, державки и другое', 'img' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg'),
+    array('slug' => 'специальный-инструмент', 'title' => 'Специальный инструмент', 'desc' => 'Спец. инструмент под индивидуальные задачи', 'img' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/special-card.png'),
+);
+
+$menu_links = array(
+    array('label' => 'Акции', 'url' => function_exists('dpt_stage1_find_menu_link') ? dpt_stage1_find_menu_link(array('Акции'), home_url('/')) : home_url('/')),
+    array('label' => 'Бренды', 'url' => function_exists('dpt_stage1_find_menu_link') ? dpt_stage1_find_menu_link(array('Бренды'), home_url('/')) : home_url('/')),
+    array('label' => 'Условия заказа', 'url' => function_exists('dpt_stage1_find_menu_link') ? dpt_stage1_find_menu_link(array('Условия заказа'), home_url('/')) : home_url('/')),
+    array('label' => 'Контакты', 'url' => function_exists('dpt_stage1_find_menu_link') ? dpt_stage1_find_menu_link(array('Контакты'), home_url('/')) : home_url('/')),
+);
+
+$popular_products = new WP_Query(array(
+    'post_type' => 'product',
+    'post_status' => 'publish',
+    'posts_per_page' => 6,
+    'ignore_sticky_posts' => true,
+    'meta_key' => 'total_sales',
+    'orderby' => 'meta_value_num',
+    'order' => 'DESC',
+));
 ?>
-<main class="dpt-home">
-    <section class="dpt-home-topbar-wrap">
-        <div class="dpt-shell">
-            <div class="dpt-home-topbar">
-                <div class="dpt-home-topbar__row dpt-home-topbar__row--primary">
-                    <a class="dpt-home-topbar__logo" href="<?php echo esc_url(home_url('/')); ?>" aria-label="dpt-chel.ru">
-                        <img src="<?php echo esc_url($logo_image); ?>" alt="dpt-chel.ru">
-                    </a>
-                    <form class="dpt-home-topbar__search" role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>">
-                        <input type="hidden" name="post_type" value="product">
-                        <select class="dpt-home-topbar__select" name="product_cat" aria-label="Рубрика">
-                            <option value=""><?php echo esc_html__('Рубрика', 'shopway'); ?></option>
-                            <?php foreach ($catalog_terms as $catalog_term) : ?>
-                                <option value="<?php echo esc_attr($catalog_term->slug); ?>"><?php echo esc_html($catalog_term->name); ?></option>
-                            <?php endforeach; ?>
-                        </select>
-                        <input class="dpt-home-topbar__input" type="search" name="s" placeholder="Поиск товара..." value="">
-                        <button class="dpt-home-topbar__submit" type="submit" aria-label="Поиск">
-                            <i class="fas fa-search" aria-hidden="true"></i>
-                        </button>
-                    </form>
-                </div>
-                <div class="dpt-home-topbar__row dpt-home-topbar__row--secondary">
-                    <a class="dpt-home-topbar__catalog" href="<?php echo esc_url(home_url('/catalog/')); ?>">
-                        <i class="fas fa-align-left" aria-hidden="true"></i>
-                        <span>Каталог</span>
-                        <i class="fas fa-angle-down" aria-hidden="true"></i>
-                    </a>
-                    <nav class="dpt-home-topbar__links" aria-label="Главная навигация">
-                        <a href="<?php echo esc_url(home_url('/')); ?>">Главная</a>
-                        <a href="<?php echo esc_url(dpt_stage1_find_menu_link(array('Акции'), home_url('/'))); ?>">Акции</a>
-                        <?php foreach ($home_nav_items as $nav_item) : ?>
-                            <a href="<?php echo esc_url($nav_item['url']); ?>"><?php echo esc_html($nav_item['label']); ?></a>
-                        <?php endforeach; ?>
-                    </nav>
-                    <div class="dpt-home-topbar__actions">
-                        <a class="dpt-home-topbar__icon" href="<?php echo esc_url($account_url); ?>" aria-label="Личный кабинет">
-                            <i class="far fa-user" aria-hidden="true"></i>
-                        </a>
-                        <a class="dpt-home-topbar__icon" href="<?php echo esc_url($cart_url); ?>" aria-label="Корзина">
-                            <i class="fas fa-shopping-cart" aria-hidden="true"></i>
-                            <?php if ($cart_count > 0) : ?>
-                                <span class="dpt-home-topbar__badge"><?php echo esc_html((string) $cart_count); ?></span>
-                            <?php endif; ?>
-                        </a>
-                    </div>
+
+<main class="dpt-ref">
+    <header class="dpt-ref-head">
+        <div class="dpt-ref-topline">
+            <div class="wf-container dpt-ref-row">
+                <p>Поставка металлорежущего инструмента и оснастки для ЧПУ и универсальных станков</p>
+                <div class="dpt-ref-topline__links">
+                    <a href="https://wa.me/79630844786" target="_blank" rel="noopener">WhatsApp</a>
+                    <a href="https://t.me/share/url?url=https://dpt-chel.ru" target="_blank" rel="noopener">Telegram</a>
+                    <a href="mailto:info@dpt-chel.ru">info@dpt-chel.ru</a>
+                    <a href="tel:+73512005091">+7 (351) 200-50-91</a>
                 </div>
             </div>
         </div>
-    </section>
-    <section class="dpt-hero">
-        <div class="dpt-shell dpt-hero__layout">
-            <div class="dpt-hero__content">
-                <span class="dpt-eyebrow">Industrial supply / B2B</span>
-                <h1 class="dpt-hero__title">Поставка металлорежущего инструмента и оснастки для ЧПУ и универсальных станков</h1>
-                <div class="dpt-hero__actions">
-                    <a class="dpt-button" href="<?php echo esc_url(home_url('/catalog/')); ?>">Перейти в каталог</a>
-                    <a class="dpt-button dpt-button--ghost" href="#dpt-request">Подобрать инструмент</a>
+        <div class="dpt-ref-mainline">
+            <div class="wf-container dpt-ref-mainline__grid">
+                <a class="dpt-ref-logo" href="<?php echo esc_url(home_url('/')); ?>">
+                    <img src="<?php echo esc_url($logo_image); ?>" alt="DPT">
+                </a>
+                <button class="dpt-ref-catalog-btn" type="button" aria-expanded="false" aria-controls="dpt-ref-catalog-panel">
+                    <i class="fas fa-bars" aria-hidden="true"></i><span>Каталог</span>
+                </button>
+                <form class="dpt-ref-search" method="get" action="<?php echo esc_url(home_url('/')); ?>">
+                    <input type="hidden" name="post_type" value="product">
+                    <input type="search" name="s" placeholder="Поиск по каталогу..." aria-label="Поиск по каталогу">
+                    <button type="submit" aria-label="Искать"><i class="fas fa-search" aria-hidden="true"></i></button>
+                </form>
+                <nav class="dpt-ref-nav" aria-label="Главное меню">
+                    <?php foreach ($menu_links as $item) : ?>
+                        <a href="<?php echo esc_url($item['url']); ?>"><?php echo esc_html($item['label']); ?></a>
+                    <?php endforeach; ?>
+                </nav>
+                <div class="dpt-ref-actions">
+                    <a href="<?php echo esc_url($account_url); ?>" aria-label="Войти"><i class="far fa-user"></i><span>Войти</span></a>
+                    <a href="<?php echo esc_url($cart_url); ?>" aria-label="Корзина"><i class="fas fa-shopping-cart"></i><span>Корзина</span><?php if ($cart_count > 0) : ?><em><?php echo esc_html((string) $cart_count); ?></em><?php endif; ?></a>
                 </div>
             </div>
-            <div class="dpt-hero__visual">
-                <div class="dpt-hero__visual-card dpt-hero__visual-card--primary">
-                    <img src="<?php echo esc_url($hero_primary_image); ?>" alt="Инструментальная оснастка" loading="eager">
-                </div>
-                <div class="dpt-hero__visual-card dpt-hero__visual-card--secondary">
-                    <img src="<?php echo esc_url($hero_secondary_image); ?>" alt="Корпуса сверл" loading="lazy">
+            <div class="wf-container">
+                <div id="dpt-ref-catalog-panel" class="dpt-ref-catalog-panel" hidden>
+                    <?php echo function_exists('dpt_stage1_render_catalog_menu') ? dpt_stage1_render_catalog_menu(false) : ''; ?>
                 </div>
             </div>
         </div>
+    </header>
+
+    <section class="dpt-ref-hero wf-container">
+        <div class="dpt-ref-hero__bg" style="background-image:url('https://dpt-chel.ru/wp-content/uploads/2026/05/hero-cutter.jpg');"></div>
+        <button class="dpt-ref-hero__arrow dpt-ref-hero__arrow--left" type="button" aria-label="Предыдущий"><i class="fas fa-angle-left"></i></button>
+        <div class="dpt-ref-hero__content">
+            <h1>Профессиональный инструмент для вашего производства</h1>
+            <p>Надёжные решения для металлообработки. Проверенное качество. Быстрая поставка.</p>
+            <a href="<?php echo esc_url(home_url('/catalog/')); ?>">Перейти в каталог</a>
+        </div>
+        <button class="dpt-ref-hero__arrow dpt-ref-hero__arrow--right" type="button" aria-label="Следующий"><i class="fas fa-angle-right"></i></button>
+        <div class="dpt-ref-hero__dots"><span class="is-active"></span><span></span><span></span><span></span></div>
     </section>
 
-    <section class="dpt-section">
-        <div class="dpt-shell">
-            <header class="dpt-section-head">
-                <span class="dpt-eyebrow">Основные категории</span>
-                <h2 class="dpt-section-head__title">Основные разделы каталога</h2>
+    <section class="wf-container dpt-ref-cats">
+        <?php foreach ($root_cards as $card) : $term = get_term_by('slug', $card['slug'], 'product_cat'); ?>
+            <article class="dpt-ref-cat-card">
+                <div class="dpt-ref-cat-card__copy">
+                    <h3><?php echo esc_html($card['title']); ?></h3>
+                    <p><?php echo esc_html($card['desc']); ?></p>
+                    <a href="<?php echo esc_url($term ? get_term_link($term) : home_url('/catalog/')); ?>">Смотреть <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <img src="<?php echo esc_url($card['img']); ?>" alt="<?php echo esc_attr($card['title']); ?>" loading="lazy">
+            </article>
+        <?php endforeach; ?>
+    </section>
+
+    <section class="wf-container dpt-ref-benefits">
+        <article><i class="far fa-shield-check"></i><h4>Гарантия качества</h4><p>Только оригинальный инструмент</p></article>
+        <article><i class="far fa-truck"></i><h4>Быстрая доставка</h4><p>Доставляем по всей России</p></article>
+        <article><i class="far fa-percent"></i><h4>Выгодные цены</h4><p>Лучшие предложения для клиентов</p></article>
+        <article><i class="far fa-headset"></i><h4>Техподдержка</h4><p>Консультация и подбор инструмента</p></article>
+        <article><i class="far fa-box-open"></i><h4>Удобные условия</h4><p>Гибкие условия оплаты и возврата</p></article>
+    </section>
+
+    <section class="wf-container dpt-ref-grid">
+        <article class="dpt-ref-help">
+            <h3>Нужна помощь в подборе?</h3>
+            <p>Наши специалисты помогут подобрать инструмент под ваши задачи</p>
+            <a href="<?php echo esc_url($account_url); ?>">Получить консультацию</a>
+            <img src="https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg" alt="Оснастка">
+        </article>
+        <article class="dpt-ref-popular">
+            <header>
+                <h3>Популярные товары</h3>
+                <a href="<?php echo esc_url(home_url('/shop/')); ?>">Смотреть все</a>
             </header>
-            <?php dpt_stage1_render_focus_cards(true); ?>
-        </div>
-    </section>
-
-    <section class="dpt-section dpt-section--dark">
-        <div class="dpt-shell">
-            <header class="dpt-section-head">
-                <span class="dpt-eyebrow">Почему с нами работают</span>
-            </header>
-            <div class="dpt-adv-grid">
-                <article class="dpt-adv-card">
-                    <span class="dpt-adv-card__icon"><i class="fas fa-compass-drafting" aria-hidden="true"></i></span>
-                    <h3>Подбор инструмента</h3>
-                    <p>Подбираем решение под материал, операцию и станок.</p>
-                </article>
-                <article class="dpt-adv-card">
-                    <span class="dpt-adv-card__icon"><i class="fas fa-industry" aria-hidden="true"></i></span>
-                    <h3>Поставки для производств</h3>
-                    <p>Работаем с серийными задачами и регулярными закупками.</p>
-                </article>
-                <article class="dpt-adv-card">
-                    <span class="dpt-adv-card__icon"><i class="fas fa-gears" aria-hidden="true"></i></span>
-                    <h3>ЧПУ и универсальные станки</h3>
-                    <p>Подбор учитывает задачи для ЧПУ и универсального оборудования.</p>
-                </article>
-                <article class="dpt-adv-card">
-                    <span class="dpt-adv-card__icon"><i class="fas fa-headset" aria-hidden="true"></i></span>
-                    <h3>Техподдержка</h3>
-                    <p>Помогаем по совместимости, аналогам и замене инструмента.</p>
-                </article>
-                <article class="dpt-adv-card">
-                    <span class="dpt-adv-card__icon"><i class="fas fa-barcode" aria-hidden="true"></i></span>
-                    <h3>Быстрый подбор по SKU</h3>
-                    <p>Находим нужную позицию по SKU, артикулу и типоразмеру.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="dpt-section">
-        <div class="dpt-shell">
-            <header class="dpt-section-head">
-                <span class="dpt-eyebrow">Популярные товары</span>
-                <h2 class="dpt-section-head__title">Популярные товары и серии</h2>
-            </header>
-            <?php dpt_stage1_render_home_products(true); ?>
-        </div>
-    </section>
-
-    <section class="dpt-section dpt-section--cta">
-        <div class="dpt-shell">
-            <div class="dpt-cta-band">
-                <div class="dpt-cta-band__content">
-                    <span class="dpt-eyebrow">Быстрый контакт</span>
-                    <h2 class="dpt-section-head__title">Не нашли нужный инструмент? Поможем подобрать аналог или нужную пластину.</h2>
-                </div>
-                <div class="dpt-cta-band__actions">
-                    <a class="dpt-button" href="https://wa.me/79630844786?text=%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0" target="_blank" rel="noopener">Написать в WhatsApp</a>
-                    <a class="dpt-button dpt-button--ghost dpt-button--ghost-dark" href="https://t.me/share/url?url=https://dpt-chel.ru&text=%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0" target="_blank" rel="noopener">Написать в Telegram</a>
-                    <a class="dpt-button dpt-button--surface" href="#dpt-request">Оставить заявку</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="dpt-section dpt-section--contact" id="dpt-request">
-        <div class="dpt-shell dpt-contact">
-            <div class="dpt-contact__info">
-                <span class="dpt-eyebrow">Подбор инструмента</span>
-                <h2 class="dpt-section-head__title">Поможем подобрать инструмент под производство</h2>
-                <p class="dpt-section-head__text">Оставьте заявку, и мы соберём варианты по инструменту, оснастке и совместимым комплектующим под вашу задачу.</p>
-                <div class="dpt-contact__list">
-                    <a class="dpt-contact__line" href="tel:+79630844786">+7 (963) 084-47-86</a>
-                    <a class="dpt-contact__line" href="https://wa.me/79630844786?text=%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0" target="_blank" rel="noopener">WhatsApp</a>
-                    <a class="dpt-contact__line" href="https://t.me/share/url?url=https://dpt-chel.ru&text=%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0" target="_blank" rel="noopener">Telegram</a>
-                </div>
-            </div>
-            <div class="dpt-contact__form">
-                <?php echo wp_kses_post(dpt_stage1_request_message($request_status)); ?>
-                <?php if ($is_logged_in) : ?>
-                    <form action="<?php echo esc_url(admin_url('admin-post.php')); ?>" method="post" class="dpt-request-form">
-                        <input type="hidden" name="action" value="dpt_tool_request">
-                        <?php wp_nonce_field('dpt_tool_request', 'dpt_tool_request_nonce'); ?>
-                        <label>
-                            <span>Имя</span>
-                            <input type="text" name="dpt_name" required>
-                        </label>
-                        <label>
-                            <span>Телефон</span>
-                            <input type="text" name="dpt_phone" required>
-                        </label>
-                        <label>
-                            <span>Комментарий</span>
-                            <textarea name="dpt_comment" rows="5" placeholder="Какая операция, материал, станок или серия инструмента вас интересуют?"></textarea>
-                        </label>
-                        <button type="submit" class="dpt-button">Отправить заявку</button>
-                    </form>
-                <?php else : ?>
-                    <div class="dpt-auth-gate">
-                        <span class="dpt-auth-gate__eyebrow">Только для авторизованных пользователей</span>
-                        <h3 class="dpt-auth-gate__title">Чтобы оставить заявку, войдите в личный кабинет</h3>
-                        <p class="dpt-auth-gate__text">После авторизации вы сможете заполнить форму и отправить заявку на подбор инструмента.</p>
-                        <div class="dpt-auth-gate__actions">
-                            <a class="dpt-button" href="<?php echo esc_url($account_url); ?>">Войти</a>
-                            <a class="dpt-button dpt-button--ghost dpt-button--ghost-dark" href="<?php echo esc_url($register_url); ?>">Зарегистрироваться</a>
+            <div class="dpt-ref-products">
+                <?php if ($popular_products->have_posts()) : ?>
+                    <?php while ($popular_products->have_posts()) : $popular_products->the_post(); global $product; ?>
+                        <div class="dpt-ref-product-card">
+                            <a href="<?php the_permalink(); ?>" class="dpt-ref-product-card__img"><?php echo woocommerce_get_product_thumbnail('woocommerce_thumbnail'); ?></a>
+                            <h4><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h4>
+                            <div class="dpt-ref-product-card__price"><?php echo wp_kses_post($product ? $product->get_price_html() : ''); ?></div>
+                            <span class="dpt-ref-product-card__stock">В наличии</span>
                         </div>
-                    </div>
+                    <?php endwhile; wp_reset_postdata(); ?>
                 <?php endif; ?>
             </div>
-        </div>
+        </article>
     </section>
 </main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.querySelector('.dpt-ref-catalog-btn');
+  var panel = document.getElementById('dpt-ref-catalog-panel');
+  if (!btn || !panel) return;
+  btn.addEventListener('click', function () {
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    if (expanded) panel.setAttribute('hidden', 'hidden'); else panel.removeAttribute('hidden');
+  });
+});
+</script>
 <?php
 get_footer();

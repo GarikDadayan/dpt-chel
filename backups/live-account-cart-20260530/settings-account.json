@@ -1,0 +1,290 @@
+[
+  {
+    "id": "woocommerce_enable_guest_checkout",
+    "label": "Оформление заказа",
+    "description": "Включить оформление заказа для гостей (рекомендуется)",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Позволяет клиентам, не имеющим учётной записи, оформлять заказы.",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_enable_guest_checkout",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_checkout_login_reminder",
+    "label": "Вход",
+    "description": "Активировать вход в систему во время оформления заказа",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_enable_checkout_login_reminder",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_signup_and_login_from_checkout",
+    "label": "Создание аккаунта",
+    "description": "Во время оформления заказа",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "Клиенты могут создавать учётные записи перед размещением заказа.",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_enable_signup_and_login_from_checkout",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_myaccount_registration",
+    "label": "Создание аккаунта",
+    "description": "На странице «Моя учётная запись»",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_enable_myaccount_registration",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_registration_generate_password",
+    "label": "Параметры создания учётной записи",
+    "description": "Отправить ссылку для установки пароля (рекомендуется)",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Новые пользователи получают письмо со ссылкой для установки пароля.",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_registration_generate_password",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_erasure_request_removes_order_data",
+    "label": "Запросы на удаление учётной записи",
+    "description": "Удаление личных данных из заказов по запросу",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "При обработке <a href=\"https://dpt-chel.ru/wp-admin/erase-personal-data.php\">запрос на удаление аккаунта</a>, должны ли персональные данные по заказам быть сохранены или удалены?",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_erasure_request_removes_order_data",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_erasure_request_removes_download_data",
+    "label": "",
+    "description": "Запрет доступа к скачиванию по запросу",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "При обработке <a href=\"https://dpt-chel.ru/wp-admin/erase-personal-data.php\">запрос на удаление аккаунта</a>, должен ли доступ к скачиваемым файлам быть закрыт, а журналы скачивания очищены?",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_erasure_request_removes_download_data",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_allow_bulk_remove_personal_data",
+    "label": "Удаление личных данных",
+    "description": "Разрешить полное удаление личных данных из заказов",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "Добавляет возможность полного удаления личных данных из заказов. Обратите внимание, удаление личных данных невозможно отменить.",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_allow_bulk_remove_personal_data",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_registration_privacy_policy_text",
+    "label": "Политика конфиденциальности при регистрации",
+    "description": "",
+    "type": "textarea",
+    "default": "Ваши персональные данные будут использоваться для упрощения вашего дальнейшего взаимодействия с сайтом, управления доступом к вашему аккаунту и для прочих целей, которые описывает наша [privacy_policy].",
+    "tip": "При необходимости, добавьте текст политики конфиденциальности своего магазина. Этот текст будет отображаться в форме регистрации аккаунта.",
+    "value": "Ваши личные данные будут использоваться для упрощения вашего дальнейшего взаимодействия с сайтом, управления доступом к вашему аккаунту и других целей, описанных в документе [privacy_policy].",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_registration_privacy_policy_text",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_checkout_privacy_policy_text",
+    "label": "Политика конфиденциальности при оформлении заказа",
+    "description": "",
+    "type": "textarea",
+    "default": "Ваши персональные данные будут использоваться для обработки ваших заказов, упрощения вашего взаимодействия с сайтом и для прочих целей, которые описывает наша [privacy_policy].",
+    "tip": "Вы можете добавить текст о политике конфиденциальности вашего магазина. Этот текст будет отображаться при оформлении заказа.",
+    "value": "Ваши персональные данные будут использоваться для обработки ваших заказов, упрощения вашего взаимодействия с сайтом и для прочих целей, описанных в документе [privacy_policy].",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account/woocommerce_checkout_privacy_policy_text",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/account"
+        }
+      ]
+    }
+  }
+]

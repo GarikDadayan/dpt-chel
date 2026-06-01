@@ -1,0 +1,295 @@
+[
+  {
+    "id": "woocommerce_email_from_name",
+    "label": "Имя \"От кого\"",
+    "description": "",
+    "type": "text",
+    "default": "dpt-chel.ru",
+    "tip": "",
+    "value": "dpt-chel.ru",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_from_name",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_from_address",
+    "label": "Адрес отправителя",
+    "description": "",
+    "type": "email",
+    "default": "info@dpt-ural.ru",
+    "tip": "",
+    "value": "info@dpt-ural.ru",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_from_address",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_header_image_width",
+    "label": "Ширина логотипа (пикс.)",
+    "description": "",
+    "type": "number",
+    "default": "120",
+    "value": "120",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_header_image_width",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_header_alignment",
+    "label": "Выравнивание заголовка",
+    "description": "",
+    "type": "select",
+    "default": "left",
+    "options": {
+      "left": "Слева",
+      "center": "По центру",
+      "right": "Справа"
+    },
+    "value": "left",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_header_alignment",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_footer_text",
+    "label": "Текст подвала",
+    "description": "Этот текст будет отображаться в подвале всех электронных писем WooCommerce. Доступные заполнители: {site_title} {site_url} {store_address} {store_email}",
+    "type": "textarea",
+    "default": "{site_title}<br />{store_address}",
+    "tip": "Этот текст будет отображаться в подвале всех электронных писем WooCommerce. Доступные заполнители: {site_title} {site_url} {store_address} {store_email}",
+    "value": "{site_title}<br />{store_address}",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_footer_text",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_base_color",
+    "label": "Акцент",
+    "description": "Настройте цвет кнопок и ссылок. По умолчанию <code>#8526ff</code>.",
+    "type": "color",
+    "default": "#8526ff",
+    "tip": "Настройте цвет кнопок и ссылок. По умолчанию <code>#8526ff</code>.",
+    "value": "#8526ff",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_base_color",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_background_color",
+    "label": "Фон электронных писем",
+    "description": "Выберите цвет фона электронных писем. По умолчанию <code>#ffffff</code>.",
+    "type": "color",
+    "default": "#ffffff",
+    "tip": "Выберите цвет фона электронных писем. По умолчанию <code>#ffffff</code>.",
+    "value": "#ffffff",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_background_color",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_body_background_color",
+    "label": "Цвет фона содержимого",
+    "description": "Выберите цвет фона области содержимого электронных писем. По умолчанию <code>#ffffff</code>.",
+    "type": "color",
+    "default": "#ffffff",
+    "tip": "Выберите цвет фона области содержимого электронных писем. По умолчанию <code>#ffffff</code>.",
+    "value": "#ffffff",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_body_background_color",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_text_color",
+    "label": "Заголовки и текст",
+    "description": "Укажите цвет заголовков и текста. По умолчанию <code>#1e1e1e</code>.",
+    "type": "color",
+    "default": "#1e1e1e",
+    "tip": "Укажите цвет заголовков и текста. По умолчанию <code>#1e1e1e</code>.",
+    "value": "#1e1e1e",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_text_color",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_email_footer_text_color",
+    "label": "Второстепенный текст",
+    "description": "Выберите цвет второстепенного текста, например текста содержимого подвала. По умолчанию <code>#787c82</code>.",
+    "type": "color",
+    "default": "#787c82",
+    "tip": "Выберите цвет второстепенного текста, например текста содержимого подвала. По умолчанию <code>#787c82</code>.",
+    "value": "#787c82",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email/woocommerce_email_footer_text_color",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/email"
+        }
+      ]
+    }
+  }
+]

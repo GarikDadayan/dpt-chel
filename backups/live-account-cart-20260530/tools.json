@@ -1,0 +1,338 @@
+[
+  {
+    "id": "clear_transients",
+    "name": "Транзиенты WooCommerce",
+    "action": "Очистить временные данные",
+    "description": "Этот инструмент очистит кэш временных данных товаров/магазина.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_transients"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_expired_transients",
+    "name": "Истекшие временные данные",
+    "action": "Очистить временные данные",
+    "description": "Этот инструмент очищает WordPress от неактуальных временных данных.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_expired_transients"
+        }
+      ]
+    }
+  },
+  {
+    "id": "delete_orphaned_variations",
+    "name": "Осиротевшие вариации",
+    "action": "Удалить осиротевшие вариации",
+    "description": "Этот механизм удалит все вариации, не имеющие родительского товара.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/delete_orphaned_variations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_expired_download_permissions",
+    "name": "Израсходованные разрешения на скачивание",
+    "action": "Удаление неактуальных разрешений на скачивание",
+    "description": "Этот инструмент удаляет разрешения, для которых истёк срок действия или не осталось доступных скачиваний.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_expired_download_permissions"
+        }
+      ]
+    }
+  },
+  {
+    "id": "regenerate_product_lookup_tables",
+    "name": "Таблицы обзора товара",
+    "action": "Регенерация",
+    "description": "Этот инструмент регенерирует данные таблицы обзора товара. Это может занять некоторое время.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/regenerate_product_lookup_tables"
+        }
+      ]
+    }
+  },
+  {
+    "id": "repair_coupons_lookup_table",
+    "name": "Таблица обзора купонов",
+    "action": "Ремонт",
+    "description": "Исправление данных таблицы обзора купонов с пропущенными суммами скидок. Процесс может занять некоторое время.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/repair_coupons_lookup_table"
+        }
+      ]
+    }
+  },
+  {
+    "id": "recount_terms",
+    "name": "Счетчики значений",
+    "action": "Пересчитать значения",
+    "description": "Этот инструмент пересчитает значения товаров — полезно при изменении настроек, в результате которых товары скрываются из каталога.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/recount_terms"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reset_roles",
+    "name": "Полномочия",
+    "action": "Сбросить полномочия",
+    "description": "Этот инструмент сбросит параметры прав администратора, клиента и shop_manager. Используйте это, если пользователи не могут получить доступ к страницам управления WooCommerce.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/reset_roles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_sessions",
+    "name": "Очистить сессии клиентов",
+    "action": "Очистить",
+    "description": "<strong class=\"red\">Примечание:</strong> Этот инструмент удаляет из базы данных всю информацию о сеансах пользователей, включая текущие и сохранённые корзины.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_sessions"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_template_cache",
+    "name": "Очистить кэш шаблона",
+    "action": "Очистить",
+    "description": "<strong class=\"red\">Примечание:</strong> Этот инструмент позволяет очистить кэш шаблона.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_template_cache"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_system_status_theme_info_cache",
+    "name": "Очистить кеш данных о теме состояния системы",
+    "action": "Очистить",
+    "description": "<strong class=\"red\">Примечание:</strong> Этот инструмент очищает кеш сведений о теме в системном статусе.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_system_status_theme_info_cache"
+        }
+      ]
+    }
+  },
+  {
+    "id": "install_pages",
+    "name": "Создать страницы WooCommerce по умолчанию",
+    "action": "Создать страницы",
+    "description": "<strong class=\"red\">Примечание:</strong> Эта служба установит все недостающие страницы WooCommerce. Ранее определенные и настроенные страницы не будут заменены.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/install_pages"
+        }
+      ]
+    }
+  },
+  {
+    "id": "delete_taxes",
+    "name": "Удалить все налоговые ставки WooCommerce",
+    "action": "Удалить налоговые ставки",
+    "description": "<strong class=\"red\">Примечание:</strong> Эта опция удалит ВСЕ ваши налоговые ставки, используйте с осторожностью. Это действие не может быть отменено.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/delete_taxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "regenerate_thumbnails",
+    "name": "Регенерировать миниатюры магазина",
+    "action": "Регенерация",
+    "description": "Это регенерирует все миниатюры магазина для соответствия параметрам темы сайта и/или настройкам изображений.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/regenerate_thumbnails"
+        }
+      ]
+    }
+  },
+  {
+    "id": "db_update_routine",
+    "name": "Обновить базу данных",
+    "action": "Обновить базу данных",
+    "description": "<strong class=\"red\">Примечание:</strong> Это средство установит актуальную версию базы данных WooCommerce. Прежде чем продолжить, сделайте достаточное количество резервных копий.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/db_update_routine"
+        }
+      ]
+    }
+  },
+  {
+    "id": "recreate_order_address_fts_index",
+    "name": "Воссоздать индекс FTS адресов заказов",
+    "action": "Воссоздать индекс",
+    "description": "Этот инструмент помогает воссоздать индекс полнотекстового поиска по адресам заказов. Если такого индекса нет, он пытается его создать.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/recreate_order_address_fts_index"
+        }
+      ]
+    }
+  },
+  {
+    "id": "verify_db_tables",
+    "name": "Проверить основные таблицы базы данных",
+    "action": "Проверить базу данных",
+    "description": "Проверить наличие всех основных таблиц базы данных.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/verify_db_tables"
+        }
+      ]
+    }
+  },
+  {
+    "id": "regenerate_product_attributes_lookup_table",
+    "name": "Регенерировать таблицу обзора атрибутов товара",
+    "action": "Регенерация",
+    "description": "Этот механизм регенерирует данные таблицы обзора атрибутов товара из данных существующих товаров. Данный процесс может занять некоторое время.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/regenerate_product_attributes_lookup_table"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clear_woocommerce_analytics_cache",
+    "name": "Очистить кеш аналитики",
+    "action": "Очистить",
+    "description": "Этот инструмент сбросит все кешированные значения из Аналитики WooCommerce. Если цифры все еще кажутся неверными, попробуйте <a href=\"https://dpt-chel.ru/wp-admin/admin.php?page=wc-admin&#038;path=/analytics/settings\">заново импортировать архивные данные</a>.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/clear_woocommerce_analytics_cache"
+        }
+      ]
+    }
+  },
+  {
+    "id": "refresh_remote_inbox_notifications",
+    "name": "Обновить более давние уведомления",
+    "action": "Обновить",
+    "description": "Более давние уведомления будут обновлены",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/refresh_remote_inbox_notifications"
+        }
+      ]
+    }
+  },
+  {
+    "id": "delete_inbox_notification",
+    "name": "Удалить уведомление",
+    "action": "Удалить",
+    "description": "Уведомление будет удалено по слагу",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/delete_inbox_notification"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hpos_legacy_cleanup",
+    "name": "Удалить данные заказов из устаревших таблиц",
+    "action": "Нет заказов, подлежащих очистке",
+    "description": "Этот инструмент удалит данные из устаревших таблиц заказов в WooCommerce.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/hpos_legacy_cleanup"
+        }
+      ]
+    }
+  },
+  {
+    "id": "delete_custom_orders_table",
+    "name": "Удалить таблицу заказов",
+    "action": "Удалить",
+    "description": "<strong class=\"red\">Примечание:</strong> Это приведет к удалению таблиц пользовательских заказов. Удалить таблицы можно только в том случае, если «Высокопроизводительное хранилище заказов» не является авторитетным и синхронизация отключена (через Настройки > Дополнительно > Возможности).",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/delete_custom_orders_table"
+        }
+      ]
+    }
+  },
+  {
+    "id": "schedule_expired_transient_files_cleanup",
+    "name": "Запланировать очистку устаревших временных файлов",
+    "action": "Запланировать",
+    "description": "Запланировать удаление устаревших временных файлов с немедленным выполнением. Дальнейшие действия будут выполняться один раз в 24 часа.",
+    "_links": {
+      "item": [
+        {
+          "embeddable": true,
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/system_status/tools/schedule_expired_transient_files_cleanup"
+        }
+      ]
+    }
+  }
+]

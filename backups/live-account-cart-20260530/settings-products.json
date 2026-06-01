@@ -1,0 +1,922 @@
+[
+  {
+    "id": "woocommerce_shop_page_id",
+    "label": "Страница Магазина",
+    "description": "Эта основная страница также может использоваться для <a href=\"https://dpt-chel.ru/wp-admin/options-permalink.php\">постоянных ссылок на товар</a>.",
+    "type": "select",
+    "default": "",
+    "tip": "Установка основной страницы вашего магазина — здесь будет располагаться архив товаров.",
+    "value": "27",
+    "options": {
+      "2": "Пример страницы",
+      "10": "Home",
+      "11": "О магазине",
+      "27": "О компании АрсДи",
+      "28": "Корзина",
+      "29": "Оформление заказа",
+      "30": "Мой аккаунт",
+      "32": "Compare",
+      "33": "Wishlist",
+      "103": "Помощь и поддержка",
+      "3848": "Каталог"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_shop_page_id",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_cart_redirect_after_add",
+    "label": "Автопереход в корзину",
+    "description": "Перенаправлять в корзину после успешного добавления",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_cart_redirect_after_add",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_ajax_add_to_cart",
+    "label": "",
+    "description": "Включить AJAX для кнопок добавления в корзину из архивов",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_enable_ajax_add_to_cart",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_placeholder_image",
+    "label": "Изображение-заполнитель",
+    "description": "",
+    "type": "text",
+    "default": "",
+    "tip": "Это ID вложения или URL изображения, используемый для заполнителей в каталоге продукции. Они будут использоваться для товаров без изображения.",
+    "value": "26",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_placeholder_image",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_weight_unit",
+    "label": "Единица веса",
+    "description": "Здесь определяется единица измерения, в которой определяется вес.",
+    "type": "select",
+    "default": "lbs",
+    "options": {
+      "kg": "кг",
+      "g": "г",
+      "lbs": "фунт",
+      "oz": "унция"
+    },
+    "tip": "Здесь определяется единица измерения, в которой определяется вес.",
+    "value": "kg",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_weight_unit",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_dimension_unit",
+    "label": "Единица габаритов",
+    "description": "Здесь определяется единица измерения, в которой определяется длина.",
+    "type": "select",
+    "default": "in",
+    "options": {
+      "m": "м",
+      "cm": "см",
+      "mm": "мм",
+      "in": "дюйм",
+      "yd": "ярд"
+    },
+    "tip": "Здесь определяется единица измерения, в которой определяется длина.",
+    "value": "cm",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_dimension_unit",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_reviews",
+    "label": "Включить отзывы",
+    "description": "Включить отзывы о товарах",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_enable_reviews",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_review_rating_verification_label",
+    "label": "",
+    "description": "Показывать значок \"проверенный владелец\" на отзывах покупателей",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_review_rating_verification_label",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_review_rating_verification_required",
+    "label": "",
+    "description": "Отзывы могут быть оставлены только \"проверенными владельцами\" товаров",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_review_rating_verification_required",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_enable_review_rating",
+    "label": "Рейтинги товара",
+    "description": "Включить в отзывах рейтинг в звёздах",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_enable_review_rating",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_review_rating_required",
+    "label": "",
+    "description": "Рейтинг в звёздах обязателен, не опционален",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_review_rating_required",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_manage_stock",
+    "label": "Управлять запасами",
+    "description": "Включить управление запасами",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_manage_stock",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_hold_stock_minutes",
+    "label": "Удержание запаса (мин.)",
+    "description": "Удерживать запас (для неоплаченных заказов) до x минут. Когда лимит времени достигнут, ожидающий заказ будет отменен. Оставьте пустым, чтобы отключить.",
+    "type": "number",
+    "default": "60",
+    "value": "60",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_hold_stock_minutes",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_notify_low_stock",
+    "label": "Уведомления",
+    "description": "Включить оповещения о малых запасах",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_notify_low_stock",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_notify_no_stock",
+    "label": "",
+    "description": "Включить оповещения об окончании запасов",
+    "type": "checkbox",
+    "default": "yes",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_notify_no_stock",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_stock_email_recipient",
+    "label": "Получатели оповещений",
+    "description": "Укажите получателей (через запятую), которым будут направляться уведомления о запасах.",
+    "type": "text",
+    "default": "info@dpt-ural.ru",
+    "tip": "Укажите получателей (через запятую), которым будут направляться уведомления о запасах.",
+    "value": "info@dpt-ural.ru",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_stock_email_recipient",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_notify_low_stock_amount",
+    "label": "Граница малых запасов",
+    "description": "Когда количество товара в наличии дойдет до этой отметки, вы получите уведомление на почту.",
+    "type": "number",
+    "default": "2",
+    "tip": "Когда количество товара в наличии дойдет до этой отметки, вы получите уведомление на почту.",
+    "value": "2",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_notify_low_stock_amount",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_notify_no_stock_amount",
+    "label": "Порог отсутствия",
+    "description": "Когда количество товара в наличии дойдет до этой отметки, статус товара поменяется на «Нет в наличии» и вы получите уведомление на почту. Эта настройка не повлияет на товары, которые сейчас имеют статус «В наличии».",
+    "type": "number",
+    "default": "0",
+    "tip": "Когда количество товара в наличии дойдет до этой отметки, статус товара поменяется на «Нет в наличии» и вы получите уведомление на почту. Эта настройка не повлияет на товары, которые сейчас имеют статус «В наличии».",
+    "value": "0",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_notify_no_stock_amount",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_hide_out_of_stock_items",
+    "label": "Видимость закончившихся",
+    "description": "Скрывать отсутствующие товары из каталога",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_hide_out_of_stock_items",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_stock_format",
+    "label": "Отображение остатков",
+    "description": "Здесь вы можете настроить, как количество товара в наличии будет отображаться во внешнем интерфейсе.",
+    "type": "select",
+    "default": "",
+    "options": {
+      "": "Всегда показывать, сколько единиц товара в наличии, например: «12 в наличии»",
+      "low_amount": "Показывать, сколько единиц товара в наличии, только если осталось мало, например: «В наличии лишь 2»",
+      "no_amount": "Не показывать, сколько единиц товара в наличии"
+    },
+    "tip": "Здесь вы можете настроить, как количество товара в наличии будет отображаться во внешнем интерфейсе.",
+    "value": "",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_stock_format",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_file_download_method",
+    "label": "Метод скачивания файла",
+    "description": "Если используется метод скачивания X-Accel-Redirect вместе с NGINX, настройки должны соответствовать рекомендациям руководства <a href='https://woocommerce.com/document/digital-downloadable-product-handling#nginx-setting'>Обращение с цифровыми/скачиваемыми товарами</a>.",
+    "type": "select",
+    "default": "force",
+    "options": {
+      "force": "Принудительное скачивание",
+      "xsendfile": "X-Accel-Redirect/X-Sendfile",
+      "redirect": "Только редирект (небезопасно)"
+    },
+    "tip": "Принудительное скачивание спрячет URL, но некоторые сервера плохо отдают большие файлы. Если доступно, <code>X-Accel-Redirect</code> / <code>X-Sendfile</code> может быть использовано для обеспечения скачивания (сервер требует <code>mod_xsendfile</code>).",
+    "value": "force",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_file_download_method",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_redirect_fallback_allowed",
+    "label": "",
+    "description": "Разрешить использовать режим переадресации (небезопасно) в крайнем случае",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "Если выбрано принудительное скачивание или «X-Accel-Redirect/X-Sendfile», но оно не работает, система будет использовать метод переадресации в крайнем случае. Смотрите <a href=\"https://woocommerce.com/document/digital-downloadable-product-handling/\">руководство</a> для получения подробной информации.",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_redirect_fallback_allowed",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_require_login",
+    "label": "Ограничение доступа",
+    "description": "Загрузки требуют входа в аккаунт",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "Эти настройки не применяются на гостевые покупки.",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_require_login",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_grant_access_after_payment",
+    "label": "",
+    "description": "Предоставлять доступ к скачиваемым товарам после оплаты",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Включите эту опцию, чтобы предоставить доступ к скачиванию тогда, когда заказы \"в обработке\", а не \"завершены\".",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_grant_access_after_payment",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_deliver_inline",
+    "label": "Открыть в браузере",
+    "description": "Открывать скачиваемые файлы в браузере, вместо того чтобы сохранять их на устройстве.",
+    "type": "checkbox",
+    "default": false,
+    "tip": "Клиенты могут по-прежнему сохранить файл на своём устройстве, но по умолчанию файл будет открываться, а не скачиваться (не работает с переадресацией).",
+    "value": "",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_deliver_inline",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_add_hash_to_filename",
+    "label": "Название файла",
+    "description": "Добавить уникальную строку в имя файла для повышения уровня безопасности",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Не требуется, если директория скачивания защищена. За подробной информацией обращайтесь к этому <a href='https://woocommerce.com/document/digital-downloadable-product-handling#unique-string'>руководству</a>. Существующие файлы не будут затронуты.",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_add_hash_to_filename",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_downloads_count_partial",
+    "label": "Подсчёт частичных скачиваний",
+    "description": "Подсчитывать количество скачиваний, даже если файл был скачан частично.",
+    "type": "checkbox",
+    "default": "yes",
+    "tip": "Повторное скачивание в течение разумного промежутка времени (по умолчанию 30 минут), не будет засчитываться. <a href=\"https://woocommerce.com/document/digital-downloadable-product-handling/\">Узнать больше</a>",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_downloads_count_partial",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_attribute_lookup_enabled",
+    "label": "Включить использование таблицы",
+    "description": "Использовать таблицу обзора атрибутов товара для фильтрации каталога.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "yes",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_attribute_lookup_enabled",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_attribute_lookup_direct_updates",
+    "label": "Прямые обновления",
+    "description": "Обновлять таблицу непосредственно при изменении товара, вместо того, чтобы планировать отложенное обновление.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_attribute_lookup_direct_updates",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_attribute_lookup_optimized_updates",
+    "label": "Оптимизированные обновления",
+    "description": "Использовать гораздо более эффективные запросы для обновления таблицы поиска, но это может оказаться несовместимым с некоторыми расширениями.",
+    "type": "checkbox",
+    "default": "no",
+    "tip": "Эта настройка действует, только если данные о товаре хранятся в таблице записей.",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_attribute_lookup_optimized_updates",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  },
+  {
+    "id": "woocommerce_product_match_featured_image_by_sku",
+    "label": "Сопоставление изображений",
+    "description": "Устанавливать изображение товара, если название загруженного файла соответствует артикулу товара.",
+    "type": "checkbox",
+    "default": "no",
+    "value": "no",
+    "_links": {
+      "self": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products/woocommerce_product_match_featured_image_by_sku",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://dpt-chel.ru/wp-json/wc/v3/settings/products"
+        }
+      ]
+    }
+  }
+]
