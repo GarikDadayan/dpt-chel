@@ -220,6 +220,279 @@ add_filter('woocommerce_product_review_comment_form_args', function ($args) {
     return $args;
 }, 20);
 
+/* DPT_ACCOUNT_GUEST_UI_20260606 */
+function dpt_is_account_guest_surface() {
+    return function_exists('is_account_page') && is_account_page() && !is_user_logged_in();
+}
+
+add_action('woocommerce_before_customer_login_form', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    echo '<section class="dpt-account-guest-hero">';
+    echo '<div class="dpt-account-guest-hero__crumbs"><a href="' . esc_url(home_url('/')) . '">Главная</a><span>/</span><span>Вход и регистрация</span></div>';
+    echo '<div class="dpt-account-guest-hero__intro">';
+    echo '<div><h1>Вход и регистрация</h1><p>Войдите в личный кабинет или создайте аккаунт для удобного оформления заказов, доступа к документам и персональным предложениям.</p></div>';
+    echo '<div class="dpt-account-guest-hero__aside"><strong>Для клиентов D&amp;P Tools</strong><span>История заказов, специальные цены, быстрый подбор инструмента и поддержка менеджера в одном кабинете.</span></div>';
+    echo '</div>';
+    echo '</section>';
+}, 5);
+
+add_action('woocommerce_login_form_start', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    echo '<div class="dpt-guest-card__header dpt-guest-card__header--login">';
+    echo '<span class="dpt-guest-card__icon" aria-hidden="true">🔐</span>';
+    echo '<div><h2>Вход в личный кабинет</h2><p>Введите ваши данные для входа в личный кабинет</p></div>';
+    echo '</div>';
+}, 5);
+
+add_action('woocommerce_login_form_end', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    echo '<div class="dpt-guest-social">';
+    echo '<span>или войдите через</span>';
+    echo '<div class="dpt-guest-social__grid">';
+    echo '<a href="' . esc_url(home_url('/my-account/')) . '" aria-label="Google">Google</a>';
+    echo '<a href="' . esc_url(home_url('/my-account/')) . '" aria-label="Яндекс">Яндекс</a>';
+    echo '<a href="' . esc_url(home_url('/my-account/')) . '" aria-label="VK">VK</a>';
+    echo '</div>';
+    echo '</div>';
+}, 50);
+
+add_action('woocommerce_register_form_start', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    $first_name = isset($_POST['account_first_name']) ? wc_clean(wp_unslash($_POST['account_first_name'])) : '';
+    $last_name  = isset($_POST['account_last_name']) ? wc_clean(wp_unslash($_POST['account_last_name'])) : '';
+    $phone      = isset($_POST['account_phone']) ? wc_clean(wp_unslash($_POST['account_phone'])) : '';
+
+    echo '<div class="dpt-guest-card__header dpt-guest-card__header--register">';
+    echo '<span class="dpt-guest-card__icon" aria-hidden="true">👤</span>';
+    echo '<div><h2>Регистрация</h2><p>Создайте аккаунт для удобного оформления заказов и доступа к персональным предложениям</p></div>';
+    echo '</div>';
+
+    echo '<p class="form-row form-row-first"><label for="account_first_name">Имя&nbsp;<span class="required">*</span></label><input type="text" class="input-text" name="account_first_name" id="account_first_name" value="' . esc_attr($first_name) . '" placeholder="Введите имя" /></p>';
+    echo '<p class="form-row form-row-last"><label for="account_last_name">Фамилия&nbsp;<span class="required">*</span></label><input type="text" class="input-text" name="account_last_name" id="account_last_name" value="' . esc_attr($last_name) . '" placeholder="Введите фамилию" /></p>';
+    echo '<div class="clear"></div>';
+    echo '<p class="form-row form-row-wide dpt-guest-register-phone"><label for="account_phone">Телефон&nbsp;<span class="required">*</span></label><input type="tel" class="input-text" name="account_phone" id="account_phone" value="' . esc_attr($phone) . '" placeholder="Введите телефон" /></p>';
+}, 5);
+
+add_action('woocommerce_register_form', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    $password_repeat = isset($_POST['account_password_repeat']) ? wc_clean(wp_unslash($_POST['account_password_repeat'])) : '';
+    $accepted_terms  = !empty($_POST['account_accept_terms']);
+
+    echo '<p class="form-row form-row-wide dpt-guest-password-repeat"><label for="account_password_repeat">Повторите пароль&nbsp;<span class="required">*</span></label><input type="password" class="input-text" name="account_password_repeat" id="account_password_repeat" value="' . esc_attr($password_repeat) . '" placeholder="Повторите пароль" /></p>';
+    echo '<p class="form-row form-row-wide dpt-guest-terms"><label class="woocommerce-form__label woocommerce-form__label-for-checkbox checkbox"><input type="checkbox" class="woocommerce-form__input woocommerce-form__input-checkbox input-checkbox" name="account_accept_terms" id="account_accept_terms" value="1" ' . checked($accepted_terms, true, false) . ' /> <span>Я принимаю условия <a href="' . esc_url(home_url('/blog/')) . '">пользовательского соглашения</a> и <a href="' . esc_url(home_url('/privacy-policy/')) . '">политику конфиденциальности</a></span></label></p>';
+}, 20);
+
+add_filter('woocommerce_registration_errors', function ($errors, $username, $email) {
+    if (!dpt_is_account_guest_surface()) {
+        return $errors;
+    }
+
+    $first_name = isset($_POST['account_first_name']) ? wc_clean(wp_unslash($_POST['account_first_name'])) : '';
+    $last_name  = isset($_POST['account_last_name']) ? wc_clean(wp_unslash($_POST['account_last_name'])) : '';
+    $phone      = isset($_POST['account_phone']) ? wc_clean(wp_unslash($_POST['account_phone'])) : '';
+    $password   = isset($_POST['password']) ? (string) wp_unslash($_POST['password']) : '';
+    $repeat     = isset($_POST['account_password_repeat']) ? (string) wp_unslash($_POST['account_password_repeat']) : '';
+
+    if ($first_name === '') {
+        $errors->add('account_first_name_error', 'Укажите имя.');
+    }
+    if ($last_name === '') {
+        $errors->add('account_last_name_error', 'Укажите фамилию.');
+    }
+    if ($phone === '') {
+        $errors->add('account_phone_error', 'Укажите телефон.');
+    }
+    if ($repeat === '') {
+        $errors->add('account_password_repeat_error', 'Повторите пароль.');
+    }
+    if ($password !== '' && $repeat !== '' && $password !== $repeat) {
+        $errors->add('account_password_repeat_match_error', 'Пароли не совпадают.');
+    }
+    if (empty($_POST['account_accept_terms'])) {
+        $errors->add('account_accept_terms_error', 'Подтвердите согласие с условиями и политикой конфиденциальности.');
+    }
+
+    return $errors;
+}, 20, 3);
+
+add_action('woocommerce_created_customer', function ($customer_id) {
+    $first_name = isset($_POST['account_first_name']) ? wc_clean(wp_unslash($_POST['account_first_name'])) : '';
+    $last_name  = isset($_POST['account_last_name']) ? wc_clean(wp_unslash($_POST['account_last_name'])) : '';
+    $phone      = isset($_POST['account_phone']) ? wc_clean(wp_unslash($_POST['account_phone'])) : '';
+
+    if ($first_name !== '') {
+        update_user_meta($customer_id, 'first_name', $first_name);
+    }
+    if ($last_name !== '') {
+        update_user_meta($customer_id, 'last_name', $last_name);
+    }
+    if ($phone !== '') {
+        update_user_meta($customer_id, 'billing_phone', $phone);
+    }
+
+    $display_name = trim($first_name . ' ' . $last_name);
+    if ($display_name !== '') {
+        wp_update_user(array(
+            'ID'           => $customer_id,
+            'display_name' => $display_name,
+            'first_name'   => $first_name,
+            'last_name'    => $last_name,
+        ));
+    }
+}, 20);
+
+add_action('woocommerce_after_customer_login_form', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+
+    echo '<section class="dpt-account-guest-benefits">';
+    echo '<article><span class="dpt-account-guest-benefits__icon">🛡️</span><div><strong>Безопасность данных</strong><p>Мы надёжно храним и защищаем ваши персональные данные.</p></div></article>';
+    echo '<article><span class="dpt-account-guest-benefits__icon">⚙️</span><div><strong>Персональные скидки</strong><p>Доступ к специальным ценам и эксклюзивным предложениям.</p></div></article>';
+    echo '<article><span class="dpt-account-guest-benefits__icon">🕘</span><div><strong>История заказов</strong><p>Удобный просмотр и повтор предыдущих заказов.</p></div></article>';
+    echo '<article><span class="dpt-account-guest-benefits__icon">🎧</span><div><strong>Поддержка 24/7</strong><p>Персональный менеджер и быстрая помощь по заказам.</p></div></article>';
+    echo '</section>';
+}, 50);
+
+add_action('wp_head', function () {
+    if (!dpt_is_account_guest_surface()) {
+        return;
+    }
+    ?>
+    <style id="dpt-account-guest-ui-20260606">
+    body.woocommerce-account .dpt-wc-shell{padding:20px 0 56px!important;background:linear-gradient(180deg,#f5f8fd 0%,#eff5fc 100%)!important;}
+    body.woocommerce-account .dpt-wc-container{width:min(1360px,calc(100% - 40px))!important;max-width:1360px!important;}
+    body.woocommerce-account .dpt-wc-head,
+    body.woocommerce-account .wf_pagetitle,
+    body.woocommerce-account .woocommerce-notices-wrapper:empty{display:none!important;}
+    body.woocommerce-account #wf-main,
+    body.woocommerce-account #wf-main *,
+    body.woocommerce-account .dpt-account-guest-hero,
+    body.woocommerce-account .dpt-account-guest-hero *,
+    body.woocommerce-account #customer_login,
+    body.woocommerce-account #customer_login *,
+    body.woocommerce-account .dpt-account-guest-benefits,
+    body.woocommerce-account .dpt-account-guest-benefits *{opacity:1!important;visibility:visible!important;filter:none!important;transform:none!important;animation:none!important;}
+    body.woocommerce-account .dpt-wc-container>.woocommerce{display:block!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;}
+    body.woocommerce-account #customer_login{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important;gap:28px!important;margin:0!important;align-items:start!important;}
+    body.woocommerce-account #customer_login:before,
+    body.woocommerce-account #customer_login:after{display:none!important;}
+    body.woocommerce-account #customer_login .u-column1,
+    body.woocommerce-account #customer_login .u-column2{width:100%!important;float:none!important;max-width:none!important;margin:0!important;}
+    body.woocommerce-account .woocommerce form.login,
+    body.woocommerce-account .woocommerce form.register{margin:0!important;padding:28px!important;background:#fff!important;border:1px solid rgba(19,35,58,.08)!important;border-radius:28px!important;box-shadow:0 20px 44px rgba(19,35,58,.08)!important;}
+    body.woocommerce-account .dpt-account-guest-hero{display:grid!important;gap:22px!important;margin:8px 0 28px!important;}
+    body.woocommerce-account .dpt-account-guest-hero__crumbs{display:flex!important;align-items:center!important;gap:10px!important;color:#7a879d!important;font-size:14px!important;font-weight:600!important;}
+    body.woocommerce-account .dpt-account-guest-hero__crumbs a{color:#7a879d!important;text-decoration:none!important;}
+    body.woocommerce-account .dpt-account-guest-hero__intro{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr)!important;gap:24px!important;align-items:start!important;}
+    body.woocommerce-account .dpt-account-guest-hero__intro h1{margin:0 0 10px!important;color:#13233a!important;font-size:clamp(34px,4vw,52px)!important;line-height:1.02!important;font-weight:900!important;}
+    body.woocommerce-account .dpt-account-guest-hero__intro p{margin:0!important;color:#58667d!important;font-size:18px!important;line-height:1.65!important;max-width:860px!important;}
+    body.woocommerce-account .dpt-account-guest-hero__aside{padding:24px!important;background:#fff!important;border:1px solid rgba(19,35,58,.08)!important;border-radius:24px!important;box-shadow:0 12px 26px rgba(19,35,58,.05)!important;}
+    body.woocommerce-account .dpt-account-guest-hero__aside strong{display:block!important;margin-bottom:10px!important;color:#13233a!important;font-size:18px!important;}
+    body.woocommerce-account .dpt-account-guest-hero__aside span{display:block!important;color:#5f6d83!important;font-size:15px!important;line-height:1.6!important;}
+    body.woocommerce-account .dpt-guest-card__header{display:flex!important;align-items:flex-start!important;gap:16px!important;margin-bottom:22px!important;}
+    body.woocommerce-account .dpt-guest-card__icon{width:58px!important;height:58px!important;border-radius:18px!important;background:linear-gradient(135deg,#efe2ff 0%,#f8f1ff 100%)!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:24px!important;line-height:1!important;flex:0 0 58px!important;}
+    body.woocommerce-account .dpt-guest-card__header h2{margin:4px 0 6px!important;color:#13233a!important;font-size:32px!important;line-height:1.1!important;font-weight:900!important;}
+    body.woocommerce-account .dpt-guest-card__header p{margin:0!important;color:#6f7d92!important;font-size:15px!important;line-height:1.55!important;}
+    body.woocommerce-account .woocommerce form .form-row{margin:0 0 16px!important;padding:0!important;}
+    body.woocommerce-account .woocommerce form .form-row label{display:block!important;margin:0 0 10px!important;color:#24334a!important;font-size:14px!important;font-weight:800!important;line-height:1.2!important;}
+    body.woocommerce-account .woocommerce form .form-row .required{color:#ff6a00!important;}
+    body.woocommerce-account .woocommerce form .form-row input.input-text{height:58px!important;border-radius:16px!important;border:1px solid rgba(19,35,58,.12)!important;background:#fff!important;padding:0 18px!important;font-size:16px!important;color:#13233a!important;box-shadow:none!important;}
+    body.woocommerce-account .woocommerce form .form-row input.input-text::placeholder{color:#9aa6b6!important;}
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].woocommerce-form__input-checkbox,
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].input-checkbox,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].woocommerce-form__input-checkbox,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].input-checkbox{appearance:none!important;-webkit-appearance:none!important;width:18px!important;height:18px!important;min-width:18px!important;max-width:18px!important;flex:0 0 18px!important;padding:0!important;margin:0!important;border:1.5px solid rgba(19,35,58,.24)!important;border-radius:6px!important;background:#fff!important;box-shadow:none!important;display:inline-block!important;position:relative!important;vertical-align:middle!important;cursor:pointer!important;}
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].woocommerce-form__input-checkbox:checked,
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].input-checkbox:checked,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].woocommerce-form__input-checkbox:checked,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].input-checkbox:checked{background:#ff8a00!important;border-color:#ff8a00!important;}
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].woocommerce-form__input-checkbox:checked:after,
+    body.woocommerce-account .woocommerce form.login input[type="checkbox"].input-checkbox:checked:after,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].woocommerce-form__input-checkbox:checked:after,
+    body.woocommerce-account .dpt-guest-terms input[type="checkbox"].input-checkbox:checked:after{content:''!important;position:absolute!important;left:5px!important;top:1px!important;width:5px!important;height:10px!important;border:solid #fff!important;border-width:0 2px 2px 0!important;transform:rotate(45deg)!important;}
+    body.woocommerce-account .woocommerce form .show-password-input::after,
+    body.woocommerce-account .woocommerce form .show-password-input{right:18px!important;top:50%!important;transform:translateY(-50%)!important;color:#7d88a3!important;}
+    body.woocommerce-account .woocommerce form.login .woocommerce-form-login__rememberme{display:flex!important;align-items:center!important;gap:10px!important;margin:2px 0 0!important;color:#5e6d85!important;font-size:14px!important;font-weight:600!important;}
+    body.woocommerce-account .woocommerce form.login .woocommerce-form-login__rememberme input{margin:0!important;}
+    body.woocommerce-account .lost_password{margin:0 0 0 auto!important;font-size:14px!important;font-weight:700!important;}
+    body.woocommerce-account .lost_password a{color:#ff8a00!important;text-decoration:none!important;}
+    body.woocommerce-account .woocommerce form.login .form-row-last{display:flex!important;justify-content:flex-end!important;align-items:center!important;}
+    body.woocommerce-account .woocommerce-Button,
+    body.woocommerce-account .woocommerce button.button,
+    body.woocommerce-account .woocommerce input.button{width:100%!important;height:58px!important;border:0!important;border-radius:16px!important;background:linear-gradient(180deg,#ff8f16 0%,#ff6e00 100%)!important;color:#fff!important;font-size:18px!important;font-weight:900!important;box-shadow:0 16px 30px rgba(255,138,0,.22)!important;}
+    body.woocommerce-account .woocommerce-form-login .woocommerce-button,
+    body.woocommerce-account .woocommerce-form-register .woocommerce-Button{margin-top:8px!important;}
+    body.woocommerce-account .dpt-guest-social{margin-top:24px!important;padding-top:20px!important;border-top:1px solid rgba(19,35,58,.08)!important;}
+    body.woocommerce-account .dpt-guest-social>span{display:flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;margin-bottom:16px!important;color:#7e889d!important;font-size:14px!important;font-weight:700!important;}
+    body.woocommerce-account .dpt-guest-social>span:before,
+    body.woocommerce-account .dpt-guest-social>span:after{content:'';height:1px;flex:1;background:rgba(19,35,58,.1);}
+    body.woocommerce-account .dpt-guest-social__grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;}
+    body.woocommerce-account .dpt-guest-social__grid a{height:48px!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:14px!important;border:1px solid rgba(19,35,58,.1)!important;background:#fff!important;color:#24334a!important;text-decoration:none!important;font-size:15px!important;font-weight:800!important;}
+    body.woocommerce-account .woocommerce form.register{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 16px!important;}
+    body.woocommerce-account .woocommerce form.register .dpt-guest-card__header,
+    body.woocommerce-account .woocommerce form.register .woocommerce-form-row--wide,
+    body.woocommerce-account .woocommerce form.register .dpt-guest-register-phone,
+    body.woocommerce-account .woocommerce form.register .dpt-guest-password-repeat,
+    body.woocommerce-account .woocommerce form.register .dpt-guest-terms,
+    body.woocommerce-account .woocommerce form.register .woocommerce-privacy-policy-text,
+    body.woocommerce-account .woocommerce form.register .clear,
+    body.woocommerce-account .woocommerce form.register .form-row-wide{grid-column:1 / -1!important;}
+    body.woocommerce-account .woocommerce form.register .form-row-first,
+    body.woocommerce-account .woocommerce form.register .form-row-last{width:100%!important;float:none!important;}
+    body.woocommerce-account .woocommerce form.register .woocommerce-FormRow.form-row{width:100%!important;float:none!important;}
+    body.woocommerce-account .woocommerce form.register .clear{display:none!important;}
+    body.woocommerce-account .dpt-guest-terms label{display:flex!important;align-items:flex-start!important;gap:10px!important;margin:0!important;font-size:14px!important;font-weight:600!important;color:#58677c!important;line-height:1.6!important;}
+    body.woocommerce-account .dpt-guest-terms input{margin-top:3px!important;flex:0 0 auto!important;}
+    body.woocommerce-account .dpt-guest-terms a{color:#ff8a00!important;text-decoration:none!important;}
+    body.woocommerce-account .woocommerce form.register .woocommerce-privacy-policy-text{display:none!important;}
+    body.woocommerce-account .dpt-account-guest-benefits{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important;margin-top:26px!important;}
+    body.woocommerce-account .dpt-account-guest-benefits article{display:flex!important;align-items:flex-start!important;gap:14px!important;padding:22px 20px!important;background:#fff!important;border:1px solid rgba(19,35,58,.08)!important;border-radius:22px!important;box-shadow:0 14px 30px rgba(19,35,58,.06)!important;}
+    body.woocommerce-account .dpt-account-guest-benefits__icon{width:48px!important;height:48px!important;border-radius:16px!important;background:linear-gradient(135deg,#f2e9ff 0%,#faf6ff 100%)!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:22px!important;flex:0 0 48px!important;}
+    body.woocommerce-account .dpt-account-guest-benefits strong{display:block!important;margin-bottom:5px!important;color:#13233a!important;font-size:17px!important;font-weight:900!important;}
+    body.woocommerce-account .dpt-account-guest-benefits p{margin:0!important;color:#69788f!important;font-size:14px!important;line-height:1.55!important;}
+    body.woocommerce-account .woocommerce-form-login .clear,
+    body.woocommerce-account .woocommerce-form-register .clear{display:none!important;}
+    body.woocommerce-account .woocommerce-error,
+    body.woocommerce-account .woocommerce-message,
+    body.woocommerce-account .woocommerce-info{margin:0 0 18px!important;border-radius:18px!important;border:1px solid rgba(19,35,58,.08)!important;background:#fff!important;box-shadow:0 10px 26px rgba(19,35,58,.05)!important;}
+    @media (max-width:1180px){
+      body.woocommerce-account #customer_login{grid-template-columns:1fr!important;}
+      body.woocommerce-account .dpt-account-guest-hero__intro{grid-template-columns:1fr!important;}
+      body.woocommerce-account .dpt-account-guest-benefits{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+    }
+    @media (max-width:767px){
+      body.woocommerce-account .dpt-wc-container{width:calc(100% - 20px)!important;}
+      body.woocommerce-account .dpt-account-guest-hero__intro h1{font-size:36px!important;}
+      body.woocommerce-account .woocommerce form.login,
+      body.woocommerce-account .woocommerce form.register{padding:22px 18px!important;border-radius:22px!important;}
+      body.woocommerce-account .woocommerce form.register{grid-template-columns:1fr!important;}
+      body.woocommerce-account .dpt-guest-social__grid,
+      body.woocommerce-account .dpt-account-guest-benefits{grid-template-columns:1fr!important;}
+      body.woocommerce-account .woocommerce form .form-row input.input-text,
+      body.woocommerce-account .woocommerce-Button,
+      body.woocommerce-account .woocommerce button.button,
+      body.woocommerce-account .woocommerce input.button{height:54px!important;font-size:16px!important;}
+    }
+    </style>
+    <?php
+}, 100090);
+
 
 
 
