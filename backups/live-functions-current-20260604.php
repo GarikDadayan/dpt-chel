@@ -133,7 +133,7 @@ add_action('template_redirect', function () {
     ob_start(function ($html) {
         $target = esc_url(home_url('/kontakty/'));
         $html = preg_replace('#(<a[^>]*title="Контакты"[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)#u', '$1' . $target, $html);
-        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)([^"]*"[^>]*>\s*Контакты\s*</a>)#u', '$1' . $target . '$3', $html);
+        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)([^"]*"[^>]*>\s*Контакты\s*</a>)#u', '$1' . $target . '$3', $html);
         return $html;
     });
 }, 0);
