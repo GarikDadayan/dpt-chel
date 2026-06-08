@@ -83,6 +83,12 @@ function dpt_is_contacts_request() {
     return in_array($path, array('kontakty', 'contact', 'contacts'), true);
 }
 
+function dpt_is_support_request() {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim(rawurldecode((string) wp_parse_url($path, PHP_URL_PATH)), '/');
+    return $path === 'помощь-и-поддержка';
+}
+
 add_action('init', function () {
     if (is_admin()) {
         return;
@@ -157,6 +163,10 @@ add_filter('the_content', function ($content) {
 
     if (is_page('kontakty') || dpt_is_contacts_request()) {
         return function_exists('dpt_render_contacts_page') ? dpt_render_contacts_page() : $content;
+    }
+
+    if (is_page(103) || dpt_is_support_request()) {
+        return function_exists('dpt_render_support_page') ? dpt_render_support_page() : $content;
     }
 
     if (is_account_page()) {
@@ -2731,6 +2741,189 @@ function dpt_render_contacts_page() {
     return ob_get_clean();
 }
 
+function dpt_render_support_page() {
+    $catalog_url   = home_url('/catalog/');
+    $account_url   = home_url('/my-account/');
+    $terms_url     = home_url('/blog/');
+    $contacts_url  = home_url('/kontakty/');
+    $checkout_url  = function_exists('wc_get_checkout_url') ? wc_get_checkout_url() : home_url('/checkout/');
+    $whatsapp_url  = 'https://wa.me/79630844786?text=%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%BF%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%83%20%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%D1%83%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0';
+    $telegram_url  = 'https://t.me/dptchel';
+    $support_email = 'support@dpt-chel.ru';
+
+    $feature_cards = array(
+        array(
+            'icon'  => 'far fa-file-invoice',
+            'title' => 'Как сделать заказ',
+            'text'  => 'Пошаговая инструкция по оформлению заказа',
+            'link'  => $checkout_url,
+        ),
+        array(
+            'icon'  => 'far fa-truck-fast',
+            'title' => 'Доставка и оплата',
+            'text'  => 'Способы доставки, оплаты и сроки',
+            'link'  => $terms_url,
+        ),
+        array(
+            'icon'  => 'far fa-arrow-rotate-left',
+            'title' => 'Возврат и обмен',
+            'text'  => 'Условия возврата и обмена товаров',
+            'link'  => $terms_url . '#returns',
+        ),
+        array(
+            'icon'  => 'far fa-shield-check',
+            'title' => 'Гарантии',
+            'text'  => 'Гарантия на инструмент и условия обслуживания',
+            'link'  => $terms_url . '#responsibility',
+        ),
+        array(
+            'icon'  => 'far fa-user',
+            'title' => 'Личный кабинет',
+            'text'  => 'Управление заказами, профилем и настройками',
+            'link'  => $account_url,
+        ),
+    );
+
+    $faqs = array(
+        array(
+            'question' => 'Как зарегистрироваться на сайте?',
+            'answer'   => 'Откройте личный кабинет, заполните email, пароль и данные профиля. После регистрации вы сможете оформлять заказы, отслеживать статусы и запрашивать документы.',
+        ),
+        array(
+            'question' => 'Как оформить заказ?',
+            'answer'   => 'Добавьте товары в корзину, перейдите к оформлению заказа и заполните контактные данные. Если нужен счёт или подбор аналога, менеджер поможет в WhatsApp или Telegram.',
+        ),
+        array(
+            'question' => 'Какие способы оплаты доступны?',
+            'answer'   => 'Мы работаем с юридическими и физическими лицами. Доступны безналичная оплата по счёту, согласованные B2B-условия и оплата при оформлении заказа на сайте.',
+        ),
+        array(
+            'question' => 'Как узнать статус моего заказа?',
+            'answer'   => 'Статус можно посмотреть в личном кабинете во вкладке Заказы. Дополнительно менеджер отправляет подтверждение и обновления по телефону, email или в мессенджере.',
+        ),
+        array(
+            'question' => 'Как вернуть или обменять товар?',
+            'answer'   => 'Если есть производственный брак или ошибка в комплектации, свяжитесь с нами любым удобным способом. Мы проверим ситуацию и предложим обмен либо возврат по согласованной процедуре.',
+        ),
+        array(
+            'question' => 'Сколько стоит и сколько занимает доставка?',
+            'answer'   => 'Стоимость и срок зависят от региона, наличия товара и выбранной транспортной компании. По Челябинску и по России условия подбираются менеджером сразу после оформления заказа.',
+        ),
+        array(
+            'question' => 'Где посмотреть счёт на оплату?',
+            'answer'   => 'Счёт и коммерческое предложение отправляются менеджером на email или в мессенджер. Для постоянных клиентов документы также фиксируются в переписке и личном кабинете.',
+        ),
+    );
+
+    $benefits = array(
+        array('icon' => 'far fa-badge-check', 'title' => 'Оригинальная продукция', 'text' => 'Работаем только с проверенными производителями'),
+        array('icon' => 'far fa-truck-fast', 'title' => 'Быстрая доставка', 'text' => 'Доставляем по всей России и странам СНГ'),
+        array('icon' => 'far fa-headset', 'title' => 'Профессиональная поддержка', 'text' => 'Опытные специалисты всегда на связи'),
+        array('icon' => 'far fa-arrow-right-arrow-left', 'title' => 'Возврат и обмен', 'text' => '14 дней на возврат без лишних вопросов'),
+    );
+
+    ob_start();
+    ?>
+    <section class="dpt-support-page">
+        <div class="dpt-support-shell">
+            <div class="dpt-support-hero">
+                <div class="dpt-support-hero__copy">
+                    <div class="dpt-support-breadcrumbs">Главная <span>/</span> Помощь и поддержка</div>
+                    <h1>Помощь и поддержка</h1>
+                    <p>Мы всегда готовы помочь и ответить на ваши вопросы.</p>
+                </div>
+            </div>
+
+            <div class="dpt-support-feature-grid">
+                <?php foreach ($feature_cards as $card) : ?>
+                    <article class="dpt-support-feature-card">
+                        <div class="dpt-support-feature-card__icon"><i class="<?php echo esc_attr($card['icon']); ?>"></i></div>
+                        <div class="dpt-support-feature-card__body">
+                            <h3><?php echo esc_html($card['title']); ?></h3>
+                            <p><?php echo esc_html($card['text']); ?></p>
+                            <a href="<?php echo esc_url($card['link']); ?>">Подробнее <span>&rarr;</span></a>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-support-main">
+                <section class="dpt-support-faq">
+                    <div class="dpt-support-faq__head">
+                        <h2>Часто задаваемые вопросы</h2>
+                    </div>
+                    <div class="dpt-support-faq__grid">
+                        <div class="dpt-support-faq__list">
+                            <?php foreach ($faqs as $index => $faq) : ?>
+                                <details class="dpt-support-faq__item" <?php echo 0 === $index ? 'open' : ''; ?>>
+                                    <summary><?php echo esc_html($faq['question']); ?><i class="far fa-angle-down"></i></summary>
+                                    <div class="dpt-support-faq__answer"><?php echo esc_html($faq['answer']); ?></div>
+                                </details>
+                            <?php endforeach; ?>
+                            <a class="dpt-support-faq__button" href="<?php echo esc_url($contacts_url); ?>">Все вопросы и ответы <span>&rarr;</span></a>
+                        </div>
+                        <div class="dpt-support-faq__aside">
+                            <div class="dpt-support-faq__visual">
+                                <div class="dpt-support-faq__bubble">?</div>
+                                <div class="dpt-support-faq__dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <h3>Не нашли ответ?</h3>
+                            <p>Напишите нам, и мы свяжемся с вами в ближайшее время.</p>
+                            <a class="dpt-support-faq__ask" href="<?php echo esc_url($whatsapp_url); ?>" target="_blank" rel="noopener">Задать вопрос</a>
+                        </div>
+                    </div>
+                </section>
+
+                <aside class="dpt-support-contact">
+                    <h2>Связаться с нами</h2>
+                    <div class="dpt-support-contact__stack">
+                        <article class="dpt-support-contact__card">
+                            <div class="dpt-support-contact__icon"><i class="far fa-headset"></i></div>
+                            <div class="dpt-support-contact__body">
+                                <h3>Техническая поддержка</h3>
+                                <p>Консультации по подбору инструмента и техническим вопросам</p>
+                                <a href="mailto:<?php echo esc_attr($support_email); ?>"><?php echo esc_html($support_email); ?></a>
+                            </div>
+                            <a class="dpt-support-contact__action" href="mailto:<?php echo esc_attr($support_email); ?>">Написать</a>
+                        </article>
+                        <article class="dpt-support-contact__card">
+                            <div class="dpt-support-contact__icon"><i class="far fa-phone-volume"></i></div>
+                            <div class="dpt-support-contact__body">
+                                <h3>Отдел продаж</h3>
+                                <p>Помощь в оформлении заказа и сотрудничестве</p>
+                                <a href="tel:+79630844786">8 800 775-19-82</a>
+                            </div>
+                            <a class="dpt-support-contact__action" href="<?php echo esc_url($whatsapp_url); ?>" target="_blank" rel="noopener">Написать</a>
+                        </article>
+                        <article class="dpt-support-contact__card">
+                            <div class="dpt-support-contact__icon"><i class="far fa-clock"></i></div>
+                            <div class="dpt-support-contact__body">
+                                <h3>Часы работы</h3>
+                                <p>Пн - Пт: 9:00 - 18:00<br>Сб - Вс: выходной</p>
+                            </div>
+                            <a class="dpt-support-contact__action" href="<?php echo esc_url($contacts_url); ?>">Все контакты</a>
+                        </article>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="dpt-support-benefits">
+                <?php foreach ($benefits as $benefit) : ?>
+                    <article class="dpt-support-benefit">
+                        <div class="dpt-support-benefit__icon"><i class="<?php echo esc_attr($benefit['icon']); ?>"></i></div>
+                        <div class="dpt-support-benefit__copy">
+                            <h3><?php echo esc_html($benefit['title']); ?></h3>
+                            <p><?php echo esc_html($benefit['text']); ?></p>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+    <?php
+    return ob_get_clean();
+}
+
 add_action('wp_head', function () {
     if (!is_page('kontakty') && !dpt_is_contacts_request()) {
         return;
@@ -2817,6 +3010,109 @@ add_action('wp_footer', function () {
     }
     echo '<script id="dpt-contacts-page-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.wf_pagetitle").forEach(function(el){if(el){el.remove();}});}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,120);setTimeout(clean,700);})();</script>';
 }, 100008);
+
+add_action('template_redirect', function () {
+    if (!is_page(103) && !dpt_is_support_request()) {
+        return;
+    }
+    ob_start(function ($html) {
+        $html = str_replace('<div class="search-results woocommerce"></div>', '', $html);
+        $html = preg_replace('#<section id="wf_pagetitle" class="wf_pagetitle wf-text-center">.*?</section>#s', '', $html, 1);
+        $html = preg_replace('#<div id="wf-sidebar" class="wf-col-lg-4 wf-col-md-12 wf-col-12">.*?<div id="wf-main"#s', '<div id="wf-main"', $html, 1);
+        return $html;
+    });
+}, 100009);
+
+add_action('wp_head', function () {
+    if (!is_page(103) && !dpt_is_support_request()) {
+        return;
+    }
+    ?>
+    <style id="dpt-support-page-css">
+    #wf_pagetitle{display:none!important}
+    #wf_header ul,#wf_header li{list-style:none!important;margin:0!important;padding:0!important}
+    #wf_header .dpt-site-header__shell{display:block!important;background:#fff!important;border-radius:28px!important;padding:14px 20px!important;box-shadow:0 8px 28px rgba(14,25,44,.12)!important}
+    #wf_header .dpt-site-header__row--secondary{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;gap:22px!important}
+    #wf_header .dpt-site-header__catalog .product-categories-btn{display:inline-flex!important;align-items:center!important;gap:10px!important;height:56px!important;padding:0 28px!important;border-radius:18px!important;background:#f6921e!important;color:#fff!important;font-weight:700!important;text-transform:uppercase!important;text-decoration:none!important}
+    #wf_header .dpt-site-header__nav .wf_navbar-mainmenu{display:flex!important;align-items:center!important;gap:28px!important;flex-wrap:nowrap!important}
+    #wf_header .dpt-site-header__nav .wf_navbar-mainmenu>li>a{display:inline-flex!important;white-space:nowrap!important;font-size:16px!important;line-height:1.2!important;color:#1e2f69!important;font-weight:700!important}
+    #wf_header .dpt-site-header__actions .wf_navbar-list-right{display:inline-flex!important;align-items:center!important;gap:14px!important}
+    #wf_header .search-results.woocommerce,#wf_header .search-results,#wf_header .dpt-site-header__catalog .wf_navbar-nav,#wf_header .dpt-site-header__catalog .dropdown-menu,#wf_header .product-categories .wf_mobilenav-dropdown-toggle,#wf_header .product-categories .dpt-product-categories__toggle{display:none!important;visibility:hidden!important;opacity:0!important;max-height:0!important;overflow:hidden!important;pointer-events:none!important}
+
+    body.page-id-103 .wf_posts.wf-py-default{padding:28px 0 36px!important;background:linear-gradient(180deg,#f7faff 0%,#eef4ff 100%)!important}
+    body.page-id-103 .wf_posts>.wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
+    body.page-id-103 .wf-row.wf-g-5{display:block!important}
+    body.page-id-103 #wf-sidebar,body.page-id-103 .wf_widget-area,body.page-id-103 #search-1,body.page-id-103 #archives-1{display:none!important}
+    body.page-id-103 #wf-main,body.page-id-103 #wf-main.wf-col-lg-8{width:100%!important;max-width:100%!important;flex:0 0 100%!important;padding:0!important;margin:0!important}
+    body.page-id-103 article.page{background:transparent!important;box-shadow:none!important;border:0!important}
+    body.page-id-103 .entry-content{margin:0!important}
+
+    .dpt-support-page{color:#13233a}
+    .dpt-support-shell{display:grid;gap:18px}
+    .dpt-support-breadcrumbs{display:flex;align-items:center;gap:10px;color:#7a8aa2;font-size:14px;font-weight:600}
+    .dpt-support-breadcrumbs span{opacity:.5}
+    .dpt-support-hero h1{margin:0 0 10px;font-size:52px;line-height:1.04;font-weight:900;color:#13233a}
+    .dpt-support-hero p{margin:0;max-width:620px;font-size:18px;line-height:1.55;color:#5b6d87}
+
+    .dpt-support-feature-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+    .dpt-support-feature-card,.dpt-support-faq,.dpt-support-contact,.dpt-support-benefits{background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-support-feature-card{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px;align-items:start}
+    .dpt-support-feature-card__icon,.dpt-support-contact__icon,.dpt-support-benefit__icon{width:52px;height:52px;border-radius:16px;background:#fff3e6;color:#ff8a00;display:flex;align-items:center;justify-content:center;font-size:22px}
+    .dpt-support-feature-card h3,.dpt-support-contact h2,.dpt-support-faq h2{margin:0 0 8px;font-size:22px;line-height:1.15;font-weight:900;color:#13233a}
+    .dpt-support-feature-card p,.dpt-support-contact__body p,.dpt-support-benefit__copy p{margin:0;color:#60708a;font-size:14px;line-height:1.55}
+    .dpt-support-feature-card a,.dpt-support-contact__body a{display:inline-flex;align-items:center;gap:6px;margin-top:10px;color:#ff8a00;text-decoration:none;font-size:14px;font-weight:800}
+
+    .dpt-support-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.9fr);gap:18px;align-items:start}
+    .dpt-support-faq,.dpt-support-contact{padding:20px}
+    .dpt-support-faq__grid{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:18px;align-items:start}
+    .dpt-support-faq__list{display:grid;gap:10px}
+    .dpt-support-faq__item{border:1px solid rgba(19,35,58,.09);border-radius:14px;background:#fff;overflow:hidden}
+    .dpt-support-faq__item summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;list-style:none;cursor:pointer;color:#13233a;font-size:14px;font-weight:800}
+    .dpt-support-faq__item summary::-webkit-details-marker{display:none}
+    .dpt-support-faq__item[open] summary{border-bottom:1px solid rgba(19,35,58,.08)}
+    .dpt-support-faq__item summary i{color:#6d7d95;transition:transform .2s ease}
+    .dpt-support-faq__item[open] summary i{transform:rotate(180deg)}
+    .dpt-support-faq__answer{padding:0 18px 16px;color:#657792;font-size:14px;line-height:1.6}
+    .dpt-support-faq__button,.dpt-support-faq__ask,.dpt-support-contact__action{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:14px;background:#ff8a00;color:#fff;text-decoration:none;font-size:14px;font-weight:800}
+    .dpt-support-faq__aside{display:grid;gap:14px;align-content:start;justify-items:center;text-align:center;padding:12px 4px 0}
+    .dpt-support-faq__visual{display:grid;justify-items:center;gap:12px}
+    .dpt-support-faq__bubble{display:flex;align-items:center;justify-content:center;width:108px;height:108px;border-radius:32px;background:radial-gradient(circle at top,#ffd38a 0%,#ffb552 42%,#ff8a00 100%);color:#fff;font-size:60px;font-weight:900;box-shadow:0 16px 30px rgba(255,138,0,.2)}
+    .dpt-support-faq__dots{display:flex;gap:8px}
+    .dpt-support-faq__dots span{width:11px;height:11px;border-radius:999px;background:#e2e8f3}
+    .dpt-support-faq__dots span:first-child{background:#ff8a00}
+    .dpt-support-faq__aside h3{margin:0;font-size:26px;line-height:1.15;font-weight:900;color:#13233a}
+    .dpt-support-faq__aside p{margin:0;color:#60708a;font-size:14px;line-height:1.55}
+
+    .dpt-support-contact__stack{display:grid;gap:14px}
+    .dpt-support-contact__card{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px;border:1px solid rgba(19,35,58,.08);border-radius:18px;background:#fff}
+    .dpt-support-contact__body h3,.dpt-support-benefit__copy h3{margin:0 0 6px;font-size:18px;line-height:1.2;font-weight:900;color:#13233a}
+
+    .dpt-support-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:16px}
+    .dpt-support-benefit{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:10px 14px;align-items:start}
+
+    #colophon.dpt-footer{margin-top:34px!important;background:#071a35!important;color:#dce6f7!important;padding:40px 0 18px!important}
+    #colophon.dpt-footer .wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
+    #colophon.dpt-footer .dpt-footer__grid{display:grid!important;grid-template-columns:1.3fr 1fr 1fr 1fr!important;gap:28px!important}
+    #colophon.dpt-footer .dpt-footer__col ul{list-style:none!important;margin:0!important;padding:0!important;display:grid!important;gap:10px!important}
+    #colophon.dpt-footer h3{color:#fff!important;font-size:24px!important;line-height:1.2!important;margin:0 0 14px!important}
+    #colophon.dpt-footer a,#colophon.dpt-footer p,#colophon.dpt-footer li{color:#dce6f7!important;font-size:16px!important;line-height:1.5!important;text-decoration:none!important}
+    #colophon.dpt-footer .dpt-footer__brand{color:#f6921e!important;font-size:24px!important;font-weight:700!important}
+    #colophon.dpt-footer .dpt-footer__links{display:flex!important;gap:14px!important;flex-wrap:wrap!important}
+    #colophon.dpt-footer .dpt-footer__bottom{margin-top:26px!important;border-top:1px solid rgba(255,255,255,.14)!important;padding-top:14px!important;color:#c7d5ee!important}
+
+    @media (max-width:1280px){.dpt-support-feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dpt-support-main{grid-template-columns:1fr}.dpt-support-faq__grid{grid-template-columns:1fr}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media (max-width:900px){#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}.dpt-support-feature-grid,.dpt-support-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-support-contact__card{grid-template-columns:52px minmax(0,1fr)}.dpt-support-contact__action{grid-column:2;justify-self:start}}
+    @media (max-width:767px){body.page-id-103 .wf_posts.wf-py-default{padding:18px 0 28px!important}.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-support-hero h1{font-size:38px}.dpt-support-hero p{font-size:16px}.dpt-support-feature-grid,.dpt-support-benefits,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-support-faq,.dpt-support-contact{padding:16px}.dpt-support-faq__item summary{padding:14px 16px;font-size:14px}.dpt-support-faq__answer{padding:0 16px 14px;font-size:14px}.dpt-support-feature-card{grid-template-columns:48px 1fr;padding:16px}.dpt-support-contact__card{padding:16px}}
+    </style>
+    <?php
+}, 100010);
+
+add_action('wp_footer', function () {
+    if (!is_page(103) && !dpt_is_support_request()) {
+        return;
+    }
+    echo '<script id="dpt-support-page-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.wf_pagetitle").forEach(function(el){if(el){el.remove();}});}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,120);setTimeout(clean,700);})();</script>';
+}, 100011);
 
 add_action('wp_head', function () {
     if (!is_page(array(2, 'sample-page'))) {
@@ -2925,6 +3221,9 @@ add_filter('pre_get_document_title', function ($title) {
     }
     if (is_page('kontakty') || dpt_is_contacts_request()) {
         return 'Контакты - dpt-chel.ru';
+    }
+    if (is_page(103) || dpt_is_support_request()) {
+        return 'Помощь и поддержка - dpt-chel.ru';
     }
     return $title;
 }, 20);
