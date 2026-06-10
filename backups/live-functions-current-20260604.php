@@ -89,6 +89,18 @@ function dpt_is_support_request() {
     return $path === 'помощь-и-поддержка';
 }
 
+function dpt_is_brands_request() {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim(rawurldecode((string) wp_parse_url($path, PHP_URL_PATH)), '/');
+    return in_array($path, array('brendy', 'brands', 'brand'), true);
+}
+
+function dpt_is_about_request() {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim(rawurldecode((string) wp_parse_url($path, PHP_URL_PATH)), '/');
+    return in_array($path, array('o-kompanii', 'about', 'company'), true);
+}
+
 add_action('init', function () {
     if (is_admin()) {
         return;
@@ -108,6 +120,32 @@ add_action('init', function () {
     ));
 }, 25);
 
+add_action('init', function () {
+    if (is_admin()) {
+        return;
+    }
+
+    $pages = array(
+        'brendy' => 'Бренды',
+        'o-kompanii' => 'О компании',
+    );
+
+    foreach ($pages as $slug => $title) {
+        $page = get_page_by_path($slug);
+        if ($page instanceof WP_Post) {
+            continue;
+        }
+
+        wp_insert_post(array(
+            'post_title'   => $title,
+            'post_name'    => $slug,
+            'post_status'  => 'publish',
+            'post_type'    => 'page',
+            'post_content' => 'Страница ' . $title . ' D&P Tools.',
+        ));
+    }
+}, 26);
+
 add_action('template_redirect', function () {
     $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
     $path = trim((string) wp_parse_url($path, PHP_URL_PATH), '/');
@@ -117,19 +155,54 @@ add_action('template_redirect', function () {
     }
 }, 2);
 
+add_action('template_redirect', function () {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim((string) wp_parse_url($path, PHP_URL_PATH), '/');
+    if (in_array($path, array('brands', 'brand'), true)) {
+        wp_safe_redirect(home_url('/brendy/'), 301);
+        exit;
+    }
+    if (in_array($path, array('about', 'company'), true)) {
+        wp_safe_redirect(home_url('/o-kompanii/'), 301);
+        exit;
+    }
+}, 3);
+
 add_filter('nav_menu_link_attributes', function ($atts, $item) {
     if (is_admin() || empty($item->title)) {
         return $atts;
     }
 
     $title = wp_strip_all_tags((string) $item->title);
-    if (mb_strtolower($title) !== 'контакты') {
-        return $atts;
-    }
+    $title_lc = mb_strtolower($title);
 
-    $atts['href'] = home_url('/kontakty/');
+    if ($title_lc === 'контакты') {
+        $atts['href'] = home_url('/kontakty/');
+    } elseif ($title_lc === 'бренды') {
+        $atts['href'] = home_url('/brendy/');
+    } elseif ($title_lc === 'о компании') {
+        $atts['href'] = home_url('/o-kompanii/');
+    }
     return $atts;
 }, 20, 2);
+
+add_filter('wp_nav_menu_items', function ($items, $args) {
+    if (is_admin() || stripos($items, '>Контакты<') === false || stripos($items, '>О компании<') !== false) {
+        return $items;
+    }
+
+    $about_item = '<li class="menu-item menu-item-type-post_type menu-item-object-page dpt-menu-about"><a href="' . esc_url(home_url('/o-kompanii/')) . '">О компании</a></li>';
+
+    if (preg_match('#(<li[^>]*>\s*<a[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $items)) {
+        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $about_item . '$1', $items, 1);
+    }
+
+    if (preg_match('#(<li[^>]*>\s*<a[^>]*>\s*Контакты\s*</a>\s*</li>)#u', $items)) {
+        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Контакты\s*</a>\s*</li>)#u', $about_item . '$1', $items, 1);
+    }
+
+    return $items . $about_item;
+}, 30, 2);
 
 add_action('template_redirect', function () {
     if (is_admin()) {
@@ -137,9 +210,13 @@ add_action('template_redirect', function () {
     }
 
     ob_start(function ($html) {
-        $target = esc_url(home_url('/kontakty/'));
-        $html = preg_replace('#(<a[^>]*title="Контакты"[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)#u', '$1' . $target, $html);
-        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)([^"]*"[^>]*>\s*Контакты\s*</a>)#u', '$1' . $target . '$3', $html);
+        $contacts_target = esc_url(home_url('/kontakty/'));
+        $brands_target   = esc_url(home_url('/brendy/'));
+        $about_target    = esc_url(home_url('/o-kompanii/'));
+        $html = preg_replace('#(<a[^>]*title="Контакты"[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)#u', '$1' . $contacts_target, $html);
+        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)([^"]*"[^>]*>\s*Контакты\s*</a>)#u', '$1' . $contacts_target . '$3', $html);
+        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/|https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/brands/)([^"]*"[^>]*>\s*Бренды\s*</a>)#u', '$1' . $brands_target . '$3', $html);
+        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/about/|https?://dpt-chel\.ru/company/)([^"]*"[^>]*>\s*О компании\s*</a>)#u', '$1' . $about_target . '$3', $html);
         return $html;
     });
 }, 0);
@@ -167,6 +244,14 @@ add_filter('the_content', function ($content) {
 
     if (is_page(103) || dpt_is_support_request()) {
         return function_exists('dpt_render_support_page') ? dpt_render_support_page() : $content;
+    }
+
+    if (is_page('brendy') || dpt_is_brands_request()) {
+        return function_exists('dpt_render_brands_page') ? dpt_render_brands_page() : $content;
+    }
+
+    if (is_page('o-kompanii') || dpt_is_about_request()) {
+        return function_exists('dpt_render_about_page') ? dpt_render_about_page() : $content;
     }
 
     if (is_account_page()) {
@@ -2636,14 +2721,244 @@ function dpt_render_order_terms_page() {
     return ob_get_clean();
 }
 
+function dpt_render_brands_page() {
+    $catalog_url   = home_url('/catalog/');
+    $contacts_url  = home_url('/kontakty/');
+    $hero_image    = 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg';
+    $brands = array(
+        array('name' => 'TaeguTec', 'slug' => 'taegutec', 'desc' => 'Корейский производитель твердосплавных пластин, фрез и токарной оснастки.', 'color' => '#00a6c7'),
+        array('name' => 'KORLOY', 'slug' => 'korloy', 'desc' => 'Инструмент для точения, фрезерования и сверления для серийного производства.', 'color' => '#2448b7'),
+        array('name' => 'ZCC-CT', 'slug' => 'zccct', 'desc' => 'Китайский бренд твердосплавного инструмента и оснастки для ЧПУ.', 'color' => '#4c596f'),
+        array('name' => 'Sandvik Coromant', 'slug' => 'sandvik', 'desc' => 'Премиальные решения для металлообработки и высокоскоростного резания.', 'color' => '#ff8a00'),
+        array('name' => 'ISCAR', 'slug' => 'iscar', 'desc' => 'Израильский производитель пластин, державок и фрезерного инструмента.', 'color' => '#2c4bd3'),
+        array('name' => 'Mitsubishi Materials', 'slug' => 'mitsubishi', 'desc' => 'Надёжный японский инструмент для сложных производственных задач.', 'color' => '#2b2b2b'),
+        array('name' => 'Kennametal', 'slug' => 'kennametal', 'desc' => 'Оснастка и инструмент для тяжёлой механообработки и универсальных станков.', 'color' => '#f1b800'),
+        array('name' => 'Walter', 'slug' => 'walter', 'desc' => 'Немецкие решения для фрезерования, сверления и токарной обработки.', 'color' => '#6e3ce8'),
+    );
+    $benefits = array(
+        array('icon' => 'far fa-badge-check', 'title' => 'Оригинальная продукция', 'text' => 'Поставляем инструмент только от проверенных производителей.'),
+        array('icon' => 'far fa-grid-2', 'title' => 'Широкий ассортимент', 'text' => 'Пластины, державки, фрезы, оснастка и расходные материалы.'),
+        array('icon' => 'far fa-headset', 'title' => 'Техническая поддержка', 'text' => 'Помогаем подобрать инструмент под задачу и режимы резания.'),
+        array('icon' => 'far fa-shield-check', 'title' => 'Гарантия качества', 'text' => 'Вся продукция сертифицирована и идёт с сопровождением.'),
+    );
+
+    ob_start();
+    ?>
+    <section class="dpt-brands-page">
+        <div class="dpt-brands-shell">
+            <div class="dpt-brands-breadcrumbs">Главная <span>/</span> Бренды</div>
+            <div class="dpt-brands-hero">
+                <div class="dpt-brands-hero__copy">
+                    <h1>Бренды</h1>
+                    <p>Мы работаем только с проверенными производителями, чтобы гарантировать высокое качество инструмента и надёжность в работе.</p>
+                </div>
+            </div>
+
+            <div class="dpt-brands-benefits">
+                <?php foreach ($benefits as $benefit) : ?>
+                    <article class="dpt-brands-benefit">
+                        <div class="dpt-brands-benefit__icon"><i class="<?php echo esc_attr($benefit['icon']); ?>"></i></div>
+                        <div class="dpt-brands-benefit__copy">
+                            <h3><?php echo esc_html($benefit['title']); ?></h3>
+                            <p><?php echo esc_html($benefit['text']); ?></p>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-brands-toolbar">
+                <div class="dpt-brands-search"><input type="text" placeholder="Поиск бренда..."></div>
+                <div class="dpt-brands-tabs">
+                    <span class="is-active">Все бренды</span>
+                    <span>Твердосплавный инструмент</span>
+                    <span>Оснастка</span>
+                    <span>Измерительный инструмент</span>
+                    <span>Другое</span>
+                </div>
+            </div>
+
+            <div class="dpt-brands-grid">
+                <?php foreach ($brands as $brand) : ?>
+                    <article class="dpt-brands-card">
+                        <div class="dpt-brands-card__logo dpt-brands-card__logo--<?php echo esc_attr($brand['slug']); ?>" style="--brand-color:<?php echo esc_attr($brand['color']); ?>">
+                            <span><?php echo esc_html($brand['name']); ?></span>
+                        </div>
+                        <div class="dpt-brands-card__copy">
+                            <h3><?php echo esc_html($brand['name']); ?></h3>
+                            <p><?php echo esc_html($brand['desc']); ?></p>
+                            <a href="<?php echo esc_url($catalog_url); ?>">Перейти в каталог <span>&rarr;</span></a>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-brands-cta">
+                <div class="dpt-brands-cta__copy">
+                    <h2>Не нашли нужный бренд?</h2>
+                    <p>Оставьте заявку, и мы проверим наличие, подберём аналог или предложим поставку под задачу вашего производства.</p>
+                    <a href="<?php echo esc_url($contacts_url); ?>">Оставить заявку</a>
+                </div>
+                <div class="dpt-brands-cta__visual">
+                    <img src="<?php echo esc_url($hero_image); ?>" alt="Инструмент D&P Tools">
+                </div>
+            </div>
+        </div>
+    </section>
+    <?php
+    return ob_get_clean();
+}
+
+function dpt_render_about_page() {
+    $catalog_url   = home_url('/catalog/');
+    $contacts_url  = home_url('/kontakty/');
+    $brands_url    = home_url('/brendy/');
+    $hero_image    = 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg';
+    $map_url       = 'https://static-maps.yandex.ru/1.x/?lang=ru_RU&ll=61.4372,55.2158&z=15&l=map&size=650,330&pt=61.4372,55.2158,pm2rdm';
+    $why_us = array(
+        array('icon' => 'far fa-box-check', 'title' => 'Более 5000 товаров', 'text' => 'В наличии и под заказ на складе и у поставщиков.'),
+        array('icon' => 'far fa-badge-check', 'title' => 'Оригинальная продукция', 'text' => 'Работаем только с официальными брендами и дистрибьюторами.'),
+        array('icon' => 'far fa-truck-fast', 'title' => 'Быстрая доставка', 'text' => 'Отгрузки по России и странам СНГ через надёжные ТК.'),
+        array('icon' => 'far fa-headset', 'title' => 'Техническая поддержка', 'text' => 'Подбираем инструмент под материал, станок и режимы резания.'),
+    );
+    $assortment = array(
+        array('title' => 'Токарные пластины', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D1%84%D0%BE%D1%82%D0%BE-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B-%D1%81%D0%B0%D0%B9%D1%82.jpg'),
+        array('title' => 'Сверлильный инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg'),
+        array('title' => 'Фрезерный инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg'),
+        array('title' => 'Мерный инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png'),
+        array('title' => 'Оснастка для станков', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg'),
+        array('title' => 'Резьбонарезной инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D1%84%D0%BE%D1%82%D0%BE-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B-%D1%81%D0%B0%D0%B9%D1%82.jpg'),
+    );
+    $brand_names = array('TaeguTec', 'KORLOY', 'ZCC-CT', 'Sandvik Coromant', 'ISCAR', 'Mitsubishi');
+    $workflow = array(
+        array('num' => '1', 'title' => 'Получаем заявку', 'text' => 'Вы оставляете заявку на сайте, в WhatsApp или по телефону.'),
+        array('num' => '2', 'title' => 'Подбираем инструмент', 'text' => 'Проверяем задачу, станок, материал и рекомендуем оптимальное решение.'),
+        array('num' => '3', 'title' => 'Согласовываем поставку', 'text' => 'Уточняем наличие, срок, документы и удобный способ отгрузки.'),
+        array('num' => '4', 'title' => 'Отгружаем товар', 'text' => 'Быстро передаём заказ в доставку или готовим самовывоз.'),
+    );
+
+    ob_start();
+    ?>
+    <section class="dpt-about-page">
+        <div class="dpt-about-shell">
+            <div class="dpt-about-breadcrumbs">Главная <span>/</span> О компании</div>
+            <div class="dpt-about-hero">
+                <div class="dpt-about-hero__copy">
+                    <h1>О компании</h1>
+                    <p>Компания D&amp;P занимается поставками металлорежущего инструмента, оснастки и измерительных решений для машиностроительных и производственных предприятий по всей России и странам СНГ.</p>
+                </div>
+                <div class="dpt-about-hero__visual">
+                    <img src="<?php echo esc_url($hero_image); ?>" alt="О компании D&P Tools">
+                </div>
+            </div>
+
+            <div class="dpt-about-story">
+                <div class="dpt-about-story__image">
+                    <img src="<?php echo esc_url($hero_image); ?>" alt="Производственная экспертиза D&P Tools">
+                </div>
+                <div class="dpt-about-story__copy">
+                    <h2>О компании DPT</h2>
+                    <p>Мы комплектуем производства современным инструментом для токарной, фрезерной, сверлильной и комплексной металлообработки. В фокусе — надёжные поставки, точный подбор и сопровождение клиента на каждом этапе заказа.</p>
+                    <p>Работаем с серийными предприятиями, ремонтными подразделениями, инструментальными службами и частными заказчиками. Подбираем решения под материал, режимы резания, совместимость со станком и доступный бюджет.</p>
+                </div>
+            </div>
+
+            <div class="dpt-about-why">
+                <h2>Почему выбирают нас</h2>
+                <div class="dpt-about-why__grid">
+                    <?php foreach ($why_us as $item) : ?>
+                        <article class="dpt-about-why__card">
+                            <div class="dpt-about-why__icon"><i class="<?php echo esc_attr($item['icon']); ?>"></i></div>
+                            <h3><?php echo esc_html($item['title']); ?></h3>
+                            <p><?php echo esc_html($item['text']); ?></p>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+
+            <div class="dpt-about-assortment">
+                <h2>Наш ассортимент</h2>
+                <div class="dpt-about-assortment__grid">
+                    <?php foreach ($assortment as $item) : ?>
+                        <article class="dpt-about-assortment__card">
+                            <img src="<?php echo esc_url($item['image']); ?>" alt="<?php echo esc_attr($item['title']); ?>">
+                            <span><?php echo esc_html($item['title']); ?></span>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+
+            <div class="dpt-about-brands">
+                <h2>Работаем с лучшими брендами</h2>
+                <div class="dpt-about-brands__grid">
+                    <?php foreach ($brand_names as $brand) : ?>
+                        <article class="dpt-about-brands__card"><span><?php echo esc_html($brand); ?></span></article>
+                    <?php endforeach; ?>
+                    <a class="dpt-about-brands__all" href="<?php echo esc_url($brands_url); ?>">Все бренды</a>
+                </div>
+            </div>
+
+            <div class="dpt-about-workflow">
+                <h2>Как мы работаем</h2>
+                <div class="dpt-about-workflow__grid">
+                    <?php foreach ($workflow as $step) : ?>
+                        <article class="dpt-about-workflow__card">
+                            <span class="dpt-about-workflow__num"><?php echo esc_html($step['num']); ?></span>
+                            <h3><?php echo esc_html($step['title']); ?></h3>
+                            <p><?php echo esc_html($step['text']); ?></p>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+
+            <div class="dpt-about-contact">
+                <div class="dpt-about-contact__form">
+                    <h2>Остались вопросы?</h2>
+                    <p>Оставьте заявку, и наш специалист свяжется с вами для подбора инструмента или консультации.</p>
+                    <form method="post" action="<?php echo esc_url(home_url('/')); ?>">
+                        <?php wp_nonce_field('dpt_contact_form', 'dpt_contact_nonce'); ?>
+                        <input type="hidden" name="dpt_contact_form_submit" value="1">
+                        <input type="hidden" name="dpt_contact_return" value="<?php echo esc_url(home_url('/o-kompanii/')); ?>">
+                        <div class="dpt-about-contact__grid">
+                            <input type="text" name="dpt_contact_name" placeholder="Ваше имя" required>
+                            <input type="email" name="dpt_contact_email" placeholder="E-mail" required>
+                            <input type="text" name="dpt_contact_phone" placeholder="Телефон" required>
+                            <textarea name="dpt_contact_message" placeholder="Сообщение" required></textarea>
+                        </div>
+                        <label class="dpt-about-contact__agree"><input type="checkbox" name="dpt_contact_policy" value="1" required>Я согласен с политикой конфиденциальности</label>
+                        <button type="submit">Получить консультацию</button>
+                    </form>
+                </div>
+                <div class="dpt-about-contact__info">
+                    <div class="dpt-about-contact__meta">
+                        <h3>Наши контакты</h3>
+                        <a href="tel:+79630844786">+7 (963) 084-47-86</a>
+                        <a href="mailto:info@dpt-chel.ru">info@dpt-chel.ru</a>
+                        <p>г. Челябинск,<br>ул. Линейная, д. 96, офис 305</p>
+                    </div>
+                    <div class="dpt-about-contact__map">
+                        <img src="<?php echo esc_url($map_url); ?>" alt="Карта D&P Tools">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <?php
+    return ob_get_clean();
+}
+
 add_action('init', function () {
     if (empty($_POST['dpt_contact_form_submit'])) {
         return;
     }
 
     $nonce = isset($_POST['dpt_contact_nonce']) ? sanitize_text_field(wp_unslash($_POST['dpt_contact_nonce'])) : '';
+    $return_url = isset($_POST['dpt_contact_return']) ? esc_url_raw(wp_unslash($_POST['dpt_contact_return'])) : home_url('/kontakty/');
+    if (!$return_url || strpos($return_url, home_url()) !== 0) {
+        $return_url = home_url('/kontakty/');
+    }
+
     if (!wp_verify_nonce($nonce, 'dpt_contact_form')) {
-        wp_safe_redirect(add_query_arg('dpt_contact_status', 'error', home_url('/kontakty/')));
+        wp_safe_redirect(add_query_arg('dpt_contact_status', 'error', $return_url));
         exit;
     }
 
@@ -2654,7 +2969,7 @@ add_action('init', function () {
     $accepted  = !empty($_POST['dpt_contact_policy']);
 
     if ($name === '' || $email === '' || $phone === '' || $message === '' || !$accepted || !is_email($email)) {
-        wp_safe_redirect(add_query_arg('dpt_contact_status', 'invalid', home_url('/kontakty/')));
+        wp_safe_redirect(add_query_arg('dpt_contact_status', 'invalid', $return_url));
         exit;
     }
 
@@ -2663,7 +2978,7 @@ add_action('init', function () {
     $headers = array('Content-Type: text/plain; charset=UTF-8', 'Reply-To: ' . $name . ' <' . $email . '>');
 
     wp_mail(get_option('admin_email'), $subject, $body, $headers);
-    wp_safe_redirect(add_query_arg('dpt_contact_status', 'sent', home_url('/kontakty/')));
+    wp_safe_redirect(add_query_arg('dpt_contact_status', 'sent', $return_url));
     exit;
 }, 30);
 
@@ -3155,6 +3470,133 @@ add_action('wp_footer', function () {
     echo '<script id="dpt-support-page-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.wf_pagetitle,.quickview-overlay,.quickview-model-details,.fancybox__container,.fancybox__backdrop,.mfp-bg,.mfp-wrap,.ui-widget-overlay").forEach(function(el){if(el){el.remove();}});document.body.classList.remove("modal-open","fancybox-active","overlay--enabled");document.body.style.overflow=\"\";document.body.style.paddingRight=\"\";}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,120);setTimeout(clean,700);setTimeout(clean,1400);})();</script>';
 }, 100011);
 
+add_action('template_redirect', function () {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+        return;
+    }
+    ob_start(function ($html) {
+        $html = str_replace('<div class="search-results woocommerce"></div>', '', $html);
+        $html = preg_replace('#<section id="wf_pagetitle" class="wf_pagetitle wf-text-center">.*?</section>#s', '', $html, 1);
+        $html = preg_replace('#<div id="wf-sidebar" class="wf-col-lg-4 wf-col-md-12 wf-col-12">.*?<div id="wf-main"#s', '<div id="wf-main"', $html, 1);
+        $html = preg_replace('#<div class="quickview-overlay">.*?</div>\s*</div>#s', '', $html, 1);
+        return $html;
+    });
+}, 100012);
+
+add_action('wp_head', function () {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+        return;
+    }
+    ?>
+    <style id="dpt-brand-about-pages-css">
+    #wf_pagetitle{display:none!important}
+    #content.site-content{opacity:1!important}
+    body.overlay--enabled::before,body.overlay--enabled::after{content:none!important;display:none!important;opacity:0!important;visibility:hidden!important}
+    #wf_header ul,#wf_header li{list-style:none!important;margin:0!important;padding:0!important}
+    #wf_header .dpt-site-header__shell{display:block!important;background:#fff!important;border-radius:28px!important;padding:14px 20px!important;box-shadow:0 8px 28px rgba(14,25,44,.12)!important}
+    #wf_header .dpt-site-header__row--secondary{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;gap:22px!important}
+    #wf_header .dpt-site-header__catalog .product-categories-btn{display:inline-flex!important;align-items:center!important;gap:10px!important;height:56px!important;padding:0 28px!important;border-radius:18px!important;background:#f6921e!important;color:#fff!important;font-weight:700!important;text-transform:uppercase!important;text-decoration:none!important}
+    #wf_header .dpt-site-header__nav .wf_navbar-mainmenu{display:flex!important;align-items:center!important;gap:28px!important;flex-wrap:nowrap!important}
+    #wf_header .dpt-site-header__nav .wf_navbar-mainmenu>li>a{display:inline-flex!important;white-space:nowrap!important;font-size:16px!important;line-height:1.2!important;color:#1e2f69!important;font-weight:700!important}
+    #wf_header .dpt-site-header__actions .wf_navbar-list-right{display:inline-flex!important;align-items:center!important;gap:14px!important}
+    #wf_header .search-results.woocommerce,#wf_header .search-results,#wf_header .dpt-site-header__catalog .wf_navbar-nav,#wf_header .dpt-site-header__catalog .dropdown-menu,#wf_header .product-categories .wf_mobilenav-dropdown-toggle,#wf_header .product-categories .dpt-product-categories__toggle{display:none!important;visibility:hidden!important;opacity:0!important;max-height:0!important;overflow:hidden!important;pointer-events:none!important}
+
+    .wf_posts.wf-py-default{padding:28px 0 36px!important;background:linear-gradient(180deg,#f7faff 0%,#eef4ff 100%)!important}
+    .wf_posts>.wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
+    .wf-row.wf-g-5{display:block!important}
+    #wf-sidebar,.wf_widget-area,#search-1,#archives-1,.quickview-overlay,.quickview-model-details{display:none!important}
+    #wf-main,#wf-main.wf-col-lg-8{width:100%!important;max-width:100%!important;flex:0 0 100%!important;padding:0!important;margin:0!important}
+    #wf-main.wow,#wf-main.fadeInUp,#wf-main[style]{animation:none!important;-webkit-animation:none!important;opacity:1!important;visibility:visible!important;transform:none!important}
+    article.page,#wf-main>.post.single-post{background:transparent!important;box-shadow:none!important;border:0!important}
+    .entry-content{margin:0!important}
+
+    .dpt-brands-page,.dpt-about-page{color:#13233a;position:relative;z-index:3}
+    .dpt-brands-shell,.dpt-about-shell{display:grid;gap:18px}
+    .dpt-brands-breadcrumbs,.dpt-about-breadcrumbs{display:flex;align-items:center;gap:10px;color:#7a8aa2;font-size:14px;font-weight:600}
+    .dpt-brands-breadcrumbs span,.dpt-about-breadcrumbs span{opacity:.5}
+    .dpt-brands-hero,.dpt-about-hero,.dpt-about-story,.dpt-brands-cta,.dpt-about-contact{display:grid;gap:18px}
+    .dpt-brands-hero h1,.dpt-about-hero h1{margin:0 0 10px;color:#13233a;font-size:52px;line-height:1.04;font-weight:900}
+    .dpt-brands-hero p,.dpt-about-hero p,.dpt-about-story__copy p{margin:0;color:#5b6d87;font-size:17px;line-height:1.65}
+
+    .dpt-brands-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .dpt-brands-benefit,.dpt-brands-card,.dpt-brands-cta,.dpt-about-story,.dpt-about-why__card,.dpt-about-assortment__card,.dpt-about-brands__card,.dpt-about-brands__all,.dpt-about-workflow__card,.dpt-about-contact__form,.dpt-about-contact__info{background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-brands-benefit{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px;align-items:start}
+    .dpt-brands-benefit__icon,.dpt-about-why__icon,.dpt-about-workflow__num{width:52px;height:52px;border-radius:16px;background:#fff3e6;color:#ff8a00;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900}
+    .dpt-brands-benefit__copy h3,.dpt-about-why__card h3,.dpt-about-workflow__card h3,.dpt-about-contact__meta h3{margin:0 0 8px;color:#13233a;font-size:20px;line-height:1.15;font-weight:900}
+    .dpt-brands-benefit__copy p,.dpt-about-why__card p,.dpt-about-workflow__card p,.dpt-about-contact__meta p{margin:0;color:#60708a;font-size:14px;line-height:1.6}
+
+    .dpt-brands-toolbar{display:grid;grid-template-columns:280px minmax(0,1fr);gap:16px;align-items:center}
+    .dpt-brands-search input{width:100%;height:50px;border:1px solid rgba(19,35,58,.1);border-radius:16px;background:#fff;padding:0 18px;color:#13233a;font-size:15px}
+    .dpt-brands-tabs{display:flex;flex-wrap:wrap;gap:10px}
+    .dpt-brands-tabs span{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:14px;background:#fff;border:1px solid rgba(19,35,58,.08);color:#50617a;font-size:14px;font-weight:700}
+    .dpt-brands-tabs .is-active{background:#ff8a00;color:#fff;border-color:#ff8a00}
+    .dpt-brands-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .dpt-brands-card{padding:20px;display:grid;gap:16px}
+    .dpt-brands-card__logo{display:flex;align-items:center;justify-content:center;min-height:92px;border-radius:18px;background:linear-gradient(180deg,#ffffff 0%,#f4f8ff 100%);border:1px solid rgba(19,35,58,.08);padding:14px;text-align:center}
+    .dpt-brands-card__logo span{color:var(--brand-color,#13233a);font-size:31px;line-height:1.05;font-weight:900}
+    .dpt-brands-card__logo--sandvik span{font-size:26px}
+    .dpt-brands-card__logo--mitsubishi span{font-size:25px}
+    .dpt-brands-card__copy h3{margin:0 0 8px;color:#13233a;font-size:21px;line-height:1.15;font-weight:900}
+    .dpt-brands-card__copy p{margin:0 0 14px;color:#60708a;font-size:14px;line-height:1.65}
+    .dpt-brands-card__copy a,.dpt-brands-cta__copy a,.dpt-about-contact__form button{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:14px;background:#ff8a00;color:#fff;text-decoration:none;font-size:14px;font-weight:800;border:0;box-shadow:0 14px 24px rgba(255,138,0,.2)}
+    .dpt-brands-cta{grid-template-columns:minmax(0,1fr) 360px;overflow:hidden}
+    .dpt-brands-cta__copy{padding:28px}
+    .dpt-brands-cta__copy h2{margin:0 0 12px;color:#fff;font-size:36px;line-height:1.08;font-weight:900}
+    .dpt-brands-cta__copy p{margin:0 0 18px;color:#d8e5ff;font-size:16px;line-height:1.6;max-width:620px}
+    .dpt-brands-cta{background:linear-gradient(135deg,#0f1f35 0%,#243553 100%)!important;border-color:rgba(255,255,255,.08)!important}
+    .dpt-brands-cta__visual img{width:100%;height:100%;min-height:220px;object-fit:cover;display:block}
+
+    .dpt-about-hero{grid-template-columns:minmax(0,1fr) 420px;align-items:stretch}
+    .dpt-about-hero__copy,.dpt-about-story__copy{padding:28px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-about-hero__visual,.dpt-about-story__image,.dpt-about-contact__map{overflow:hidden;border-radius:22px;background:#fff;border:1px solid rgba(19,35,58,.08);box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-about-hero__visual img,.dpt-about-story__image img,.dpt-about-contact__map img{width:100%;height:100%;object-fit:cover;display:block}
+    .dpt-about-story{grid-template-columns:400px minmax(0,1fr);align-items:stretch}
+    .dpt-about-story__copy h2,.dpt-about-why h2,.dpt-about-assortment h2,.dpt-about-brands h2,.dpt-about-workflow h2,.dpt-about-contact__form h2{margin:0 0 14px;color:#13233a;font-size:32px;line-height:1.08;font-weight:900}
+    .dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-workflow__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .dpt-about-why__card,.dpt-about-workflow__card{padding:20px;display:grid;gap:12px}
+    .dpt-about-assortment__grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+    .dpt-about-assortment__card{padding:14px;display:grid;gap:12px;justify-items:center;text-align:center}
+    .dpt-about-assortment__card img{width:100%;height:88px;object-fit:contain;display:block}
+    .dpt-about-assortment__card span{display:block;color:#13233a;font-size:14px;line-height:1.35;font-weight:800}
+    .dpt-about-brands__grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
+    .dpt-about-brands__card,.dpt-about-brands__all{min-height:84px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center}
+    .dpt-about-brands__card span,.dpt-about-brands__all{color:#13233a;font-size:20px;font-weight:900;text-decoration:none}
+    .dpt-about-workflow__num{font-size:20px}
+    .dpt-about-contact{grid-template-columns:minmax(0,1fr) 420px}
+    .dpt-about-contact__form{padding:24px}
+    .dpt-about-contact__form p{margin:0 0 16px;color:#60708a;font-size:15px;line-height:1.6}
+    .dpt-about-contact__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .dpt-about-contact__grid textarea{grid-column:1 / -1;min-height:120px;resize:vertical}
+    .dpt-about-contact__grid input,.dpt-about-contact__grid textarea{width:100%;border:1px solid rgba(19,35,58,.12);border-radius:16px;background:#fff;padding:15px 16px;color:#13233a;font-size:15px;line-height:1.4}
+    .dpt-about-contact__agree{display:flex;align-items:flex-start;gap:10px;margin:14px 0;color:#60708a;font-size:14px;line-height:1.55}
+    .dpt-about-contact__info{padding:24px;display:grid;gap:16px}
+    .dpt-about-contact__meta{display:grid;gap:10px}
+    .dpt-about-contact__meta a{color:#ff8a00;text-decoration:none;font-size:16px;font-weight:800}
+    .dpt-about-contact__map img{min-height:240px}
+
+    #colophon.dpt-footer{margin-top:34px!important;background:#071a35!important;color:#dce6f7!important;padding:40px 0 18px!important}
+    #colophon.dpt-footer .wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
+    #colophon.dpt-footer .dpt-footer__grid{display:grid!important;grid-template-columns:1.3fr 1fr 1fr 1fr!important;gap:28px!important}
+    #colophon.dpt-footer .dpt-footer__col ul{list-style:none!important;margin:0!important;padding:0!important;display:grid!important;gap:10px!important}
+    #colophon.dpt-footer h3{color:#fff!important;font-size:24px!important;line-height:1.2!important;margin:0 0 14px!important}
+    #colophon.dpt-footer a,#colophon.dpt-footer p,#colophon.dpt-footer li{color:#dce6f7!important;font-size:16px!important;line-height:1.5!important;text-decoration:none!important}
+    #colophon.dpt-footer .dpt-footer__brand{color:#f6921e!important;font-size:24px!important;font-weight:700!important}
+    #colophon.dpt-footer .dpt-footer__links{display:flex!important;gap:14px!important;flex-wrap:wrap!important}
+    #colophon.dpt-footer .dpt-footer__bottom{margin-top:26px!important;border-top:1px solid rgba(255,255,255,.14)!important;padding-top:14px!important;color:#c7d5ee!important}
+
+    @media (max-width:1280px){.dpt-brands-benefits,.dpt-about-why__grid,.dpt-about-workflow__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-cta,.dpt-about-hero,.dpt-about-story,.dpt-about-contact{grid-template-columns:1fr}.dpt-about-assortment__grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dpt-about-brands__grid{grid-template-columns:repeat(3,minmax(0,1fr))}#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media (max-width:767px){.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-brands-hero h1,.dpt-about-hero h1{font-size:38px}.dpt-brands-benefits,.dpt-brands-grid,.dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-brands__grid,.dpt-about-workflow__grid,.dpt-about-contact__grid,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-brands-toolbar{grid-template-columns:1fr}.dpt-brands-cta__copy,.dpt-about-hero__copy,.dpt-about-story__copy,.dpt-about-contact__form,.dpt-about-contact__info{padding:18px}.dpt-about-assortment__card img{height:74px}.dpt-about-contact__grid textarea,.dpt-about-contact__grid input{font-size:14px}}
+    </style>
+    <?php
+}, 100012);
+
+add_action('wp_footer', function () {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+        return;
+    }
+    echo '<script id="dpt-brand-about-pages-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.wf_pagetitle,.quickview-overlay,.quickview-model-details,.fancybox__container,.fancybox__backdrop,.mfp-bg,.mfp-wrap,.ui-widget-overlay").forEach(function(el){if(el){el.remove();}});document.body.classList.remove("modal-open","fancybox-active","overlay--enabled");document.body.style.overflow=\"\";document.body.style.paddingRight=\"\";}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,120);setTimeout(clean,700);setTimeout(clean,1400);})();</script>';
+}, 100013);
+
 add_action('wp_head', function () {
     if (!is_page(array(2, 'sample-page'))) {
         return;
@@ -3267,6 +3709,12 @@ add_action('wp_head', function () {
 add_filter('pre_get_document_title', function ($title) {
     if (is_page(array(2, 'sample-page'))) {
         return 'Акции - dpt-chel.ru';
+    }
+    if (is_page('brendy') || dpt_is_brands_request()) {
+        return 'Бренды - dpt-chel.ru';
+    }
+    if (is_page('o-kompanii') || dpt_is_about_request()) {
+        return 'О компании - dpt-chel.ru';
     }
     if (is_page('blog') || dpt_is_blog_terms_request()) {
         return 'Условия заказа - dpt-chel.ru';
