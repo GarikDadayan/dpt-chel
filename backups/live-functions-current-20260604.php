@@ -2314,124 +2314,159 @@ function dpt_render_promotions_page() {
     $catalog_url = home_url('/catalog/');
     $whatsapp_url = 'https://wa.me/79630844786?text=%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%D0%BC';
     $telegram_url = 'https://t.me/share/url?url=https://dpt-chel.ru/sample-page/&text=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%82%20%D0%B0%D0%BA%D1%86%D0%B8%D0%B8';
-    $hero_image = 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D1%84%D0%BE%D1%82%D0%BE-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B-%D1%81%D0%B0%D0%B9%D1%82.jpg';
-    $tool_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg';
-    $holder_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png';
+    $hero_image = 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg';
     $product_1 = 'https://dpt-chel.ru/wp-content/uploads/2026/06/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-2026-06-02-004051-300x300.jpg';
     $product_2 = 'https://dpt-chel.ru/wp-content/uploads/2026/06/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-2026-06-01-200452-300x300.jpg';
     $product_3 = 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-2026-05-31-230019-300x300.jpg';
     $product_4 = 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-2026-05-31-221602-300x300.jpg';
+    $product_5 = 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png';
+
+    $promo_cards = array(
+        array(
+            'badge' => '-15%',
+            'title' => 'Скидка 15% на твердосплавные фрезы',
+            'text'  => 'На всю линейку производительных фрез для серийной обработки.',
+            'date'  => 'Действует до 31.07.2026',
+            'image' => $product_1,
+        ),
+        array(
+            'badge' => 'Набор',
+            'title' => 'Комплект корпус + пластина по выгодной цене',
+            'text'  => 'При покупке корпуса и пластин вместе вы получаете дополнительную скидку.',
+            'date'  => 'Действует до 17.07.2026',
+            'image' => $product_2,
+        ),
+        array(
+            'badge' => 'Доставка',
+            'title' => 'Бесплатная доставка по России',
+            'text'  => 'При заказе от 30 000 ₽ доставка до терминала включена.',
+            'date'  => 'Постоянная акция',
+            'image' => $product_3,
+        ),
+        array(
+            'badge' => '-5%',
+            'title' => 'Скидка 5% на фрезерный инструмент',
+            'text'  => 'Фрезы и державки для производственных задач и складских закупок.',
+            'date'  => 'Действует до 31.07.2026',
+            'image' => $product_4,
+        ),
+    );
+
+    $brand_cards = array('TaeguTec', 'KORLOY', 'ZCC-CT', 'Sandvik Coromant', 'ISCAR', 'Mitsubishi');
+
+    $benefits = array(
+        array('icon' => 'far fa-shield-check', 'title' => 'Оригинальная продукция', 'text' => 'Работаем только с проверенными производителями'),
+        array('icon' => 'far fa-truck-fast', 'title' => 'Быстрая доставка', 'text' => 'Доставка по всей России и странам СНГ'),
+        array('icon' => 'far fa-headset', 'title' => 'Профессиональная поддержка', 'text' => 'Опытные специалисты всегда на связи'),
+        array('icon' => 'far fa-arrow-right-arrow-left', 'title' => 'Возврат и обмен', 'text' => 'Упрощённые условия возврата и замены'),
+    );
 
     ob_start();
     ?>
     <section class="dpt-sale-page">
         <div class="dpt-sale-shell">
+            <div class="dpt-sale-breadcrumbs">Главная <span>/</span> Акции</div>
+
             <div class="dpt-sale-top">
                 <div class="dpt-sale-top__intro">
-                    <h1>Акции и спецпредложения</h1>
-                    <p>Выгодные предложения на инструмент, оснастку и комплектующие. Обновляем акции каждую неделю.</p>
+                    <h1>Акции и специальные предложения</h1>
+                    <p>Следите за актуальными предложениями на твердосплавный инструмент и металлорежущую оснастку.</p>
                 </div>
-                <div class="dpt-sale-subscribe">
-                    <div class="dpt-sale-subscribe__icon"><i class="far fa-envelope"></i></div>
-                    <div class="dpt-sale-subscribe__content">
-                        <strong>Будьте в курсе выгодных предложений</strong>
-                        <span>Подпишитесь на рассылку и получайте лучшие предложения первыми</span>
-                    </div>
-                    <div class="dpt-sale-subscribe__form">
-                        <input type="email" placeholder="Ваш e-mail">
-                        <a href="<?php echo esc_url($whatsapp_url); ?>" target="_blank" rel="noopener">Подписаться</a>
-                    </div>
+            </div>
+
+            <article class="dpt-sale-hero-card">
+                <button type="button" class="dpt-sale-hero-card__arrow dpt-sale-hero-card__arrow--prev" aria-label="Предыдущая акция"><i class="far fa-angle-left"></i></button>
+                <div class="dpt-sale-hero-card__copy">
+                    <span class="dpt-sale-chip dpt-sale-chip--accent">Главная акция</span>
+                    <h2>Скидки на инструмент до 15%</h2>
+                    <p>Только до конца месяца на выбранные группы товаров и производственные позиции.</p>
+                    <a href="<?php echo esc_url($catalog_url); ?>">Перейти в каталог</a>
                 </div>
+                <div class="dpt-sale-hero-card__visual">
+                    <img src="<?php echo esc_url($hero_image); ?>" alt="Акции на инструмент">
+                </div>
+                <button type="button" class="dpt-sale-hero-card__arrow dpt-sale-hero-card__arrow--next" aria-label="Следующая акция"><i class="far fa-angle-right"></i></button>
+                <div class="dpt-sale-hero-card__dots"><span class="is-active"></span><span></span><span></span><span></span><span></span></div>
+            </article>
+
+            <div class="dpt-sale-section-head">
+                <h2>Действующие акции</h2>
             </div>
 
             <div class="dpt-sale-tabs">
                 <span class="is-active">Все акции</span>
-                <span>Инструмент</span>
-                <span>Пластины</span>
+                <span>Фрезерование</span>
+                <span>Точение</span>
+                <span>Сверление</span>
                 <span>Оснастка</span>
                 <span>Измерительный инструмент</span>
-                <span>Станочная оснастка</span>
                 <span>Расходные материалы</span>
             </div>
 
-            <div class="dpt-sale-hero-grid">
-                <article class="dpt-sale-hero-card">
-                    <div class="dpt-sale-hero-card__copy">
-                        <span class="dpt-sale-chip dpt-sale-chip--accent">Акция недели</span>
-                        <h2>Скидка 15% на токарные пластины Tungaloy</h2>
-                        <p>Только до конца месяца на складские позиции и популярные размеры для серийного производства.</p>
-                        <a href="<?php echo esc_url($catalog_url); ?>">Подробнее</a>
-                    </div>
-                    <div class="dpt-sale-hero-card__visual">
-                        <img src="<?php echo esc_url($hero_image); ?>" alt="Токарные пластины со скидкой">
-                    </div>
-                    <div class="dpt-sale-hero-card__dots"><span class="is-active"></span><span></span><span></span><span></span><span></span></div>
-                </article>
-
-                <div class="dpt-sale-side">
-                    <article class="dpt-sale-side-card">
-                        <div class="dpt-sale-side-card__text">
-                            <span class="dpt-sale-chip">Спеццена</span>
-                            <h3>Фрезы D&amp;P Tools со скидкой до 20%</h3>
-                            <a href="<?php echo esc_url($catalog_url); ?>">Смотреть</a>
-                        </div>
-                        <img src="<?php echo esc_url($tool_image); ?>" alt="Фрезы D&P Tools">
-                    </article>
-                    <article class="dpt-sale-side-card">
-                        <div class="dpt-sale-side-card__text">
-                            <span class="dpt-sale-chip dpt-sale-chip--gift">Подарок</span>
-                            <h3>При заказе от 50 000 ₽ патрон в подарок</h3>
-                            <a href="<?php echo esc_url($telegram_url); ?>" target="_blank" rel="noopener">Подробнее</a>
-                        </div>
-                        <img src="<?php echo esc_url($holder_image); ?>" alt="Патрон в подарок">
-                    </article>
-                </div>
-            </div>
-
             <div class="dpt-sale-cards">
-                <article class="dpt-sale-mini-card">
-                    <div class="dpt-sale-mini-card__text">
-                        <span class="dpt-sale-chip">Распродажа</span>
-                        <h3>Распродажа складских остатков</h3>
-                        <p>Скидки до 40% на остатки по складу.</p>
-                        <a href="<?php echo esc_url($catalog_url); ?>">Смотреть все</a>
-                    </div>
-                    <img src="<?php echo esc_url($product_1); ?>" alt="Распродажа складских остатков">
-                </article>
-                <article class="dpt-sale-mini-card">
-                    <div class="dpt-sale-mini-card__text">
-                        <span class="dpt-sale-chip dpt-sale-chip--blue">Новинка</span>
-                        <h3>Новые пластины YBC252</h3>
-                        <p>Специальная цена на новинку.</p>
-                        <a href="<?php echo esc_url($catalog_url); ?>">Подробнее</a>
-                    </div>
-                    <img src="<?php echo esc_url($product_2); ?>" alt="Новые пластины">
-                </article>
-                <article class="dpt-sale-mini-card">
-                    <div class="dpt-sale-mini-card__text">
-                        <span class="dpt-sale-chip dpt-sale-chip--orange">Комплект выгодно</span>
-                        <h3>Собери комплект инструмента</h3>
-                        <p>И получи скидку 10% на набор.</p>
-                        <a href="<?php echo esc_url($catalog_url); ?>">Собрать комплект</a>
-                    </div>
-                    <img src="<?php echo esc_url($product_3); ?>" alt="Комплект инструмента">
-                </article>
-                <article class="dpt-sale-mini-card">
-                    <div class="dpt-sale-mini-card__text">
-                        <span class="dpt-sale-chip dpt-sale-chip--green">Бесплатная доставка</span>
-                        <h3>Бесплатная доставка при заказе от 30 000 ₽</h3>
-                        <p>Быстрая отправка по России и СНГ.</p>
-                        <a href="<?php echo esc_url($catalog_url); ?>">Подробнее</a>
-                    </div>
-                    <img src="<?php echo esc_url($product_4); ?>" alt="Бесплатная доставка">
-                </article>
+                <?php foreach ($promo_cards as $card) : ?>
+                    <article class="dpt-sale-promo-card">
+                        <span class="dpt-sale-promo-card__badge"><?php echo esc_html($card['badge']); ?></span>
+                        <div class="dpt-sale-promo-card__body">
+                            <div class="dpt-sale-promo-card__copy">
+                                <h3><?php echo esc_html($card['title']); ?></h3>
+                                <p><?php echo esc_html($card['text']); ?></p>
+                                <span class="dpt-sale-promo-card__date"><i class="far fa-calendar"></i><?php echo esc_html($card['date']); ?></span>
+                                <a href="<?php echo esc_url($catalog_url); ?>">Подробнее <span>&rarr;</span></a>
+                            </div>
+                            <img src="<?php echo esc_url($card['image']); ?>" alt="<?php echo esc_attr($card['title']); ?>">
+                        </div>
+                    </article>
+                <?php endforeach; ?>
             </div>
 
-            <div class="dpt-sale-benefits">
-                <article><i class="far fa-calendar-check"></i><div><strong>Актуальные акции</strong><span>Обновляем предложения каждую неделю</span></div></article>
-                <article><i class="far fa-badge-percent"></i><div><strong>Выгодные цены</strong><span>Скидки на популярный инструмент</span></div></article>
-                <article><i class="far fa-shield-check"></i><div><strong>Оригинальная продукция</strong><span>Гарантия качества от производителей</span></div></article>
-                <article><i class="far fa-headset"></i><div><strong>Поддержка клиентов</strong><span>Поможем подобрать инструмент и оформить заказ</span></div></article>
+            <div class="dpt-sale-section-head dpt-sale-section-head--brands">
+                <h2>Акции брендов</h2>
+            </div>
+            <div class="dpt-sale-brands">
+                <?php foreach ($brand_cards as $brand) : ?>
+                    <article class="dpt-sale-brand-card"><span><?php echo esc_html($brand); ?></span></article>
+                <?php endforeach; ?>
+            </div>
+            <div class="dpt-sale-brand-actions">
+                <a href="<?php echo esc_url($catalog_url); ?>">Все бренды</a>
+            </div>
+
+            <div class="dpt-sale-bottom">
+                <section class="dpt-sale-contact">
+                    <h2>Не нашли нужную акцию?</h2>
+                    <p>Оставьте заявку, и мы подберём для вас выгодное предложение по фрезам, пластинам, державкам или оснастке.</p>
+                    <form class="dpt-sale-contact__form" action="<?php echo esc_url($whatsapp_url); ?>" method="get" target="_blank">
+                        <input type="text" name="text" value="Нужна информация по акциям и спецпредложениям" hidden>
+                        <div class="dpt-sale-contact__grid">
+                            <input type="text" placeholder="Ваше имя">
+                            <input type="text" placeholder="Телефон">
+                            <input type="email" placeholder="E-mail">
+                            <textarea placeholder="Комментарий"></textarea>
+                        </div>
+                        <button type="submit">Получить предложение</button>
+                    </form>
+                </section>
+
+                <section class="dpt-sale-bottom-benefits">
+                    <?php foreach ($benefits as $benefit) : ?>
+                        <article class="dpt-sale-bottom-benefit">
+                            <div class="dpt-sale-bottom-benefit__icon"><i class="<?php echo esc_attr($benefit['icon']); ?>"></i></div>
+                            <div class="dpt-sale-bottom-benefit__copy">
+                                <h3><?php echo esc_html($benefit['title']); ?></h3>
+                                <p><?php echo esc_html($benefit['text']); ?></p>
+                            </div>
+                        </article>
+                    <?php endforeach; ?>
+                </section>
+            </div>
+
+            <div class="dpt-sale-note">
+                <p>Акционные предложения обновляются еженедельно. Если нужной позиции нет в блоке, напишите в WhatsApp или Telegram — быстро проверим индивидуальные условия по вашему заказу.</p>
+                <div class="dpt-sale-note__links">
+                    <a href="<?php echo esc_url($whatsapp_url); ?>" target="_blank" rel="noopener">WhatsApp</a>
+                    <a href="<?php echo esc_url($telegram_url); ?>" target="_blank" rel="noopener">Telegram</a>
+                </div>
             </div>
         </div>
     </section>
@@ -3121,89 +3156,100 @@ add_action('wp_head', function () {
     ?>
     <style id="dpt-promotions-page-css">
     body.page-id-2 #wf_pagetitle{display:none!important}
-    body.page-id-2 .wf_posts.wf-py-default{padding:52px 0 48px!important;background:linear-gradient(180deg,#f7faff 0%,#eef4fb 100%)!important}
+    body.page-id-2 #content.site-content{opacity:1!important}
+    body.page-id-2 .wf_posts.wf-py-default{padding:36px 0 48px!important;background:linear-gradient(180deg,#f7faff 0%,#eef4fb 100%)!important}
     body.page-id-2 .wf_posts>.wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
     body.page-id-2 .wf-row.wf-g-5{display:block!important}
-    body.page-id-2 #wf-sidebar,body.page-id-2 .wf_widget-area,body.page-id-2 #search-1,body.page-id-2 #archives-1{display:none!important}
+    body.page-id-2 #wf-sidebar,body.page-id-2 .wf_widget-area,body.page-id-2 #search-1,body.page-id-2 #archives-1,body.page-id-2 .quickview-overlay,body.page-id-2 .quickview-model-details{display:none!important}
     body.page-id-2 #wf-main,body.page-id-2 #wf-main.wf-col-lg-8{width:100%!important;max-width:100%!important;flex:0 0 100%!important;padding:0!important;margin:0!important}
     body.page-id-2 article.page{background:transparent!important;box-shadow:none!important;border:0!important}
     body.page-id-2 .entry-content{margin:0!important}
-    .dpt-sale-page{color:#13233a}
+    .dpt-sale-page{color:#13233a;position:relative;z-index:2;opacity:1!important}
     .dpt-sale-shell{display:grid;gap:18px}
-    .dpt-sale-top{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:18px;align-items:start}
-    .dpt-sale-top__intro{padding:4px 0 12px}
-    .dpt-sale-top__intro h1{margin:0 0 12px;font-size:48px;line-height:1.04;font-weight:900;color:#13233a}
-    .dpt-sale-top__intro p{margin:0;max-width:620px;font-size:18px;line-height:1.55;color:#50627d}
-    .dpt-sale-subscribe{background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;padding:18px 20px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
-    .dpt-sale-subscribe__icon{width:44px;height:44px;border-radius:14px;background:#fff4e7;color:#ff8a00;display:flex;align-items:center;justify-content:center;font-size:20px}
-    .dpt-sale-subscribe__content strong{display:block;margin-bottom:4px;font-size:18px;line-height:1.2;color:#13233a}
-    .dpt-sale-subscribe__content span{display:block;font-size:14px;line-height:1.45;color:#667793}
-    .dpt-sale-subscribe__form{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:10px}
-    .dpt-sale-subscribe__form input{height:48px;border-radius:14px;border:1px solid rgba(19,35,58,.12);padding:0 16px;font-size:15px;background:#f9fbff}
-    .dpt-sale-subscribe__form a{height:48px;border-radius:14px;background:#ff8a00;color:#fff;text-decoration:none;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 24px rgba(255,138,0,.2)}
+    .dpt-sale-breadcrumbs{display:flex;align-items:center;gap:10px;color:#8593ab;font-size:14px;font-weight:600}
+    .dpt-sale-breadcrumbs span{opacity:.5}
+    .dpt-sale-top__intro h1{margin:0 0 10px;font-size:46px;line-height:1.04;font-weight:900;color:#13233a}
+    .dpt-sale-top__intro p{margin:0;max-width:760px;font-size:17px;line-height:1.6;color:#60708a}
+    .dpt-sale-section-head{display:flex;align-items:center;justify-content:space-between}
+    .dpt-sale-section-head h2{margin:0;color:#13233a;font-size:28px;line-height:1.1;font-weight:900}
     .dpt-sale-tabs{display:flex;gap:10px;flex-wrap:wrap}
-    .dpt-sale-tabs span{height:42px;padding:0 16px;border-radius:14px;background:#fff;border:1px solid rgba(19,35,58,.08);display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:#4f6078;box-shadow:0 10px 24px rgba(19,35,58,.04)}
+    .dpt-sale-tabs span{height:42px;padding:0 18px;border-radius:14px;background:#fff;border:1px solid rgba(19,35,58,.08);display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:#4f6078;box-shadow:0 10px 24px rgba(19,35,58,.04)}
     .dpt-sale-tabs .is-active{background:#ff8a00;color:#fff;border-color:#ff8a00}
-    .dpt-sale-hero-grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(280px,.78fr);gap:14px;align-items:start}
-    .dpt-sale-hero-card,.dpt-sale-side-card,.dpt-sale-mini-card,.dpt-sale-benefits, .dpt-sale-subscribe{overflow:hidden}
-    .dpt-sale-hero-card{position:relative;display:grid;grid-template-columns:250px minmax(0,1fr);gap:14px;background:linear-gradient(135deg,#111d31 0%,#23334f 100%);border-radius:22px;padding:16px;min-height:0;max-height:360px;box-shadow:0 22px 44px rgba(17,29,49,.2)}
-    .dpt-sale-hero-card__copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px}
-    .dpt-sale-hero-card__copy h2{margin:0;font-size:30px;line-height:1.06;font-weight:900;color:#fff;max-width:250px}
-    .dpt-sale-hero-card__copy p{margin:0;color:rgba(255,255,255,.82);font-size:13px;line-height:1.4;max-width:245px}
-    .dpt-sale-hero-card__copy a,.dpt-sale-side-card__text a,.dpt-sale-mini-card__text a{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 14px;border-radius:12px;background:#ff8a00;color:#fff;text-decoration:none;font-size:13px;font-weight:800;box-shadow:0 10px 18px rgba(255,138,0,.22)}
-    .dpt-sale-hero-card__visual{position:relative;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.06);min-height:328px;max-height:328px}
+    .dpt-sale-hero-card{position:relative;display:grid;grid-template-columns:420px minmax(0,1fr);gap:18px;align-items:stretch;background:linear-gradient(135deg,#0b1728 0%,#1d2f4a 100%);border-radius:24px;padding:18px;overflow:hidden;box-shadow:0 24px 46px rgba(17,29,49,.18)}
+    .dpt-sale-hero-card__copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;padding:8px 10px 8px 12px;position:relative;z-index:2}
+    .dpt-sale-chip{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;background:#fff3e2;color:#ff8a00;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+    .dpt-sale-chip--accent{background:rgba(255,255,255,.14);color:#ffb454}
+    .dpt-sale-hero-card__copy h2{margin:0;color:#fff;font-size:48px;line-height:1.04;font-weight:900;max-width:440px}
+    .dpt-sale-hero-card__copy p{margin:0;color:rgba(255,255,255,.82);font-size:16px;line-height:1.55;max-width:360px}
+    .dpt-sale-hero-card__copy a,.dpt-sale-promo-card__copy a,.dpt-sale-contact__form button,.dpt-sale-brand-actions a{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:14px;background:#ff8a00;color:#fff;text-decoration:none;font-size:14px;font-weight:800;box-shadow:0 14px 24px rgba(255,138,0,.2);border:0}
+    .dpt-sale-hero-card__visual{border-radius:18px;overflow:hidden;min-height:280px;background:#09111f}
     .dpt-sale-hero-card__visual img{width:100%;height:100%;object-fit:cover;display:block}
-    .dpt-sale-hero-card__dots{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:6px}
-    .dpt-sale-hero-card__dots span{width:6px;height:6px;border-radius:999px;background:rgba(255,255,255,.38)}
-    .dpt-sale-hero-card__dots .is-active{background:#ff8a00;width:18px}
-    .dpt-sale-chip{display:inline-flex;align-items:center;min-height:24px;padding:0 8px;border-radius:999px;background:#fff3e2;color:#ff8a00;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
-    .dpt-sale-chip--accent{background:rgba(255,255,255,.12);color:#ffb454}
-    .dpt-sale-chip--gift{background:#fff2f3;color:#ff6b7a}
-    .dpt-sale-chip--blue{background:#eef4ff;color:#3d7cff}
-    .dpt-sale-chip--orange{background:#fff1e3;color:#ff8a00}
-    .dpt-sale-chip--green{background:#ebfff2;color:#1aa15f}
-    .dpt-sale-side{display:grid;gap:14px}
-    .dpt-sale-side-card,.dpt-sale-mini-card{display:grid;grid-template-columns:minmax(0,1fr) 118px;gap:10px;align-items:center;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:20px;padding:14px;box-shadow:0 14px 28px rgba(19,35,58,.05)}
-    .dpt-sale-side-card__text h3,.dpt-sale-mini-card__text h3{margin:8px 0 6px;font-size:20px;line-height:1.1;font-weight:900;color:#13233a}
-    .dpt-sale-side-card__text p,.dpt-sale-mini-card__text p{margin:0;color:#5a6c86;font-size:13px;line-height:1.35}
-    .dpt-sale-side-card img,.dpt-sale-mini-card img{width:100%;height:104px;object-fit:contain;display:block}
+    .dpt-sale-hero-card__arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(9,17,31,.52);color:#fff;display:flex;align-items:center;justify-content:center;z-index:3}
+    .dpt-sale-hero-card__arrow--prev{left:16px}
+    .dpt-sale-hero-card__arrow--next{right:16px}
+    .dpt-sale-hero-card__dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
+    .dpt-sale-hero-card__dots span{width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.42)}
+    .dpt-sale-hero-card__dots .is-active{background:#ff8a00}
     .dpt-sale-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-    .dpt-sale-mini-card{grid-template-columns:minmax(0,1fr) 126px;min-height:220px}
-    .dpt-sale-mini-card__text h3{font-size:28px}
-    .dpt-sale-mini-card img{height:120px}
-    .dpt-sale-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06);margin-top:28px}
-    .dpt-sale-benefits article{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding:20px;border-right:1px solid rgba(19,35,58,.08)}
-    .dpt-sale-benefits article:last-child{border-right:0}
-    .dpt-sale-benefits i{font-size:20px;color:#13233a;opacity:.8;margin-top:2px}
-    .dpt-sale-benefits strong{display:block;font-size:18px;line-height:1.2;color:#13233a}
-    .dpt-sale-benefits span{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:#60728e}
+    .dpt-sale-promo-card,.dpt-sale-brand-card,.dpt-sale-contact,.dpt-sale-bottom-benefits{background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-sale-promo-card{padding:14px}
+    .dpt-sale-promo-card__badge{display:inline-flex;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;background:#ffede3;color:#ff6d00;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+    .dpt-sale-promo-card__body{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:14px;align-items:start;margin-top:12px}
+    .dpt-sale-promo-card__copy h3{margin:0 0 10px;color:#13233a;font-size:24px;line-height:1.06;font-weight:900}
+    .dpt-sale-promo-card__copy p{margin:0 0 10px;color:#60718a;font-size:14px;line-height:1.5}
+    .dpt-sale-promo-card__date{display:inline-flex;align-items:center;gap:8px;color:#7b8ba5;font-size:13px;font-weight:700}
+    .dpt-sale-promo-card__copy a{margin-top:14px}
+    .dpt-sale-promo-card img{width:100%;height:136px;object-fit:contain;display:block}
+    .dpt-sale-brands{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+    .dpt-sale-brand-card{min-height:88px;display:flex;align-items:center;justify-content:center;padding:16px;text-align:center}
+    .dpt-sale-brand-card span{color:#1c2f5b;font-size:20px;font-weight:900;line-height:1.2}
+    .dpt-sale-brand-actions{display:flex;justify-content:flex-start}
+    .dpt-sale-bottom{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:start}
+    .dpt-sale-contact{padding:22px;background:linear-gradient(135deg,#6c2bd9 0%,#5c33f4 100%);color:#fff}
+    .dpt-sale-contact h2{margin:0 0 10px;font-size:34px;line-height:1.08;font-weight:900;color:#fff}
+    .dpt-sale-contact p{margin:0 0 18px;color:rgba(255,255,255,.86);font-size:15px;line-height:1.6;max-width:620px}
+    .dpt-sale-contact__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .dpt-sale-contact__grid textarea{grid-column:2;grid-row:1 / span 2;min-height:98px}
+    .dpt-sale-contact__grid input,.dpt-sale-contact__grid textarea{width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.16);padding:14px 16px;color:#fff;font-size:14px}
+    .dpt-sale-contact__grid input::placeholder,.dpt-sale-contact__grid textarea::placeholder{color:rgba(255,255,255,.72)}
+    .dpt-sale-contact__form button{margin-top:14px}
+    .dpt-sale-bottom-benefits{padding:18px;display:grid;gap:14px}
+    .dpt-sale-bottom-benefit{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;padding:6px 2px}
+    .dpt-sale-bottom-benefit__icon{width:48px;height:48px;border-radius:16px;background:#eef4ff;color:#1f2f5a;display:flex;align-items:center;justify-content:center;font-size:20px}
+    .dpt-sale-bottom-benefit__copy h3{margin:0 0 6px;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
+    .dpt-sale-bottom-benefit__copy p{margin:0;color:#5f718a;font-size:14px;line-height:1.55}
+    .dpt-sale-note{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px 20px;border-radius:22px;background:#fff;border:1px solid rgba(19,35,58,.08);box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-sale-note p{margin:0;color:#5f718a;font-size:15px;line-height:1.65}
+    .dpt-sale-note__links{display:flex;gap:12px;flex-wrap:wrap}
+    .dpt-sale-note__links a{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;border-radius:12px;border:1px solid rgba(19,35,58,.1);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800}
     @media (max-width:1300px){
-      .dpt-sale-top{grid-template-columns:1fr}
-      .dpt-sale-hero-grid{grid-template-columns:1fr}
+      .dpt-sale-hero-card{grid-template-columns:1fr}
       .dpt-sale-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .dpt-sale-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .dpt-sale-benefits article:nth-child(2){border-right:0}
+      .dpt-sale-brands{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .dpt-sale-bottom{grid-template-columns:1fr}
     }
     @media (max-width:900px){
-      body.page-id-2 .wf_posts.wf-py-default{padding-top:34px!important}
+      body.page-id-2 .wf_posts.wf-py-default{padding-top:30px!important}
       .dpt-sale-top__intro h1{font-size:38px}
       .dpt-sale-top__intro p{font-size:16px}
-      .dpt-sale-hero-card{grid-template-columns:1fr;padding:18px;min-height:0}
-      .dpt-sale-hero-card__copy h2{font-size:32px}
-      .dpt-sale-side-card,.dpt-sale-mini-card{grid-template-columns:1fr}
-      .dpt-sale-side-card img,.dpt-sale-mini-card img{height:160px}
-      .dpt-sale-cards,.dpt-sale-benefits{grid-template-columns:1fr}
-      .dpt-sale-benefits article{border-right:0;border-bottom:1px solid rgba(19,35,58,.08)}
-      .dpt-sale-benefits article:last-child{border-bottom:0}
+      .dpt-sale-hero-card__copy h2{font-size:34px}
+      .dpt-sale-promo-card__body{grid-template-columns:1fr}
+      .dpt-sale-promo-card img{height:170px}
+      .dpt-sale-cards,.dpt-sale-brands{grid-template-columns:1fr}
+      .dpt-sale-contact__grid{grid-template-columns:1fr}
+      .dpt-sale-contact__grid textarea{grid-column:auto;grid-row:auto;min-height:110px}
+      .dpt-sale-note{grid-template-columns:1fr}
     }
     @media (max-width:680px){
       body.page-id-2 .wf_posts>.wf-container{width:calc(100% - 16px)!important}
-      body.page-id-2 .wf_posts.wf-py-default{padding-top:24px!important}
-      .dpt-sale-subscribe__form{grid-template-columns:1fr}
+      body.page-id-2 .wf_posts.wf-py-default{padding-top:22px!important}
       .dpt-sale-tabs{overflow:auto;flex-wrap:nowrap;padding-bottom:4px}
       .dpt-sale-tabs span{white-space:nowrap}
+      .dpt-sale-hero-card{padding:14px}
       .dpt-sale-hero-card__copy h2{font-size:28px}
-      .dpt-sale-side-card__text h3,.dpt-sale-mini-card__text h3{font-size:24px}
+      .dpt-sale-hero-card__visual{min-height:220px}
+      .dpt-sale-bottom-benefit{grid-template-columns:42px 1fr}
+      .dpt-sale-bottom-benefit__icon{width:42px;height:42px;border-radius:14px}
     }
     </style>
     <?php
@@ -3237,6 +3283,7 @@ add_action('template_redirect', function () {
         $html = str_replace('<div class="search-results woocommerce"></div>', '', $html);
         $html = preg_replace('#<section id="wf_pagetitle" class="wf_pagetitle wf-text-center">.*?</section>#s', '', $html, 1);
         $html = preg_replace('#<div id="wf-sidebar" class="wf-col-lg-4 wf-col-md-12 wf-col-12">.*?<div id="wf-main"#s', '<div id="wf-main"', $html, 1);
+        $html = preg_replace('#<div class="quickview-overlay">.*?</div>\s*</div>#s', '', $html, 1);
         return $html;
     });
 }, 2);
@@ -3307,7 +3354,7 @@ add_action('wp_footer', function () {
     if (!is_page(array(2, 'sample-page')) && !dpt_is_blog_terms_request()) {
         return;
     }
-    echo '<script id="dpt-promotions-header-overlay-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1").forEach(function(el){if(el){el.remove();}});}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,150);setTimeout(clean,800);})();</script>';
+    echo '<script id="dpt-promotions-header-overlay-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.quickview-overlay,.quickview-model-details").forEach(function(el){if(el){el.remove();}});document.body.classList.remove("modal-open","fancybox-active");document.body.style.overflow="";document.body.style.paddingRight="";}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,150);setTimeout(clean,800);})();</script>';
 }, 100003);
 
 add_action('wp_footer', function () {
