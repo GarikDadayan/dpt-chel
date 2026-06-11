@@ -242,22 +242,34 @@ add_action('template_redirect', function () {
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/|https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/brands/)([^"]*"[^>]*>\s*Бренды\s*</a>)#u', '$1' . $brands_target . '$3', $html);
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/about/|https?://dpt-chel\.ru/company/)([^"]*"[^>]*>\s*О компании\s*</a>)#u', '$1' . $about_target . '$3', $html);
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/blog-page/|https?://dpt-chel\.ru/blog-info/|https?://dpt-chel\.ru/articles/|https?://dpt-chel\.ru/)([^"]*"[^>]*>\s*Блог\s*</a>)#u', '$1' . $blog_target . '$3', $html);
-        if (stripos($html, 'dpt-home-topbar__links') !== false) {
-            if (stripos($html, '>О компании<') === false) {
-                $html = preg_replace('#(<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>)#u', '<a href="' . $about_target . '">О компании</a>$1', $html, 1);
+        $html = preg_replace_callback('#<nav class="dpt-home-topbar__links"[^>]*>.*?</nav>#su', function ($m) use ($about_target, $blog_target) {
+            $block = $m[0];
+            $inject = '';
+            if (stripos($block, '>О компании<') === false) {
+                $inject .= '<a href="' . $about_target . '">О компании</a>';
             }
-            if (stripos($html, '>Блог<') === false) {
-                $html = preg_replace('#(<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>)#u', '<a href="' . $blog_target . '">Блог</a>$1', $html, 1);
+            if (stripos($block, '>Блог<') === false) {
+                $inject .= '<a href="' . $blog_target . '">Блог</a>';
             }
-        }
-        if (stripos($html, 'dpt-site-header__nav') !== false) {
-            if (stripos($html, '>О компании<') === false) {
-                $html = preg_replace('#(<li[^>]*>\s*<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', '<li class="menu-item"><a title="О компании" href="' . $about_target . '" class="nav-link">О компании</a></li>$1', $html, 1);
+            if ($inject !== '') {
+                $block = preg_replace('#(<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>)#u', $inject . '$1', $block, 1);
             }
-            if (stripos($html, '>Блог<') === false) {
-                $html = preg_replace('#(<li[^>]*>\s*<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', '<li class="menu-item"><a title="Блог" href="' . $blog_target . '" class="nav-link">Блог</a></li>$1', $html, 1);
+            return $block;
+        }, $html, 1);
+        $html = preg_replace_callback('#<nav class="dpt-site-header__nav"[^>]*>.*?</nav>#su', function ($m) use ($about_target, $blog_target) {
+            $block = $m[0];
+            $inject = '';
+            if (stripos($block, '>О компании<') === false) {
+                $inject .= '<li class="menu-item"><a title="О компании" href="' . $about_target . '" class="nav-link">О компании</a></li>';
             }
-        }
+            if (stripos($block, '>Блог<') === false) {
+                $inject .= '<li class="menu-item"><a title="Блог" href="' . $blog_target . '" class="nav-link">Блог</a></li>';
+            }
+            if ($inject !== '') {
+                $block = preg_replace('#(<li[^>]*>\s*<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $inject . '$1', $block, 1);
+            }
+            return $block;
+        }, $html, 1);
         return $html;
     });
 }, 0);
