@@ -2813,6 +2813,7 @@ function dpt_render_about_page() {
     $contacts_url  = home_url('/kontakty/');
     $brands_url    = home_url('/brendy/');
     $hero_image    = 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg';
+    $building_image = 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg';
     $map_url       = 'https://static-maps.yandex.ru/1.x/?lang=ru_RU&ll=61.4372,55.2158&z=15&l=map&size=650,330&pt=61.4372,55.2158,pm2rdm';
     $why_us = array(
         array('icon' => 'far fa-box-check', 'title' => 'Более 5000 товаров', 'text' => 'В наличии и под заказ на складе и у поставщиков.'),
@@ -2827,6 +2828,7 @@ function dpt_render_about_page() {
         array('title' => 'Мерный инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png'),
         array('title' => 'Оснастка для станков', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg'),
         array('title' => 'Резьбонарезной инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/05/%D1%84%D0%BE%D1%82%D0%BE-%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B-%D1%81%D0%B0%D0%B9%D1%82.jpg'),
+        array('title' => 'Измерительный инструмент', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png'),
     );
     $brand_names = array('TaeguTec', 'KORLOY', 'ZCC-CT', 'Sandvik Coromant', 'ISCAR', 'Mitsubishi');
     $workflow = array(
@@ -2834,6 +2836,13 @@ function dpt_render_about_page() {
         array('num' => '2', 'title' => 'Подбираем инструмент', 'text' => 'Проверяем задачу, станок, материал и рекомендуем оптимальное решение.'),
         array('num' => '3', 'title' => 'Согласовываем поставку', 'text' => 'Уточняем наличие, срок, документы и удобный способ отгрузки.'),
         array('num' => '4', 'title' => 'Отгружаем товар', 'text' => 'Быстро передаём заказ в доставку или готовим самовывоз.'),
+        array('num' => '5', 'title' => 'Сопровождаем заказ', 'text' => 'Остаёмся на связи после поставки и помогаем с повторными заказами.'),
+    );
+    $bottom_benefits = array(
+        array('icon' => 'far fa-badge-check', 'title' => 'Оригинальная продукция', 'text' => 'Работаем с проверенными производителями.'),
+        array('icon' => 'far fa-truck-fast', 'title' => 'Быстрая доставка', 'text' => 'Доставка по всей России и странам СНГ.'),
+        array('icon' => 'far fa-headset', 'title' => 'Профессиональная поддержка', 'text' => 'Консультация и подбор под задачу.'),
+        array('icon' => 'far fa-arrow-rotate-left', 'title' => 'Возврат и обмен', 'text' => 'Решаем вопросы аккуратно и по регламенту.'),
     );
 
     ob_start();
@@ -2844,7 +2853,7 @@ function dpt_render_about_page() {
             <div class="dpt-about-hero">
                 <div class="dpt-about-hero__copy">
                     <h1>О компании</h1>
-                    <p>Компания D&amp;P занимается поставками металлорежущего инструмента, оснастки и измерительных решений для машиностроительных и производственных предприятий по всей России и странам СНГ.</p>
+                    <p>Компания D&amp;P занимается поставками металлорежущего инструмента, оснастки и измерительных решений для производственных предприятий по всей России и странам СНГ.</p>
                 </div>
                 <div class="dpt-about-hero__visual">
                     <img src="<?php echo esc_url($hero_image); ?>" alt="О компании D&P Tools">
@@ -2853,7 +2862,7 @@ function dpt_render_about_page() {
 
             <div class="dpt-about-story">
                 <div class="dpt-about-story__image">
-                    <img src="<?php echo esc_url($hero_image); ?>" alt="Производственная экспертиза D&P Tools">
+                    <img src="<?php echo esc_url($building_image); ?>" alt="Производственная экспертиза D&P Tools">
                 </div>
                 <div class="dpt-about-story__copy">
                     <h2>О компании DPT</h2>
@@ -2913,32 +2922,52 @@ function dpt_render_about_page() {
             <div class="dpt-about-contact">
                 <div class="dpt-about-contact__form">
                     <h2>Остались вопросы?</h2>
-                    <p>Оставьте заявку, и наш специалист свяжется с вами для подбора инструмента или консультации.</p>
+                    <p>Оставьте заявку, и мы свяжемся с вами для консультации, подбора инструмента и подготовки предложения под задачу вашего производства.</p>
                     <form method="post" action="<?php echo esc_url(home_url('/')); ?>">
                         <?php wp_nonce_field('dpt_contact_form', 'dpt_contact_nonce'); ?>
                         <input type="hidden" name="dpt_contact_form_submit" value="1">
                         <input type="hidden" name="dpt_contact_return" value="<?php echo esc_url(home_url('/o-kompanii/')); ?>">
                         <div class="dpt-about-contact__grid">
                             <input type="text" name="dpt_contact_name" placeholder="Ваше имя" required>
-                            <input type="email" name="dpt_contact_email" placeholder="E-mail" required>
                             <input type="text" name="dpt_contact_phone" placeholder="Телефон" required>
+                            <input type="email" name="dpt_contact_email" placeholder="E-mail" required>
                             <textarea name="dpt_contact_message" placeholder="Сообщение" required></textarea>
                         </div>
                         <label class="dpt-about-contact__agree"><input type="checkbox" name="dpt_contact_policy" value="1" required>Я согласен с политикой конфиденциальности</label>
                         <button type="submit">Получить консультацию</button>
                     </form>
                 </div>
-                <div class="dpt-about-contact__info">
-                    <div class="dpt-about-contact__meta">
-                        <h3>Наши контакты</h3>
-                        <a href="tel:+79630844786">+7 (963) 084-47-86</a>
-                        <a href="mailto:info@dpt-chel.ru">info@dpt-chel.ru</a>
-                        <p>г. Челябинск,<br>ул. Линейная, д. 96, офис 305</p>
+                <div class="dpt-about-contact__aside">
+                    <div class="dpt-about-contact__info">
+                        <div class="dpt-about-contact__meta">
+                            <h3>Наши контакты</h3>
+                            <a href="tel:+79630844786">+7 (963) 084-47-86</a>
+                            <a href="mailto:info@dpt-chel.ru">info@dpt-chel.ru</a>
+                            <p>г. Челябинск,<br>ул. Линейная, д. 96, офис 305</p>
+                        </div>
+                        <div class="dpt-about-contact__meta dpt-about-contact__meta--compact">
+                            <h3>Мы на связи</h3>
+                            <p>Пн–Пт: 9:00–18:00</p>
+                            <p>WhatsApp, Telegram, e-mail и телефон</p>
+                            <a href="<?php echo esc_url($contacts_url); ?>">Открыть страницу контактов</a>
+                        </div>
                     </div>
                     <div class="dpt-about-contact__map">
                         <img src="<?php echo esc_url($map_url); ?>" alt="Карта D&P Tools">
                     </div>
                 </div>
+            </div>
+
+            <div class="dpt-about-bottom-benefits">
+                <?php foreach ($bottom_benefits as $benefit) : ?>
+                    <article class="dpt-about-bottom-benefit">
+                        <div class="dpt-about-bottom-benefit__icon"><i class="<?php echo esc_attr($benefit['icon']); ?>"></i></div>
+                        <div class="dpt-about-bottom-benefit__copy">
+                            <h3><?php echo esc_html($benefit['title']); ?></h3>
+                            <p><?php echo esc_html($benefit['text']); ?></p>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
             </div>
         </div>
     </section>
@@ -3546,33 +3575,46 @@ add_action('wp_head', function () {
     .dpt-brands-cta{background:linear-gradient(135deg,#0f1f35 0%,#243553 100%)!important;border-color:rgba(255,255,255,.08)!important}
     .dpt-brands-cta__visual img{width:100%;height:100%;min-height:220px;object-fit:cover;display:block}
 
-    .dpt-about-hero{grid-template-columns:minmax(0,1fr) 420px;align-items:stretch}
-    .dpt-about-hero__copy,.dpt-about-story__copy{padding:28px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-about-shell{gap:22px}
+    .dpt-about-hero{grid-template-columns:minmax(0,1fr) 440px;align-items:stretch;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:24px;box-shadow:0 18px 42px rgba(19,35,58,.06);overflow:hidden}
+    .dpt-about-hero__copy,.dpt-about-story__copy{padding:30px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-about-hero__copy{border:0;box-shadow:none;background:linear-gradient(135deg,#ffffff 0%,#f8fbff 100%);display:flex;flex-direction:column;justify-content:center}
+    .dpt-about-hero__copy h1{margin:0 0 14px;color:#13233a;font-size:46px;line-height:1.05;font-weight:900}
+    .dpt-about-hero__copy p{max-width:580px}
     .dpt-about-hero__visual,.dpt-about-story__image,.dpt-about-contact__map{overflow:hidden;border-radius:22px;background:#fff;border:1px solid rgba(19,35,58,.08);box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-about-hero__visual{border:0;border-left:1px solid rgba(19,35,58,.06);border-radius:0;box-shadow:none}
     .dpt-about-hero__visual img,.dpt-about-story__image img,.dpt-about-contact__map img{width:100%;height:100%;object-fit:cover;display:block}
+    .dpt-about-hero__visual img{min-height:236px}
     .dpt-about-story{grid-template-columns:400px minmax(0,1fr);align-items:stretch}
     .dpt-about-story__copy h2,.dpt-about-why h2,.dpt-about-assortment h2,.dpt-about-brands h2,.dpt-about-workflow h2,.dpt-about-contact__form h2{margin:0 0 14px;color:#13233a;font-size:32px;line-height:1.08;font-weight:900}
     .dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-workflow__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
     .dpt-about-why__card,.dpt-about-workflow__card{padding:20px;display:grid;gap:12px}
-    .dpt-about-assortment__grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-    .dpt-about-assortment__card{padding:14px;display:grid;gap:12px;justify-items:center;text-align:center}
-    .dpt-about-assortment__card img{width:100%;height:88px;object-fit:contain;display:block}
-    .dpt-about-assortment__card span{display:block;color:#13233a;font-size:14px;line-height:1.35;font-weight:800}
+    .dpt-about-assortment__grid{grid-template-columns:repeat(7,minmax(0,1fr))}
+    .dpt-about-assortment__card{padding:12px;display:grid;gap:10px;justify-items:center;text-align:center;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:18px;box-shadow:0 14px 30px rgba(19,35,58,.05)}
+    .dpt-about-assortment__card img{width:100%;height:72px;object-fit:cover;display:block;border-radius:12px}
+    .dpt-about-assortment__card span{display:block;color:#13233a;font-size:12px;line-height:1.35;font-weight:800}
     .dpt-about-brands__grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
-    .dpt-about-brands__card,.dpt-about-brands__all{min-height:84px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center}
-    .dpt-about-brands__card span,.dpt-about-brands__all{color:#13233a;font-size:20px;font-weight:900;text-decoration:none}
+    .dpt-about-brands__card,.dpt-about-brands__all{min-height:76px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:16px;box-shadow:0 12px 26px rgba(19,35,58,.04)}
+    .dpt-about-brands__card span,.dpt-about-brands__all{color:#13233a;font-size:18px;font-weight:900;text-decoration:none}
     .dpt-about-workflow__num{font-size:20px}
-    .dpt-about-contact{grid-template-columns:minmax(0,1fr) 420px}
+    .dpt-about-contact{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch}
     .dpt-about-contact__form{padding:24px}
     .dpt-about-contact__form p{margin:0 0 16px;color:#60708a;font-size:15px;line-height:1.6}
     .dpt-about-contact__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-    .dpt-about-contact__grid textarea{grid-column:1 / -1;min-height:120px;resize:vertical}
+    .dpt-about-contact__grid textarea{grid-column:1 / -1;min-height:116px;resize:vertical}
     .dpt-about-contact__grid input,.dpt-about-contact__grid textarea{width:100%;border:1px solid rgba(19,35,58,.12);border-radius:16px;background:#fff;padding:15px 16px;color:#13233a;font-size:15px;line-height:1.4}
     .dpt-about-contact__agree{display:flex;align-items:flex-start;gap:10px;margin:14px 0;color:#60708a;font-size:14px;line-height:1.55}
-    .dpt-about-contact__info{padding:24px;display:grid;gap:16px}
+    .dpt-about-contact__aside{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px}
+    .dpt-about-contact__info{padding:22px;display:grid;gap:16px;align-content:start;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
     .dpt-about-contact__meta{display:grid;gap:10px}
     .dpt-about-contact__meta a{color:#ff8a00;text-decoration:none;font-size:16px;font-weight:800}
-    .dpt-about-contact__map img{min-height:240px}
+    .dpt-about-contact__meta--compact{padding-top:14px;border-top:1px solid rgba(19,35,58,.08)}
+    .dpt-about-contact__map img{min-height:100%;height:100%}
+    .dpt-about-bottom-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06);padding:18px 20px}
+    .dpt-about-bottom-benefit{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;padding:4px 2px}
+    .dpt-about-bottom-benefit__icon{width:48px;height:48px;border-radius:16px;background:#fff3e6;color:#ff8a00;display:flex;align-items:center;justify-content:center;font-size:20px}
+    .dpt-about-bottom-benefit__copy h3{margin:0 0 6px;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
+    .dpt-about-bottom-benefit__copy p{margin:0;color:#60708a;font-size:14px;line-height:1.55}
 
     #colophon.dpt-footer{margin-top:34px!important;background:#071a35!important;color:#dce6f7!important;padding:40px 0 18px!important}
     #colophon.dpt-footer .wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
@@ -3584,8 +3626,8 @@ add_action('wp_head', function () {
     #colophon.dpt-footer .dpt-footer__links{display:flex!important;gap:14px!important;flex-wrap:wrap!important}
     #colophon.dpt-footer .dpt-footer__bottom{margin-top:26px!important;border-top:1px solid rgba(255,255,255,.14)!important;padding-top:14px!important;color:#c7d5ee!important}
 
-    @media (max-width:1280px){.dpt-brands-benefits,.dpt-about-why__grid,.dpt-about-workflow__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-cta,.dpt-about-hero,.dpt-about-story,.dpt-about-contact{grid-template-columns:1fr}.dpt-about-assortment__grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dpt-about-brands__grid{grid-template-columns:repeat(3,minmax(0,1fr))}#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-    @media (max-width:767px){.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-brands-hero h1,.dpt-about-hero h1{font-size:38px}.dpt-brands-benefits,.dpt-brands-grid,.dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-brands__grid,.dpt-about-workflow__grid,.dpt-about-contact__grid,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-brands-toolbar{grid-template-columns:1fr}.dpt-brands-cta__copy,.dpt-about-hero__copy,.dpt-about-story__copy,.dpt-about-contact__form,.dpt-about-contact__info{padding:18px}.dpt-about-assortment__card img{height:74px}.dpt-about-contact__grid textarea,.dpt-about-contact__grid input{font-size:14px}}
+    @media (max-width:1280px){.dpt-brands-benefits,.dpt-about-why__grid,.dpt-about-workflow__grid,.dpt-about-bottom-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-cta,.dpt-about-hero,.dpt-about-story,.dpt-about-contact,.dpt-about-contact__aside{grid-template-columns:1fr}.dpt-about-assortment__grid{grid-template-columns:repeat(4,minmax(0,1fr))}.dpt-about-brands__grid{grid-template-columns:repeat(3,minmax(0,1fr))}#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media (max-width:767px){.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-brands-hero h1,.dpt-about-hero h1{font-size:38px}.dpt-brands-benefits,.dpt-brands-grid,.dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-brands__grid,.dpt-about-workflow__grid,.dpt-about-contact__grid,.dpt-about-bottom-benefits,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-brands-toolbar{grid-template-columns:1fr}.dpt-brands-cta__copy,.dpt-about-hero__copy,.dpt-about-story__copy,.dpt-about-contact__form,.dpt-about-contact__info{padding:18px}.dpt-about-assortment__card img{height:88px}.dpt-about-contact__grid textarea,.dpt-about-contact__grid input{font-size:14px}}
     </style>
     <?php
 }, 100012);
