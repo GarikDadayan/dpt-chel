@@ -101,6 +101,12 @@ function dpt_is_about_request() {
     return in_array($path, array('o-kompanii', 'about', 'company'), true);
 }
 
+function dpt_is_blog_page_request() {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+    $path = trim(rawurldecode((string) wp_parse_url($path, PHP_URL_PATH)), '/');
+    return in_array($path, array('stati', 'blog-page', 'blog-info', 'articles'), true);
+}
+
 add_action('init', function () {
     if (is_admin()) {
         return;
@@ -128,6 +134,7 @@ add_action('init', function () {
     $pages = array(
         'brendy' => 'Бренды',
         'o-kompanii' => 'О компании',
+        'stati' => 'Блог',
     );
 
     foreach ($pages as $slug => $title) {
@@ -166,6 +173,10 @@ add_action('template_redirect', function () {
         wp_safe_redirect(home_url('/o-kompanii/'), 301);
         exit;
     }
+    if (in_array($path, array('blog-page', 'blog-info', 'articles'), true)) {
+        wp_safe_redirect(home_url('/stati/'), 301);
+        exit;
+    }
 }, 3);
 
 add_filter('nav_menu_link_attributes', function ($atts, $item) {
@@ -182,26 +193,38 @@ add_filter('nav_menu_link_attributes', function ($atts, $item) {
         $atts['href'] = home_url('/brendy/');
     } elseif ($title_lc === 'о компании') {
         $atts['href'] = home_url('/o-kompanii/');
+    } elseif ($title_lc === 'блог') {
+        $atts['href'] = home_url('/stati/');
     }
     return $atts;
 }, 20, 2);
 
 add_filter('wp_nav_menu_items', function ($items, $args) {
-    if (is_admin() || stripos($items, '>Контакты<') === false || stripos($items, '>О компании<') !== false) {
+    if (is_admin() || stripos($items, '>Контакты<') === false) {
         return $items;
     }
 
-    $about_item = '<li class="menu-item menu-item-type-post_type menu-item-object-page dpt-menu-about"><a href="' . esc_url(home_url('/o-kompanii/')) . '">О компании</a></li>';
+    $inject = '';
+    if (stripos($items, '>О компании<') === false) {
+        $inject .= '<li class="menu-item menu-item-type-post_type menu-item-object-page dpt-menu-about"><a href="' . esc_url(home_url('/o-kompanii/')) . '">О компании</a></li>';
+    }
+    if (stripos($items, '>Блог<') === false) {
+        $inject .= '<li class="menu-item menu-item-type-post_type menu-item-object-page dpt-menu-blog"><a href="' . esc_url(home_url('/stati/')) . '">Блог</a></li>';
+    }
+
+    if ($inject === '') {
+        return $items;
+    }
 
     if (preg_match('#(<li[^>]*>\s*<a[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $items)) {
-        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $about_item . '$1', $items, 1);
+        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', $inject . '$1', $items, 1);
     }
 
     if (preg_match('#(<li[^>]*>\s*<a[^>]*>\s*Контакты\s*</a>\s*</li>)#u', $items)) {
-        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Контакты\s*</a>\s*</li>)#u', $about_item . '$1', $items, 1);
+        return preg_replace('#(<li[^>]*>\s*<a[^>]*>\s*Контакты\s*</a>\s*</li>)#u', $inject . '$1', $items, 1);
     }
 
-    return $items . $about_item;
+    return $items . $inject;
 }, 30, 2);
 
 add_action('template_redirect', function () {
@@ -213,10 +236,28 @@ add_action('template_redirect', function () {
         $contacts_target = esc_url(home_url('/kontakty/'));
         $brands_target   = esc_url(home_url('/brendy/'));
         $about_target    = esc_url(home_url('/o-kompanii/'));
+        $blog_target     = esc_url(home_url('/stati/'));
         $html = preg_replace('#(<a[^>]*title="Контакты"[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)#u', '$1' . $contacts_target, $html);
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/contact/|https?://dpt-chel\.ru/contacts/)([^"]*"[^>]*>\s*Контакты\s*</a>)#u', '$1' . $contacts_target . '$3', $html);
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/|https?://dpt-chel\.ru/sample-page/|https?://dpt-chel\.ru/brands/)([^"]*"[^>]*>\s*Бренды\s*</a>)#u', '$1' . $brands_target . '$3', $html);
         $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/about/|https?://dpt-chel\.ru/company/)([^"]*"[^>]*>\s*О компании\s*</a>)#u', '$1' . $about_target . '$3', $html);
+        $html = preg_replace('#(<a[^>]*href=")(https?://dpt-chel\.ru/blog-page/|https?://dpt-chel\.ru/blog-info/|https?://dpt-chel\.ru/articles/|https?://dpt-chel\.ru/)([^"]*"[^>]*>\s*Блог\s*</a>)#u', '$1' . $blog_target . '$3', $html);
+        if (stripos($html, 'dpt-home-topbar__links') !== false) {
+            if (stripos($html, '>О компании<') === false) {
+                $html = preg_replace('#(<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>)#u', '<a href="' . $about_target . '">О компании</a>$1', $html, 1);
+            }
+            if (stripos($html, '>Блог<') === false) {
+                $html = preg_replace('#(<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>)#u', '<a href="' . $blog_target . '">Блог</a>$1', $html, 1);
+            }
+        }
+        if (stripos($html, 'dpt-site-header__nav') !== false) {
+            if (stripos($html, '>О компании<') === false) {
+                $html = preg_replace('#(<li[^>]*>\s*<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', '<li class="menu-item"><a title="О компании" href="' . $about_target . '" class="nav-link">О компании</a></li>$1', $html, 1);
+            }
+            if (stripos($html, '>Блог<') === false) {
+                $html = preg_replace('#(<li[^>]*>\s*<a[^>]+href="https?://dpt-chel\.ru/blog/"[^>]*>\s*Условия заказа\s*</a>\s*</li>)#u', '<li class="menu-item"><a title="Блог" href="' . $blog_target . '" class="nav-link">Блог</a></li>$1', $html, 1);
+            }
+        }
         return $html;
     });
 }, 0);
@@ -252,6 +293,10 @@ add_filter('the_content', function ($content) {
 
     if (is_page('o-kompanii') || dpt_is_about_request()) {
         return function_exists('dpt_render_about_page') ? dpt_render_about_page() : $content;
+    }
+
+    if (is_page('stati') || dpt_is_blog_page_request()) {
+        return function_exists('dpt_render_blog_page') ? dpt_render_blog_page() : $content;
     }
 
     if (is_account_page()) {
@@ -2975,6 +3020,122 @@ function dpt_render_about_page() {
     return ob_get_clean();
 }
 
+function dpt_render_blog_page() {
+    $promotions_url = home_url('/sample-page/');
+    $brands_url     = home_url('/brendy/');
+    $about_url      = home_url('/o-kompanii/');
+    $terms_url      = home_url('/blog/');
+    $contacts_url   = home_url('/kontakty/');
+    $support_url    = home_url('/%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0/');
+    $hero_image     = 'https://dpt-chel.ru/wp-content/uploads/2026/05/4158c20cab4adf6f508f74ddf8295488.jpg';
+
+    $highlights = array(
+        array('title' => 'О компании DPT', 'text' => 'Кто мы, с какими брендами работаем и чем полезны производству.', 'link' => $about_url, 'cta' => 'Открыть', 'image' => $hero_image, 'badge' => 'Компания'),
+        array('title' => 'Условия заказа', 'text' => 'Оформление, оплата, отгрузка, обмен и сопровождение заказа.', 'link' => $terms_url, 'cta' => 'Изучить', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/GSK1.jpg', 'badge' => 'Важно'),
+        array('title' => 'Помощь и поддержка', 'text' => 'Ответы на частые вопросы, поддержка, подбор инструмента.', 'link' => $support_url, 'cta' => 'Перейти', 'image' => 'https://dpt-chel.ru/wp-content/uploads/2026/04/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0-%D0%BE%D1%82-2026-04-26-18-47-06.png', 'badge' => 'Поддержка'),
+    );
+
+    $materials = array(
+        array('title' => 'Акции и спецпредложения', 'text' => 'Скидки, подарки и выгодные предложения на инструмент и оснастку.', 'link' => $promotions_url, 'cta' => 'Смотреть акции', 'icon' => 'far fa-badge-percent'),
+        array('title' => 'Бренды и производители', 'text' => 'TaeguTec, KORLOY, ZCC-CT, Sandvik Coromant и другие бренды.', 'link' => $brands_url, 'cta' => 'Все бренды', 'icon' => 'far fa-award'),
+        array('title' => 'Контакты и карта', 'text' => 'Телефон, e-mail, адрес офиса и форма связи с менеджером.', 'link' => $contacts_url, 'cta' => 'Связаться', 'icon' => 'far fa-map-location-dot'),
+        array('title' => 'Подбор инструмента', 'text' => 'Помощь в подборе аналогов, сменных пластин и оснастки под задачу.', 'link' => $support_url, 'cta' => 'Запросить подбор', 'icon' => 'far fa-screwdriver-wrench'),
+    );
+
+    $info_blocks = array(
+        array('icon' => 'far fa-newspaper', 'title' => 'Полезные материалы', 'text' => 'Собираем на одной странице ключевую информацию по работе с D&P Tools.'),
+        array('icon' => 'far fa-file-contract', 'title' => 'Документы и условия', 'text' => 'Условия заказа, оплата, доставка и базовые регламенты для клиентов.'),
+        array('icon' => 'far fa-headset', 'title' => 'Поддержка и связь', 'text' => 'Показываем, как быстро связаться с менеджером и получить помощь.'),
+    );
+
+    ob_start();
+    ?>
+    <section class="dpt-info-blog-page">
+        <div class="dpt-info-blog-shell">
+            <div class="dpt-info-blog-breadcrumbs">Главная <span>/</span> Блог</div>
+
+            <div class="dpt-info-blog-hero">
+                <div class="dpt-info-blog-hero__copy">
+                    <span class="dpt-info-blog-chip">Информационный центр</span>
+                    <h1>Блог D&amp;P Tools</h1>
+                    <p>Здесь собрана вся ключевая информация по работе с компанией: бренды, условия заказа, поддержка, акции и полезные материалы для клиентов.</p>
+                    <div class="dpt-info-blog-hero__actions">
+                        <a href="<?php echo esc_url($about_url); ?>">О компании</a>
+                        <a href="<?php echo esc_url($support_url); ?>" class="is-secondary">Поддержка</a>
+                    </div>
+                </div>
+                <div class="dpt-info-blog-hero__visual">
+                    <img src="<?php echo esc_url($hero_image); ?>" alt="Блог D&P Tools">
+                </div>
+            </div>
+
+            <div class="dpt-info-blog-topics">
+                <?php foreach ($info_blocks as $block) : ?>
+                    <article class="dpt-info-blog-topic">
+                        <div class="dpt-info-blog-topic__icon"><i class="<?php echo esc_attr($block['icon']); ?>"></i></div>
+                        <div class="dpt-info-blog-topic__copy">
+                            <h3><?php echo esc_html($block['title']); ?></h3>
+                            <p><?php echo esc_html($block['text']); ?></p>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-info-blog-section-head">
+                <h2>Главные разделы</h2>
+                <p>Быстрый переход к самым важным страницам сайта.</p>
+            </div>
+
+            <div class="dpt-info-blog-grid dpt-info-blog-grid--featured">
+                <?php foreach ($highlights as $card) : ?>
+                    <article class="dpt-info-blog-card dpt-info-blog-card--feature">
+                        <div class="dpt-info-blog-card__media">
+                            <img src="<?php echo esc_url($card['image']); ?>" alt="<?php echo esc_attr($card['title']); ?>">
+                        </div>
+                        <div class="dpt-info-blog-card__body">
+                            <span class="dpt-info-blog-card__badge"><?php echo esc_html($card['badge']); ?></span>
+                            <h3><?php echo esc_html($card['title']); ?></h3>
+                            <p><?php echo esc_html($card['text']); ?></p>
+                            <a href="<?php echo esc_url($card['link']); ?>"><?php echo esc_html($card['cta']); ?></a>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-info-blog-section-head">
+                <h2>Полезная информация</h2>
+                <p>Все основные направления, документы и сервисные страницы в одном месте.</p>
+            </div>
+
+            <div class="dpt-info-blog-grid dpt-info-blog-grid--materials">
+                <?php foreach ($materials as $card) : ?>
+                    <article class="dpt-info-blog-card dpt-info-blog-card--material">
+                        <div class="dpt-info-blog-card__icon"><i class="<?php echo esc_attr($card['icon']); ?>"></i></div>
+                        <div class="dpt-info-blog-card__body">
+                            <h3><?php echo esc_html($card['title']); ?></h3>
+                            <p><?php echo esc_html($card['text']); ?></p>
+                            <a href="<?php echo esc_url($card['link']); ?>"><?php echo esc_html($card['cta']); ?></a>
+                        </div>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="dpt-info-blog-note">
+                <div class="dpt-info-blog-note__copy">
+                    <h2>Нужна конкретная информация?</h2>
+                    <p>Если вы ищете данные по заказу, бренду, доставке или подбору инструмента, напишите нам. Подскажем, на какую страницу перейти, или сразу поможем с запросом.</p>
+                </div>
+                <div class="dpt-info-blog-note__actions">
+                    <a href="<?php echo esc_url($contacts_url); ?>">Открыть контакты</a>
+                    <a href="<?php echo esc_url($support_url); ?>" class="is-secondary">Помощь и поддержка</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <?php
+    return ob_get_clean();
+}
+
 add_action('init', function () {
     if (empty($_POST['dpt_contact_form_submit'])) {
         return;
@@ -3500,7 +3661,7 @@ add_action('wp_footer', function () {
 }, 100011);
 
 add_action('template_redirect', function () {
-    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request()) && (!is_page('stati') && !dpt_is_blog_page_request())) {
         return;
     }
     ob_start(function ($html) {
@@ -3513,7 +3674,7 @@ add_action('template_redirect', function () {
 }, 100012);
 
 add_action('wp_head', function () {
-    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request()) && (!is_page('stati') && !dpt_is_blog_page_request())) {
         return;
     }
     ?>
@@ -3616,6 +3777,42 @@ add_action('wp_head', function () {
     .dpt-about-bottom-benefit__copy h3{margin:0 0 6px;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
     .dpt-about-bottom-benefit__copy p{margin:0;color:#60708a;font-size:14px;line-height:1.55}
 
+    .dpt-info-blog-page{color:#13233a;position:relative;z-index:3}
+    .dpt-info-blog-shell{display:grid;gap:22px}
+    .dpt-info-blog-breadcrumbs{display:flex;align-items:center;gap:10px;color:#7a8aa2;font-size:14px;font-weight:600}
+    .dpt-info-blog-breadcrumbs span{opacity:.5}
+    .dpt-info-blog-hero{display:grid;grid-template-columns:minmax(0,1fr) 420px;align-items:stretch;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:24px;box-shadow:0 18px 42px rgba(19,35,58,.06);overflow:hidden}
+    .dpt-info-blog-hero__copy{padding:30px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#ffffff 0%,#f7fbff 100%)}
+    .dpt-info-blog-chip{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;background:#fff3e6;color:#ff8a00;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}
+    .dpt-info-blog-hero__copy h1{margin:0 0 12px;color:#13233a;font-size:46px;line-height:1.05;font-weight:900}
+    .dpt-info-blog-hero__copy p{margin:0;max-width:620px;color:#60708a;font-size:16px;line-height:1.65}
+    .dpt-info-blog-hero__actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .dpt-info-blog-hero__actions a,.dpt-info-blog-card__body a,.dpt-info-blog-note__actions a{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:14px;background:#ff8a00;color:#fff;text-decoration:none;font-size:14px;font-weight:800;box-shadow:0 14px 24px rgba(255,138,0,.2)}
+    .dpt-info-blog-hero__actions a.is-secondary,.dpt-info-blog-note__actions a.is-secondary{background:#fff;color:#13233a;border:1px solid rgba(19,35,58,.1);box-shadow:none}
+    .dpt-info-blog-hero__visual{overflow:hidden;border-left:1px solid rgba(19,35,58,.06)}
+    .dpt-info-blog-hero__visual img{width:100%;height:100%;min-height:240px;object-fit:cover;display:block}
+    .dpt-info-blog-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .dpt-info-blog-topic,.dpt-info-blog-card,.dpt-info-blog-note{background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 42px rgba(19,35,58,.06)}
+    .dpt-info-blog-topic{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px;align-items:start}
+    .dpt-info-blog-topic__icon,.dpt-info-blog-card__icon{width:52px;height:52px;border-radius:16px;background:#fff3e6;color:#ff8a00;display:flex;align-items:center;justify-content:center;font-size:22px}
+    .dpt-info-blog-topic__copy h3,.dpt-info-blog-card__body h3,.dpt-info-blog-note__copy h2{margin:0 0 8px;color:#13233a;font-size:22px;line-height:1.15;font-weight:900}
+    .dpt-info-blog-topic__copy p,.dpt-info-blog-card__body p,.dpt-info-blog-section-head p,.dpt-info-blog-note__copy p{margin:0;color:#60708a;font-size:15px;line-height:1.6}
+    .dpt-info-blog-section-head{display:grid;gap:8px}
+    .dpt-info-blog-section-head h2{margin:0;color:#13233a;font-size:32px;line-height:1.08;font-weight:900}
+    .dpt-info-blog-grid{display:grid;gap:18px}
+    .dpt-info-blog-grid--featured{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .dpt-info-blog-grid--materials{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .dpt-info-blog-card{overflow:hidden}
+    .dpt-info-blog-card__media{height:210px;overflow:hidden;border-bottom:1px solid rgba(19,35,58,.06)}
+    .dpt-info-blog-card__media img{width:100%;height:100%;object-fit:cover;display:block}
+    .dpt-info-blog-card__body{padding:22px;display:grid;gap:12px}
+    .dpt-info-blog-card__badge{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;background:#eef4ff;color:#1e2f69;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+    .dpt-info-blog-card--material{padding:22px;display:grid;gap:16px}
+    .dpt-info-blog-note{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:24px 26px;background:linear-gradient(135deg,#0f1f35 0%,#243553 100%)}
+    .dpt-info-blog-note__copy h2{color:#fff}
+    .dpt-info-blog-note__copy p{color:#d8e5ff}
+    .dpt-info-blog-note__actions{display:flex;gap:12px;flex-wrap:wrap}
+
     #colophon.dpt-footer{margin-top:34px!important;background:#071a35!important;color:#dce6f7!important;padding:40px 0 18px!important}
     #colophon.dpt-footer .wf-container{width:min(1440px,calc(100% - 32px))!important;max-width:1440px!important}
     #colophon.dpt-footer .dpt-footer__grid{display:grid!important;grid-template-columns:1.3fr 1fr 1fr 1fr!important;gap:28px!important}
@@ -3626,14 +3823,14 @@ add_action('wp_head', function () {
     #colophon.dpt-footer .dpt-footer__links{display:flex!important;gap:14px!important;flex-wrap:wrap!important}
     #colophon.dpt-footer .dpt-footer__bottom{margin-top:26px!important;border-top:1px solid rgba(255,255,255,.14)!important;padding-top:14px!important;color:#c7d5ee!important}
 
-    @media (max-width:1280px){.dpt-brands-benefits,.dpt-about-why__grid,.dpt-about-workflow__grid,.dpt-about-bottom-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-cta,.dpt-about-hero,.dpt-about-story,.dpt-about-contact,.dpt-about-contact__aside{grid-template-columns:1fr}.dpt-about-assortment__grid{grid-template-columns:repeat(4,minmax(0,1fr))}.dpt-about-brands__grid{grid-template-columns:repeat(3,minmax(0,1fr))}#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-    @media (max-width:767px){.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-brands-hero h1,.dpt-about-hero h1{font-size:38px}.dpt-brands-benefits,.dpt-brands-grid,.dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-brands__grid,.dpt-about-workflow__grid,.dpt-about-contact__grid,.dpt-about-bottom-benefits,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-brands-toolbar{grid-template-columns:1fr}.dpt-brands-cta__copy,.dpt-about-hero__copy,.dpt-about-story__copy,.dpt-about-contact__form,.dpt-about-contact__info{padding:18px}.dpt-about-assortment__card img{height:88px}.dpt-about-contact__grid textarea,.dpt-about-contact__grid input{font-size:14px}}
+    @media (max-width:1280px){.dpt-brands-benefits,.dpt-about-why__grid,.dpt-about-workflow__grid,.dpt-about-bottom-benefits,.dpt-info-blog-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-grid,.dpt-info-blog-grid--featured{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-info-blog-grid--materials{grid-template-columns:repeat(2,minmax(0,1fr))}.dpt-brands-cta,.dpt-about-hero,.dpt-about-story,.dpt-about-contact,.dpt-about-contact__aside,.dpt-info-blog-hero,.dpt-info-blog-note{grid-template-columns:1fr}.dpt-about-assortment__grid{grid-template-columns:repeat(4,minmax(0,1fr))}.dpt-about-brands__grid{grid-template-columns:repeat(3,minmax(0,1fr))}#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important}#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media (max-width:767px){.wf_posts>.wf-container{width:calc(100% - 16px)!important}.dpt-brands-hero h1,.dpt-about-hero h1,.dpt-info-blog-hero__copy h1{font-size:38px}.dpt-brands-benefits,.dpt-brands-grid,.dpt-about-why__grid,.dpt-about-assortment__grid,.dpt-about-brands__grid,.dpt-about-workflow__grid,.dpt-about-contact__grid,.dpt-about-bottom-benefits,.dpt-info-blog-topics,.dpt-info-blog-grid--featured,.dpt-info-blog-grid--materials,#colophon.dpt-footer .dpt-footer__grid{grid-template-columns:1fr!important}.dpt-brands-toolbar{grid-template-columns:1fr}.dpt-brands-cta__copy,.dpt-about-hero__copy,.dpt-about-story__copy,.dpt-about-contact__form,.dpt-about-contact__info,.dpt-info-blog-hero__copy,.dpt-info-blog-card__body,.dpt-info-blog-card--material{padding:18px}.dpt-about-assortment__card img{height:88px}.dpt-about-contact__grid textarea,.dpt-about-contact__grid input{font-size:14px}}
     </style>
     <?php
 }, 100012);
 
 add_action('wp_footer', function () {
-    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request())) {
+    if ((!is_page('brendy') && !dpt_is_brands_request()) && (!is_page('o-kompanii') && !dpt_is_about_request()) && (!is_page('stati') && !dpt_is_blog_page_request())) {
         return;
     }
     echo '<script id="dpt-brand-about-pages-cleaner">(function(){function clean(){var header=document.querySelector("#wf_header");if(header){header.querySelectorAll(".search-results.woocommerce,.search-results,.dpt-site-header__catalog .wf_navbar-nav,.dpt-site-header__catalog .dropdown-menu").forEach(function(el){if(el){el.remove();}});header.querySelectorAll(".product-categories").forEach(function(node){node.classList.remove("active");node.classList.remove("is-open");});}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.wf_pagetitle,.quickview-overlay,.quickview-model-details,.fancybox__container,.fancybox__backdrop,.mfp-bg,.mfp-wrap,.ui-widget-overlay").forEach(function(el){if(el){el.remove();}});document.body.classList.remove("modal-open","fancybox-active","overlay--enabled");document.body.style.overflow=\"\";document.body.style.paddingRight=\"\";}document.addEventListener("DOMContentLoaded",clean);window.addEventListener("load",clean);setTimeout(clean,120);setTimeout(clean,700);setTimeout(clean,1400);})();</script>';
@@ -3757,6 +3954,9 @@ add_filter('pre_get_document_title', function ($title) {
     }
     if (is_page('o-kompanii') || dpt_is_about_request()) {
         return 'О компании - dpt-chel.ru';
+    }
+    if (is_page('stati') || dpt_is_blog_page_request()) {
+        return 'Блог - dpt-chel.ru';
     }
     if (is_page('blog') || dpt_is_blog_terms_request()) {
         return 'Условия заказа - dpt-chel.ru';
