@@ -809,8 +809,21 @@ add_action('wp_head', function () {
     if (!(is_account_page() || is_cart() || is_checkout())) {
         return;
     }
-    echo '<style id="dpt-account-header-match-home">.woocommerce-store-notice{display:block!important;background:linear-gradient(90deg,#6a0bff,#bf00ff)!important;color:#fff!important;text-align:center!important;padding:12px 16px!important;}.woocommerce-store-notice a{color:#fff!important;text-decoration:underline!important;}#wf_header .dpt-site-header__shell{display:block!important;background:#fff!important;border-radius:28px!important;padding:14px 20px!important;box-shadow:0 8px 28px rgba(14,25,44,.12)!important;}#wf_header .dpt-site-header__row--secondary{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;gap:22px!important;}#wf_header .dpt-site-header__catalog{display:block!important;}#wf_header .dpt-site-header__catalog .product-categories-btn{display:inline-flex!important;align-items:center!important;gap:10px!important;height:56px!important;padding:0 28px!important;border-radius:18px!important;background:#f6921e!important;color:#fff!important;font-weight:700!important;text-transform:uppercase!important;}#wf_header .dpt-site-header__catalog .dpt-product-categories__toggle{display:inline-flex!important;}#wf_header .dpt-site-header__nav{display:block!important;}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{display:flex!important;align-items:center!important;gap:28px!important;flex-wrap:nowrap!important;}#wf_header .dpt-site-header__actions{display:block!important;}#wf_header .dpt-site-header__actions .wf_navbar-list-right{display:inline-flex!important;align-items:center!important;gap:14px!important;}@media (max-width:1200px){#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important;}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important;}}</style>';
+    echo '<style id="dpt-account-header-match-home">.woocommerce-store-notice,.demo_store,p.woocommerce-store-notice{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;height:0!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden!important;}.woocommerce-store-notice a,.demo_store a{display:none!important;}#wf_header .dpt-site-header__shell{display:block!important;background:#fff!important;border-radius:28px!important;padding:14px 20px!important;box-shadow:0 8px 28px rgba(14,25,44,.12)!important;}#wf_header .dpt-site-header__row--secondary{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto!important;align-items:center!important;gap:22px!important;}#wf_header .dpt-site-header__catalog{display:block!important;}#wf_header .dpt-site-header__catalog .product-categories-btn{display:inline-flex!important;align-items:center!important;gap:10px!important;height:56px!important;padding:0 28px!important;border-radius:18px!important;background:#f6921e!important;color:#fff!important;font-weight:700!important;text-transform:uppercase!important;}#wf_header .dpt-site-header__catalog .dpt-product-categories__toggle{display:inline-flex!important;}#wf_header .dpt-site-header__nav{display:block!important;}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{display:flex!important;align-items:center!important;gap:28px!important;flex-wrap:nowrap!important;}#wf_header .dpt-site-header__actions{display:block!important;}#wf_header .dpt-site-header__actions .wf_navbar-list-right{display:inline-flex!important;align-items:center!important;gap:14px!important;}@media (max-width:1200px){#wf_header .dpt-site-header__row--secondary{grid-template-columns:1fr!important;gap:12px!important;}#wf_header .dpt-site-header__nav .wf_navbar-mainmenu{flex-wrap:wrap!important;gap:14px!important;}}</style>';
 }, 100001);
+
+/* DPT_REMOVE_WC_STORE_NOTICE_20260611 */
+add_filter('pre_option_woocommerce_demo_store', function () {
+    return 'no';
+});
+
+add_filter('option_woocommerce_demo_store', function () {
+    return 'no';
+});
+
+add_action('wp', function () {
+    remove_action('wp_footer', 'woocommerce_demo_store', 10);
+}, 1);
 
 
 /* DPT_INJECT_ACCOUNT_CATALOG_BUTTON_20260601 */
