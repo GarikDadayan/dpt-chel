@@ -4312,3 +4312,838 @@ add_action('wp_footer', function () {
     $html = '<div id="content" class="site-content">' . dpt_render_order_terms_page() . '</div><!-- #content -->';
     echo '<script id="dpt-blog-terms-replace">(function(){function renderTerms(){var content=document.querySelector("#content.site-content");if(content){content.outerHTML=' . wp_json_encode($html) . ';}document.querySelectorAll("#wf-sidebar,.wf_widget-area,#search-1,#archives-1,.search-results.woocommerce,.search-results,.wf_pagetitle").forEach(function(el){if(el){el.remove();}});document.body.classList.add("dpt-terms-ready");}document.addEventListener("DOMContentLoaded",renderTerms);window.addEventListener("load",renderTerms);setTimeout(renderTerms,120);setTimeout(renderTerms,700);})();</script>';
 }, 100006);
+
+
+/* DPT_CATALOG_REDESIGN_20260613 */
+function dpt_is_catalog_page_request() {
+    return is_page(array(3848, 'catalog'));
+}
+
+function dpt_is_catalog_view_request() {
+    return dpt_is_catalog_page_request() || (function_exists('is_product_category') && is_product_category());
+}
+
+function dpt_catalog_current_term() {
+    if (function_exists('is_product_category') && is_product_category()) {
+        $term = get_queried_object();
+        if ($term instanceof WP_Term) {
+            return $term;
+        }
+    }
+    return null;
+}
+
+function dpt_catalog_base_url($term = null) {
+    if ($term instanceof WP_Term) {
+        return get_term_link($term);
+    }
+    return home_url('/catalog/');
+}
+
+function dpt_catalog_current_url() {
+    $scheme = is_ssl() ? 'https://' : 'http://';
+    return $scheme . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'dpt-chel.ru') . (isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '/catalog/');
+}
+
+function dpt_catalog_term_image($term) {
+    $thumb_id = get_term_meta($term->term_id, 'thumbnail_id', true);
+    if ($thumb_id) {
+        $img = wp_get_attachment_image_url($thumb_id, 'medium');
+        if ($img) {
+            return $img;
+        }
+    }
+    return wc_placeholder_img_src('medium');
+}
+
+function dpt_catalog_term_active($term, $current_term, $selected_terms = array()) {
+    if (!empty($selected_terms) && in_array((int) $term->term_id, $selected_terms, true)) {
+        return true;
+    }
+    if (!$current_term instanceof WP_Term) {
+        return false;
+    }
+    if ((int) $current_term->term_id === (int) $term->term_id) {
+        return true;
+    }
+    $ancestors = get_ancestors($current_term->term_id, 'product_cat');
+    return in_array((int) $term->term_id, array_map('intval', $ancestors), true);
+}
+
+function dpt_catalog_category_terms($current_term = null) {
+    if ($current_term instanceof WP_Term) {
+        $children = get_terms(array(
+            'taxonomy'   => 'product_cat',
+            'parent'     => $current_term->term_id,
+            'hide_empty' => false,
+            'orderby'    => 'menu_order',
+            'order'      => 'ASC',
+        ));
+        if (!is_wp_error($children) && !empty($children)) {
+            return $children;
+        }
+    }
+
+    $terms = get_terms(array(
+        'taxonomy'   => 'product_cat',
+        'parent'     => 0,
+        'hide_empty' => false,
+        'orderby'    => 'menu_order',
+        'order'      => 'ASC',
+    ));
+
+    return is_wp_error($terms) ? array() : $terms;
+}
+
+function dpt_catalog_sidebar_categories($current_term = null) {
+    if ($current_term instanceof WP_Term) {
+        $parent_id = $current_term->parent ? $current_term->parent : $current_term->term_id;
+        $terms = get_terms(array(
+            'taxonomy'   => 'product_cat',
+            'parent'     => $parent_id,
+            'hide_empty' => false,
+            'orderby'    => 'menu_order',
+            'order'      => 'ASC',
+        ));
+        if (!is_wp_error($terms) && !empty($terms)) {
+            return $terms;
+        }
+    }
+
+    return dpt_catalog_category_terms(null);
+}
+
+function dpt_catalog_get_attribute_taxonomies() {
+    static $taxonomies = null;
+    if ($taxonomies !== null) {
+        return $taxonomies;
+    }
+
+    $taxonomies = array();
+    foreach (get_object_taxonomies('product', 'objects') as $slug => $taxonomy) {
+        if (in_array($slug, array('product_cat', 'product_tag', 'product_visibility', 'product_shipping_class'), true)) {
+            continue;
+        }
+        $taxonomies[$slug] = $taxonomy;
+    }
+
+    return $taxonomies;
+}
+
+function dpt_catalog_find_taxonomy($keywords = array(), $preferred = array()) {
+    $taxonomies = dpt_catalog_get_attribute_taxonomies();
+
+    foreach ($preferred as $slug) {
+        if (isset($taxonomies[$slug])) {
+            return $slug;
+        }
+    }
+
+    foreach ($taxonomies as $slug => $taxonomy) {
+        $haystack = mb_strtolower($slug . ' ' . $taxonomy->label . ' ' . $taxonomy->name);
+        foreach ($keywords as $keyword) {
+            if (mb_strpos($haystack, mb_strtolower($keyword)) !== false) {
+                return $slug;
+            }
+        }
+    }
+
+    return null;
+}
+
+function dpt_catalog_tax_filter_map() {
+    return array(
+        'brand'      => array('label' => 'Производитель', 'taxonomy' => dpt_catalog_find_taxonomy(array('бренд', 'brand', 'производ'), array('product_brand'))),
+        'tool_type'  => array('label' => 'Тип инструмента', 'taxonomy' => dpt_catalog_find_taxonomy(array('тип', 'инструмент', 'tool type', 'вид'))),
+        'material'   => array('label' => 'Материал обработки', 'taxonomy' => dpt_catalog_find_taxonomy(array('материал', 'обработки', 'material'))),
+        'coating'    => array('label' => 'Покрытие', 'taxonomy' => dpt_catalog_find_taxonomy(array('покрытие', 'coating'))),
+        'series'     => array('label' => 'Серия', 'taxonomy' => dpt_catalog_find_taxonomy(array('серия', 'series'))),
+        'shank'      => array('label' => 'Хвостовик', 'taxonomy' => dpt_catalog_find_taxonomy(array('хвостовик', 'shank'))),
+        'diameter'   => array('label' => 'Диаметр', 'taxonomy' => dpt_catalog_find_taxonomy(array('диаметр', 'diameter', 'diametr'))),
+    );
+}
+
+function dpt_catalog_terms_for_taxonomy($taxonomy, $limit = 100) {
+    if (!$taxonomy || !taxonomy_exists($taxonomy)) {
+        return array();
+    }
+
+    $terms = get_terms(array(
+        'taxonomy'   => $taxonomy,
+        'hide_empty' => false,
+        'number'     => $limit,
+        'orderby'    => 'name',
+        'order'      => 'ASC',
+    ));
+
+    return is_wp_error($terms) ? array() : $terms;
+}
+
+function dpt_catalog_numeric_term_options($taxonomy) {
+    $terms = dpt_catalog_terms_for_taxonomy($taxonomy, 300);
+    $options = array();
+
+    foreach ($terms as $term) {
+        if (preg_match('/(\d+(?:[.,]\d+)?)/u', $term->name, $m)) {
+            $value = (float) str_replace(',', '.', $m[1]);
+            $options[$term->term_id] = array(
+                'term'  => $term,
+                'value' => $value,
+            );
+        }
+    }
+
+    uasort($options, function ($a, $b) {
+        return $a['value'] <=> $b['value'];
+    });
+
+    return $options;
+}
+
+function dpt_catalog_request_value($key, $default = '') {
+    if (!isset($_GET[$key])) {
+        return $default;
+    }
+    return sanitize_text_field(wp_unslash($_GET[$key]));
+}
+
+function dpt_catalog_request_array($key) {
+    if (empty($_GET[$key])) {
+        return array();
+    }
+    $raw = wp_unslash($_GET[$key]);
+    $raw = is_array($raw) ? $raw : array($raw);
+    return array_values(array_filter(array_map('absint', $raw)));
+}
+
+function dpt_catalog_build_query($current_term = null) {
+    $per_page = (int) dpt_catalog_request_value('per_page', 24);
+    if (!in_array($per_page, array(24, 48, 96), true)) {
+        $per_page = 24;
+    }
+
+    $paged = max(1, (int) get_query_var('paged', 1));
+    $sort = dpt_catalog_request_value('sort', 'popular');
+    $view = dpt_catalog_request_value('view', 'grid');
+    $selected_categories = dpt_catalog_request_array('cats');
+    $brand = absint(dpt_catalog_request_value('brand'));
+    $tool_type = absint(dpt_catalog_request_value('tool_type'));
+    $material = absint(dpt_catalog_request_value('material'));
+    $coating = absint(dpt_catalog_request_value('coating'));
+    $series = absint(dpt_catalog_request_value('series'));
+    $shank = absint(dpt_catalog_request_value('shank'));
+    $diameter_from = dpt_catalog_request_value('diameter_from');
+    $diameter_to = dpt_catalog_request_value('diameter_to');
+    $min_price = dpt_catalog_request_value('min_price');
+    $max_price = dpt_catalog_request_value('max_price');
+    $stock = dpt_catalog_request_value('stock');
+
+    $map = dpt_catalog_tax_filter_map();
+
+    $args = array(
+        'post_type'      => 'product',
+        'post_status'    => 'publish',
+        'posts_per_page' => $per_page,
+        'paged'          => $paged,
+        'orderby'        => 'date',
+        'order'          => 'DESC',
+    );
+
+    $tax_query = array('relation' => 'AND');
+
+    if ($current_term instanceof WP_Term) {
+        $tax_query[] = array(
+            'taxonomy'         => 'product_cat',
+            'field'            => 'term_id',
+            'terms'            => array((int) $current_term->term_id),
+            'include_children' => true,
+        );
+    } elseif (!empty($selected_categories)) {
+        $tax_query[] = array(
+            'taxonomy'         => 'product_cat',
+            'field'            => 'term_id',
+            'terms'            => $selected_categories,
+            'include_children' => true,
+        );
+    }
+
+    $tax_values = array(
+        'brand'     => $brand,
+        'tool_type' => $tool_type,
+        'material'  => $material,
+        'coating'   => $coating,
+        'series'    => $series,
+        'shank'     => $shank,
+    );
+
+    foreach ($tax_values as $key => $term_id) {
+        $taxonomy = !empty($map[$key]['taxonomy']) ? $map[$key]['taxonomy'] : null;
+        if ($taxonomy && $term_id) {
+            $tax_query[] = array(
+                'taxonomy' => $taxonomy,
+                'field'    => 'term_id',
+                'terms'    => array($term_id),
+            );
+        }
+    }
+
+    if (!empty($map['diameter']['taxonomy']) && ($diameter_from !== '' || $diameter_to !== '')) {
+        $numeric_terms = dpt_catalog_numeric_term_options($map['diameter']['taxonomy']);
+        $from = $diameter_from !== '' ? (float) str_replace(',', '.', $diameter_from) : null;
+        $to   = $diameter_to !== '' ? (float) str_replace(',', '.', $diameter_to) : null;
+        $term_ids = array();
+        foreach ($numeric_terms as $term_id => $item) {
+            $value = $item['value'];
+            if (($from === null || $value >= $from) && ($to === null || $value <= $to)) {
+                $term_ids[] = (int) $term_id;
+            }
+        }
+        if (!empty($term_ids)) {
+            $tax_query[] = array(
+                'taxonomy' => $map['diameter']['taxonomy'],
+                'field'    => 'term_id',
+                'terms'    => $term_ids,
+            );
+        }
+    }
+
+    if (count($tax_query) > 1) {
+        $args['tax_query'] = $tax_query;
+    }
+
+    $meta_query = array();
+    if ($min_price !== '') {
+        $meta_query[] = array(
+            'key'     => '_price',
+            'value'   => (float) str_replace(',', '.', $min_price),
+            'type'    => 'DECIMAL',
+            'compare' => '>=',
+        );
+    }
+    if ($max_price !== '') {
+        $meta_query[] = array(
+            'key'     => '_price',
+            'value'   => (float) str_replace(',', '.', $max_price),
+            'type'    => 'DECIMAL',
+            'compare' => '<=',
+        );
+    }
+    if ($stock === 'instock') {
+        $meta_query[] = array(
+            'key'   => '_stock_status',
+            'value' => 'instock',
+        );
+    }
+    if (!empty($meta_query)) {
+        $args['meta_query'] = $meta_query;
+    }
+
+    switch ($sort) {
+        case 'price':
+            $args['meta_key'] = '_price';
+            $args['orderby'] = 'meta_value_num';
+            $args['order'] = 'ASC';
+            break;
+        case 'name':
+            $args['orderby'] = 'title';
+            $args['order'] = 'ASC';
+            break;
+        case 'new':
+            $args['orderby'] = 'date';
+            $args['order'] = 'DESC';
+            break;
+        case 'popular':
+        default:
+            $args['meta_key'] = 'total_sales';
+            $args['orderby'] = 'meta_value_num';
+            $args['order'] = 'DESC';
+            break;
+    }
+
+    return array(
+        'query'   => new WP_Query($args),
+        'per_page'=> $per_page,
+        'paged'   => $paged,
+        'sort'    => $sort,
+        'view'    => in_array($view, array('grid', 'list'), true) ? $view : 'grid',
+        'selected_categories' => $selected_categories,
+        'selected_values' => array(
+            'brand'         => $brand,
+            'tool_type'     => $tool_type,
+            'material'      => $material,
+            'coating'       => $coating,
+            'series'        => $series,
+            'shank'         => $shank,
+            'diameter_from' => $diameter_from,
+            'diameter_to'   => $diameter_to,
+            'min_price'     => $min_price,
+            'max_price'     => $max_price,
+            'stock'         => $stock,
+        ),
+        'map' => $map,
+    );
+}
+
+function dpt_catalog_url_with_args($base, $args = array(), $remove = array()) {
+    $query = $_GET;
+    foreach ($remove as $key) {
+        unset($query[$key]);
+    }
+    foreach ($args as $key => $value) {
+        if ($value === '' || $value === null || $value === array()) {
+            unset($query[$key]);
+        } else {
+            $query[$key] = $value;
+        }
+    }
+    return esc_url(add_query_arg($query, $base));
+}
+
+function dpt_catalog_hidden_fields($exclude = array()) {
+    foreach ($_GET as $key => $value) {
+        if (in_array($key, $exclude, true)) {
+            continue;
+        }
+        if (is_array($value)) {
+            foreach ($value as $item) {
+                echo '<input type="hidden" name="' . esc_attr($key) . '[]" value="' . esc_attr(sanitize_text_field(wp_unslash($item))) . '">';
+            }
+        } else {
+            echo '<input type="hidden" name="' . esc_attr($key) . '" value="' . esc_attr(sanitize_text_field(wp_unslash($value))) . '">';
+        }
+    }
+}
+
+function dpt_catalog_badge($product) {
+    if (!$product instanceof WC_Product) {
+        return '';
+    }
+    if ($product->is_on_sale()) {
+        return 'Акция';
+    }
+    if ($product->is_featured()) {
+        return 'Хит продаж';
+    }
+    $created = $product->get_date_created();
+    if ($created && (time() - $created->getTimestamp()) < DAY_IN_SECONDS * 45) {
+        return 'Новинка';
+    }
+    return '';
+}
+
+function dpt_catalog_product_card($product, $view = 'grid') {
+    if (!$product instanceof WC_Product) {
+        return;
+    }
+
+    $badge = dpt_catalog_badge($product);
+    $sku = $product->get_sku();
+    $stock_text = $product->is_in_stock() ? 'В наличии' : 'Под заказ';
+    $stock_class = $product->is_in_stock() ? 'is-instock' : 'is-onrequest';
+    $permalink = get_permalink($product->get_id());
+    $image = $product->get_image('woocommerce_thumbnail', array('loading' => 'lazy'));
+
+    echo '<article class="dpt-catalog-product-card dpt-catalog-product-card--' . esc_attr($view) . '">';
+    if ($badge) {
+        echo '<span class="dpt-catalog-product-card__badge">' . esc_html($badge) . '</span>';
+    }
+    echo '<a class="dpt-catalog-product-card__image" href="' . esc_url($permalink) . '">' . $image . '</a>';
+    echo '<div class="dpt-catalog-product-card__body">';
+    echo '<a class="dpt-catalog-product-card__title" href="' . esc_url($permalink) . '">' . esc_html($product->get_name()) . '</a>';
+    if ($sku) {
+        echo '<div class="dpt-catalog-product-card__sku">Артикул / SKU: ' . esc_html($sku) . '</div>';
+    }
+    echo '<div class="dpt-catalog-product-card__stock ' . esc_attr($stock_class) . '"><span></span>' . esc_html($stock_text) . '</div>';
+    echo '<div class="dpt-catalog-product-card__price">' . wp_kses_post($product->get_price_html()) . '</div>';
+
+    if ($product->is_type('simple') && $product->is_purchasable() && $product->is_in_stock()) {
+        echo '<form class="dpt-catalog-product-card__actions" action="' . esc_url(remove_query_arg(array('add-to-cart', 'quantity'))) . '" method="post">';
+        echo '<div class="dpt-catalog-qty">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="-1" aria-label="Уменьшить">-</button>';
+        echo '<input type="number" class="qty" name="quantity" min="1" value="1" step="1">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="1" aria-label="Увеличить">+</button>';
+        echo '</div>';
+        echo '<input type="hidden" name="add-to-cart" value="' . esc_attr($product->get_id()) . '">';
+        echo '<button type="submit" class="dpt-catalog-product-card__cart" aria-label="Добавить в корзину"><i class="far fa-cart-shopping"></i></button>';
+        echo '</form>';
+    } else {
+        echo '<div class="dpt-catalog-product-card__actions"><a class="dpt-catalog-product-card__more" href="' . esc_url($permalink) . '">Подробнее</a></div>';
+    }
+    echo '</div>';
+    echo '</article>';
+}
+
+function dpt_render_catalog_view() {
+    $current_term = dpt_catalog_current_term();
+    $base_url = dpt_catalog_base_url($current_term);
+    $query_data = dpt_catalog_build_query($current_term);
+    $query = $query_data['query'];
+    $view = $query_data['view'];
+    $sort = $query_data['sort'];
+    $per_page = $query_data['per_page'];
+    $paged = $query_data['paged'];
+    $selected_categories = $query_data['selected_categories'];
+    $selected = $query_data['selected_values'];
+    $map = $query_data['map'];
+
+    $cards = dpt_catalog_category_terms($current_term);
+    $sidebar_categories = dpt_catalog_sidebar_categories($current_term);
+    $breadcrumbs = array(
+        array('label' => 'Главная', 'url' => home_url('/')),
+        array('label' => 'Каталог', 'url' => home_url('/catalog/')),
+    );
+
+    if ($current_term instanceof WP_Term) {
+        $ancestors = array_reverse(get_ancestors($current_term->term_id, 'product_cat'));
+        foreach ($ancestors as $ancestor_id) {
+            $ancestor = get_term($ancestor_id, 'product_cat');
+            if ($ancestor && !is_wp_error($ancestor)) {
+                $breadcrumbs[] = array('label' => $ancestor->name, 'url' => get_term_link($ancestor));
+            }
+        }
+        $breadcrumbs[] = array('label' => $current_term->name, 'url' => get_term_link($current_term));
+    }
+
+    $title = $current_term instanceof WP_Term ? $current_term->name : 'Каталог';
+    $description = $current_term instanceof WP_Term
+        ? (term_description($current_term) ? wp_strip_all_tags(term_description($current_term)) : 'Подберите нужный раздел и используйте фильтры для быстрого поиска инструмента.')
+        : 'Выберите нужный раздел или воспользуйтесь фильтром для подбора инструмента.';
+
+    ob_start();
+    ?>
+    <div id="content" class="site-content dpt-catalog-site-content">
+        <section class="dpt-catalog-page">
+            <div class="dpt-catalog-shell">
+                <div class="dpt-catalog-breadcrumbs">
+                    <?php foreach ($breadcrumbs as $index => $crumb) : ?>
+                        <?php if ($index > 0) : ?><span>/</span><?php endif; ?>
+                        <a href="<?php echo esc_url($crumb['url']); ?>"><?php echo esc_html($crumb['label']); ?></a>
+                    <?php endforeach; ?>
+                </div>
+
+                <div class="dpt-catalog-heading">
+                    <div class="dpt-catalog-heading__copy">
+                        <h1><?php echo esc_html($title); ?></h1>
+                        <p><?php echo esc_html($description); ?></p>
+                    </div>
+                    <button type="button" class="dpt-catalog-mobile-filters-btn" data-dpt-open-filters>
+                        <i class="far fa-sliders"></i> Фильтры
+                    </button>
+                </div>
+
+                <?php if (function_exists('wc_print_notices')) : ?>
+                    <div class="dpt-catalog-notices"><?php wc_print_notices(); ?></div>
+                <?php endif; ?>
+
+                <div class="dpt-catalog-layout">
+                    <aside class="dpt-catalog-sidebar" data-dpt-filter-drawer>
+                        <div class="dpt-catalog-sidebar__head">
+                            <h2>Подбор инструмента</h2>
+                            <a href="<?php echo esc_url($base_url); ?>">Сбросить всё</a>
+                        </div>
+                        <form method="get" action="<?php echo esc_url($base_url); ?>" class="dpt-catalog-filters">
+                            <div class="dpt-catalog-filter">
+                                <h3>Категории</h3>
+                                <div class="dpt-catalog-filter__checks">
+                                    <?php foreach ($sidebar_categories as $term) : ?>
+                                        <label class="dpt-catalog-check">
+                                            <input type="checkbox" name="cats[]" value="<?php echo esc_attr($term->term_id); ?>" <?php checked(in_array((int) $term->term_id, $selected_categories, true)); ?>>
+                                            <span><?php echo esc_html($term->name); ?> <em>(<?php echo esc_html($term->count); ?>)</em></span>
+                                        </label>
+                                    <?php endforeach; ?>
+                                </div>
+                            </div>
+
+                            <?php foreach (array('brand', 'tool_type', 'material', 'coating', 'series', 'shank') as $filter_key) :
+                                $taxonomy = !empty($map[$filter_key]['taxonomy']) ? $map[$filter_key]['taxonomy'] : null;
+                                if (!$taxonomy) {
+                                    continue;
+                                }
+                                $terms = dpt_catalog_terms_for_taxonomy($taxonomy);
+                                if (empty($terms)) {
+                                    continue;
+                                }
+                                ?>
+                                <div class="dpt-catalog-filter">
+                                    <h3><?php echo esc_html($map[$filter_key]['label']); ?></h3>
+                                    <div class="dpt-catalog-filter__select-wrap">
+                                        <select name="<?php echo esc_attr($filter_key); ?>">
+                                            <option value="">Выберите <?php echo esc_html(mb_strtolower($map[$filter_key]['label'])); ?></option>
+                                            <?php foreach ($terms as $term) : ?>
+                                                <option value="<?php echo esc_attr($term->term_id); ?>" <?php selected((int) $selected[$filter_key], (int) $term->term_id); ?>><?php echo esc_html($term->name); ?></option>
+                                            <?php endforeach; ?>
+                                        </select>
+                                    </div>
+                                </div>
+                            <?php endforeach; ?>
+
+                            <?php if (!empty($map['diameter']['taxonomy'])) :
+                                $diameter_terms = dpt_catalog_numeric_term_options($map['diameter']['taxonomy']);
+                                if (!empty($diameter_terms)) : ?>
+                                    <div class="dpt-catalog-filter">
+                                        <h3>Диаметр</h3>
+                                        <div class="dpt-catalog-filter__range dpt-catalog-filter__range--selects">
+                                            <select name="diameter_from">
+                                                <option value="">От</option>
+                                                <?php foreach ($diameter_terms as $term_data) : ?>
+                                                    <option value="<?php echo esc_attr($term_data['value']); ?>" <?php selected((string) $selected['diameter_from'], (string) $term_data['value']); ?>><?php echo esc_html($term_data['term']->name); ?></option>
+                                                <?php endforeach; ?>
+                                            </select>
+                                            <select name="diameter_to">
+                                                <option value="">До</option>
+                                                <?php foreach ($diameter_terms as $term_data) : ?>
+                                                    <option value="<?php echo esc_attr($term_data['value']); ?>" <?php selected((string) $selected['diameter_to'], (string) $term_data['value']); ?>><?php echo esc_html($term_data['term']->name); ?></option>
+                                                <?php endforeach; ?>
+                                            </select>
+                                        </div>
+                                    </div>
+                                <?php endif; ?>
+                            <?php endif; ?>
+
+                            <div class="dpt-catalog-filter">
+                                <h3>Цена</h3>
+                                <div class="dpt-catalog-filter__range">
+                                    <input type="number" name="min_price" placeholder="От" value="<?php echo esc_attr($selected['min_price']); ?>">
+                                    <input type="number" name="max_price" placeholder="До" value="<?php echo esc_attr($selected['max_price']); ?>">
+                                </div>
+                            </div>
+
+                            <div class="dpt-catalog-filter">
+                                <h3>Наличие</h3>
+                                <label class="dpt-catalog-check">
+                                    <input type="checkbox" name="stock" value="instock" <?php checked($selected['stock'], 'instock'); ?>>
+                                    <span>Только в наличии</span>
+                                </label>
+                            </div>
+
+                            <div class="dpt-catalog-filter__actions">
+                                <button type="submit" class="dpt-catalog-btn dpt-catalog-btn--primary">Показать товары</button>
+                                <a class="dpt-catalog-btn dpt-catalog-btn--ghost" href="<?php echo esc_url($base_url); ?>">Сбросить</a>
+                            </div>
+                        </form>
+                    </aside>
+
+                    <div class="dpt-catalog-main">
+                        <?php if (!empty($cards)) : ?>
+                            <div class="dpt-catalog-cards">
+                                <?php foreach ($cards as $term) : ?>
+                                    <a class="dpt-catalog-category-card<?php echo dpt_catalog_term_active($term, $current_term, $selected_categories) ? ' is-active' : ''; ?>" href="<?php echo esc_url(get_term_link($term)); ?>">
+                                        <div class="dpt-catalog-category-card__image">
+                                            <img src="<?php echo esc_url(dpt_catalog_term_image($term)); ?>" alt="<?php echo esc_attr($term->name); ?>">
+                                        </div>
+                                        <div class="dpt-catalog-category-card__body">
+                                            <h3><?php echo esc_html($term->name); ?></h3>
+                                            <p><?php echo esc_html($term->count); ?> товаров</p>
+                                        </div>
+                                    </a>
+                                <?php endforeach; ?>
+                            </div>
+                        <?php endif; ?>
+
+                        <div class="dpt-catalog-toolbar">
+                            <div class="dpt-catalog-toolbar__left">
+                                <div class="dpt-catalog-view-toggle" data-dpt-view-toggle>
+                                    <button type="button" class="<?php echo 'grid' === $view ? 'is-active' : ''; ?>" data-view="grid" aria-label="Сетка"><i class="far fa-grid-2"></i></button>
+                                    <button type="button" class="<?php echo 'list' === $view ? 'is-active' : ''; ?>" data-view="list" aria-label="Список"><i class="far fa-list"></i></button>
+                                </div>
+                                <div class="dpt-catalog-toolbar__count">Найдено товаров: <?php echo esc_html((int) $query->found_posts); ?></div>
+                            </div>
+                            <form method="get" action="<?php echo esc_url($base_url); ?>" class="dpt-catalog-toolbar__controls">
+                                <?php dpt_catalog_hidden_fields(array('sort', 'per_page', 'view', 'paged')); ?>
+                                <input type="hidden" name="view" value="<?php echo esc_attr($view); ?>" data-dpt-view-input>
+                                <label>
+                                    <span>Сортировка</span>
+                                    <select name="sort" onchange="this.form.submit()">
+                                        <option value="popular" <?php selected($sort, 'popular'); ?>>Популярные</option>
+                                        <option value="price" <?php selected($sort, 'price'); ?>>По цене</option>
+                                        <option value="new" <?php selected($sort, 'new'); ?>>Новинки</option>
+                                        <option value="name" <?php selected($sort, 'name'); ?>>По названию</option>
+                                    </select>
+                                </label>
+                                <label>
+                                    <span>На странице</span>
+                                    <select name="per_page" onchange="this.form.submit()">
+                                        <?php foreach (array(24, 48, 96) as $pp) : ?>
+                                            <option value="<?php echo esc_attr($pp); ?>" <?php selected($per_page, $pp); ?>><?php echo esc_html($pp); ?></option>
+                                        <?php endforeach; ?>
+                                    </select>
+                                </label>
+                            </form>
+                        </div>
+
+                        <div class="dpt-catalog-products dpt-catalog-products--<?php echo esc_attr($view); ?>" data-dpt-product-grid>
+                            <?php if ($query->have_posts()) : ?>
+                                <?php while ($query->have_posts()) : $query->the_post(); ?>
+                                    <?php dpt_catalog_product_card(wc_get_product(get_the_ID()), $view); ?>
+                                <?php endwhile; wp_reset_postdata(); ?>
+                            <?php else : ?>
+                                <div class="dpt-catalog-empty">
+                                    <strong>Товары не найдены</strong>
+                                    <p>Попробуйте изменить фильтры или вернуться в общий каталог.</p>
+                                    <a href="<?php echo esc_url($base_url); ?>" class="dpt-catalog-btn dpt-catalog-btn--primary">Сбросить фильтры</a>
+                                </div>
+                            <?php endif; ?>
+                        </div>
+
+                        <?php if ($query->max_num_pages > 1) : ?>
+                            <div class="dpt-catalog-pagination">
+                                <?php for ($i = 1; $i <= (int) $query->max_num_pages; $i++) : ?>
+                                    <a class="<?php echo $i === (int) $paged ? 'is-active' : ''; ?>" href="<?php echo dpt_catalog_url_with_args($base_url, array('paged' => $i)); ?>"><?php echo esc_html($i); ?></a>
+                                <?php endfor; ?>
+                            </div>
+                        <?php endif; ?>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <?php
+    return ob_get_clean();
+}
+
+add_action('template_redirect', function () {
+    if (!dpt_is_catalog_view_request()) {
+        return;
+    }
+    if (is_admin() || wp_doing_ajax() || wp_doing_cron() || is_feed() || is_embed()) {
+        return;
+    }
+
+    get_header();
+    echo dpt_render_catalog_view();
+    get_footer();
+    exit;
+}, 40);
+
+add_action('wp_head', function () {
+    if (!dpt_is_catalog_view_request()) {
+        return;
+    }
+    echo '<style id="dpt-catalog-redesign-css">
+    body.dpt-term-archive-page .wf_pagetitle,body.page-id-3848 .wf_pagetitle{display:none!important}
+    body.dpt-term-archive-page #wf-sidebar,body.page-id-3848 #wf-sidebar,body.dpt-term-archive-page .wf_widget-area,body.page-id-3848 .wf_widget-area{display:none!important}
+    body.dpt-term-archive-page .wf_posts,body.page-id-3848 .wf_posts{padding-top:0!important;background:#f5f7fb!important}
+    body.dpt-term-archive-page #wf-main,body.page-id-3848 #wf-main,body.dpt-term-archive-page #wf-main.wf-col-lg-8,body.page-id-3848 #wf-main.wf-col-lg-8{width:100%!important;max-width:100%!important;flex:0 0 100%!important;padding:0!important;margin:0!important}
+    body.dpt-term-archive-page .dpt-catalog-site-content,body.page-id-3848 .dpt-catalog-site-content{background:#f5f7fb}
+    .dpt-catalog-page{padding:28px 0 40px;background:#f5f7fb;color:#13233a}
+    .dpt-catalog-shell{width:min(1400px,calc(100% - 32px));margin:0 auto;display:grid;gap:22px}
+    .dpt-catalog-breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#7b8ca4;font-size:14px;font-weight:600}
+    .dpt-catalog-breadcrumbs a{color:#7b8ca4;text-decoration:none}
+    .dpt-catalog-heading{display:flex;justify-content:space-between;gap:18px;align-items:end}
+    .dpt-catalog-heading h1{margin:0 0 10px;color:#13233a;font-size:52px;line-height:1.02;font-weight:900}
+    .dpt-catalog-heading p{margin:0;color:#5d6f88;font-size:17px;line-height:1.6;max-width:860px}
+    .dpt-catalog-mobile-filters-btn{display:none;align-items:center;gap:10px;height:46px;padding:0 18px;border-radius:14px;border:1px solid rgba(19,35,58,.1);background:#fff;color:#13233a;font-size:14px;font-weight:800}
+    .dpt-catalog-notices .woocommerce-message,.dpt-catalog-notices .woocommerce-error,.dpt-catalog-notices .woocommerce-info{margin:0!important;border-radius:16px!important;border:1px solid rgba(19,35,58,.08)!important;background:#fff!important;box-shadow:0 10px 24px rgba(19,35,58,.05)!important}
+    .dpt-catalog-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
+    .dpt-catalog-sidebar{position:sticky;top:22px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;padding:20px;box-shadow:0 18px 40px rgba(19,35,58,.06);display:grid;gap:18px}
+    .dpt-catalog-sidebar__head{display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .dpt-catalog-sidebar__head h2{margin:0;color:#13233a;font-size:22px;line-height:1.2;font-weight:900}
+    .dpt-catalog-sidebar__head a{color:#7b8ca4;text-decoration:none;font-size:13px;font-weight:700}
+    .dpt-catalog-filters{display:grid;gap:16px}
+    .dpt-catalog-filter{display:grid;gap:10px}
+    .dpt-catalog-filter h3{margin:0;color:#13233a;font-size:15px;line-height:1.2;font-weight:900}
+    .dpt-catalog-filter__checks{display:grid;gap:10px}
+    .dpt-catalog-check{display:flex;align-items:flex-start;gap:10px;color:#41556f;font-size:14px;line-height:1.45}
+    .dpt-catalog-check input{width:16px;height:16px;margin-top:2px}
+    .dpt-catalog-check em{font-style:normal;color:#7b8ca4}
+    .dpt-catalog-filter__select-wrap select,.dpt-catalog-filter__range input,.dpt-catalog-filter__range select,.dpt-catalog-toolbar__controls select{width:100%;height:46px;border:1px solid rgba(19,35,58,.12);border-radius:14px;background:#fff;padding:0 14px;color:#13233a;font-size:14px}
+    .dpt-catalog-filter__range{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .dpt-catalog-filter__range--selects select{min-width:0}
+    .dpt-catalog-filter__actions{display:grid;gap:10px}
+    .dpt-catalog-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:14px;text-decoration:none;font-size:14px;font-weight:900;border:1px solid transparent}
+    .dpt-catalog-btn--primary{background:linear-gradient(180deg,#ff981e 0%,#ff7600 100%);color:#fff;box-shadow:0 14px 28px rgba(255,138,0,.22)}
+    .dpt-catalog-btn--ghost{background:#fff;color:#13233a;border-color:rgba(19,35,58,.12)}
+    .dpt-catalog-main{display:grid;gap:20px}
+    .dpt-catalog-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+    .dpt-catalog-category-card{display:grid;gap:14px;padding:18px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 40px rgba(19,35,58,.05);text-decoration:none;transition:.2s ease}
+    .dpt-catalog-category-card:hover{transform:translateY(-2px);box-shadow:0 22px 48px rgba(19,35,58,.08)}
+    .dpt-catalog-category-card.is-active{border-color:#ff8a00;box-shadow:0 0 0 2px rgba(255,138,0,.12),0 18px 40px rgba(19,35,58,.05)}
+    .dpt-catalog-category-card__image{height:116px;display:flex;align-items:center;justify-content:center}
+    .dpt-catalog-category-card__image img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+    .dpt-catalog-category-card__body h3{margin:0 0 6px;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
+    .dpt-catalog-category-card__body p{margin:0;color:#7a8ca4;font-size:14px;line-height:1.4}
+    .dpt-catalog-toolbar{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:16px 18px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:20px;box-shadow:0 12px 28px rgba(19,35,58,.05)}
+    .dpt-catalog-toolbar__left{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    .dpt-catalog-view-toggle{display:flex;align-items:center;gap:8px}
+    .dpt-catalog-view-toggle button{width:40px;height:40px;border-radius:12px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#60728b}
+    .dpt-catalog-view-toggle button.is-active{background:#13233a;color:#fff;border-color:#13233a}
+    .dpt-catalog-toolbar__count{color:#546780;font-size:14px;font-weight:700}
+    .dpt-catalog-toolbar__controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .dpt-catalog-toolbar__controls label{display:grid;gap:6px;color:#5f718a;font-size:12px;font-weight:700}
+    .dpt-catalog-products{display:grid;gap:18px}
+    .dpt-catalog-products--grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .dpt-catalog-products--list{grid-template-columns:1fr}
+    .dpt-catalog-product-card{position:relative;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;box-shadow:0 18px 40px rgba(19,35,58,.05);overflow:hidden;display:grid}
+    .dpt-catalog-product-card__badge{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;height:26px;padding:0 10px;border-radius:999px;background:#11c36a;color:#fff;font-size:12px;font-weight:900;align-items:center}
+    .dpt-catalog-product-card__image{height:220px;padding:18px;display:flex;align-items:center;justify-content:center;text-decoration:none;background:linear-gradient(180deg,#fff 0%,#fbfcff 100%)}
+    .dpt-catalog-product-card__image img{max-width:100%;max-height:100%;object-fit:contain}
+    .dpt-catalog-product-card__body{display:grid;gap:10px;padding:18px}
+    .dpt-catalog-product-card__title{min-height:48px;color:#13233a;text-decoration:none;font-size:18px;line-height:1.35;font-weight:900}
+    .dpt-catalog-product-card__sku{color:#7b8ca4;font-size:13px;line-height:1.4}
+    .dpt-catalog-product-card__stock{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
+    .dpt-catalog-product-card__stock span{width:8px;height:8px;border-radius:50%;background:#11c36a}
+    .dpt-catalog-product-card__stock.is-onrequest span{background:#ff8a00}
+    .dpt-catalog-product-card__stock.is-onrequest{color:#b06500}
+    .dpt-catalog-product-card__stock.is-instock{color:#0b8d4f}
+    .dpt-catalog-product-card__price{color:#13233a;font-size:26px;line-height:1.1;font-weight:900}
+    .dpt-catalog-product-card__price del{color:#9bacbf;font-size:15px;margin-right:8px}
+    .dpt-catalog-product-card__price ins{text-decoration:none;color:#ff2c2c}
+    .dpt-catalog-product-card__actions{display:grid;grid-template-columns:minmax(0,1fr) 50px;gap:10px;align-items:center}
+    .dpt-catalog-qty{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;height:44px;border:1px solid rgba(19,35,58,.12);border-radius:14px;overflow:hidden}
+    .dpt-catalog-qty input{width:100%;border:0;background:transparent;text-align:center;color:#13233a;font-size:16px;font-weight:800}
+    .dpt-catalog-qty__btn{height:100%;border:0;background:#fff;color:#13233a;font-size:18px;font-weight:800}
+    .dpt-catalog-product-card__cart{display:flex;align-items:center;justify-content:center;height:44px;border:0;border-radius:14px;background:#ff8a00;color:#fff;font-size:18px;box-shadow:0 10px 20px rgba(255,138,0,.2)}
+    .dpt-catalog-product-card__more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800}
+    .dpt-catalog-product-card--list{grid-template-columns:220px minmax(0,1fr)}
+    .dpt-catalog-product-card--list .dpt-catalog-product-card__image{height:100%}
+    .dpt-catalog-empty{padding:30px;background:#fff;border:1px dashed rgba(19,35,58,.18);border-radius:22px;text-align:center}
+    .dpt-catalog-empty strong{display:block;margin-bottom:8px;color:#13233a;font-size:24px}
+    .dpt-catalog-empty p{margin:0 0 16px;color:#5d6f88;font-size:15px}
+    .dpt-catalog-pagination{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .dpt-catalog-pagination a{min-width:42px;height:42px;padding:0 12px;border-radius:12px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+    .dpt-catalog-pagination a.is-active{background:#ff8a00;color:#fff;border-color:#ff8a00}
+    @media (max-width:1280px){
+      .dpt-catalog-layout{grid-template-columns:260px minmax(0,1fr)}
+      .dpt-catalog-products--grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    }
+    @media (max-width:1024px){
+      .dpt-catalog-mobile-filters-btn{display:inline-flex}
+      .dpt-catalog-layout{grid-template-columns:1fr}
+      .dpt-catalog-sidebar{position:fixed;top:0;left:0;bottom:0;width:min(92vw,360px);z-index:9999;border-radius:0 22px 22px 0;transform:translateX(-105%);transition:transform .24s ease;overflow:auto}
+      body.dpt-catalog-filters-open .dpt-catalog-sidebar{transform:translateX(0)}
+      body.dpt-catalog-filters-open{overflow:hidden}
+      .dpt-catalog-products--grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    }
+    @media (max-width:767px){
+      .dpt-catalog-page{padding:16px 0 28px}
+      .dpt-catalog-shell{width:calc(100% - 16px);gap:16px}
+      .dpt-catalog-heading{flex-direction:column;align-items:flex-start}
+      .dpt-catalog-heading h1{font-size:36px}
+      .dpt-catalog-heading p{font-size:15px}
+      .dpt-catalog-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+      .dpt-catalog-category-card{padding:14px;border-radius:18px}
+      .dpt-catalog-category-card__image{height:84px}
+      .dpt-catalog-toolbar{padding:14px;border-radius:18px;flex-direction:column;align-items:flex-start}
+      .dpt-catalog-toolbar__controls{width:100%}
+      .dpt-catalog-toolbar__controls label{width:100%}
+      .dpt-catalog-toolbar__controls select{width:100%}
+      .dpt-catalog-products--grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+      .dpt-catalog-product-card__image{height:156px;padding:14px}
+      .dpt-catalog-product-card__body{padding:14px}
+      .dpt-catalog-product-card__title{font-size:15px;min-height:40px}
+      .dpt-catalog-product-card__price{font-size:22px}
+      .dpt-catalog-product-card--list{grid-template-columns:1fr}
+    }
+    @media (max-width:540px){
+      .dpt-catalog-products--grid{grid-template-columns:1fr 1fr}
+      .dpt-catalog-filter__range,.dpt-catalog-filter__range--selects{grid-template-columns:1fr 1fr}
+    }
+    </style>';
+}, 100700);
+
+add_action('wp_footer', function () {
+    if (!dpt_is_catalog_view_request()) {
+        return;
+    }
+    echo '<script id="dpt-catalog-redesign-js">(function(){function bindQty(root){(root||document).querySelectorAll(".dpt-catalog-qty").forEach(function(box){if(box.dataset.bound==="1")return;box.dataset.bound="1";var input=box.querySelector("input");box.querySelectorAll(".dpt-catalog-qty__btn").forEach(function(btn){btn.addEventListener("click",function(){var step=parseInt(btn.getAttribute("data-step"),10)||0;var value=parseInt(input.value||1,10)||1;value=Math.max(1,value+step);input.value=value;input.dispatchEvent(new Event("change",{bubbles:true}));});});});}function bindView(){document.querySelectorAll("[data-dpt-view-toggle]").forEach(function(toggle){toggle.querySelectorAll("button").forEach(function(btn){btn.addEventListener("click",function(){var view=btn.getAttribute("data-view");var grid=document.querySelector("[data-dpt-product-grid]");if(grid){grid.classList.remove("dpt-catalog-products--grid","dpt-catalog-products--list");grid.classList.add("dpt-catalog-products--"+view);grid.querySelectorAll(".dpt-catalog-product-card").forEach(function(card){card.classList.remove("dpt-catalog-product-card--grid","dpt-catalog-product-card--list");card.classList.add("dpt-catalog-product-card--"+view);});}toggle.querySelectorAll("button").forEach(function(b){b.classList.toggle("is-active",b===btn);});document.querySelectorAll("[data-dpt-view-input]").forEach(function(inp){inp.value=view;});});});});}function bindFilters(){var open=document.querySelector("[data-dpt-open-filters]");var drawer=document.querySelector("[data-dpt-filter-drawer]");if(open&&drawer){open.addEventListener("click",function(){document.body.classList.toggle("dpt-catalog-filters-open");});document.addEventListener("click",function(e){if(window.innerWidth>1024)return;if(!document.body.classList.contains("dpt-catalog-filters-open"))return;if(drawer.contains(e.target)||open.contains(e.target))return;document.body.classList.remove("dpt-catalog-filters-open");});}}document.addEventListener("DOMContentLoaded",function(){bindQty(document);bindView();bindFilters();});})();</script>';
+}, 100701);
