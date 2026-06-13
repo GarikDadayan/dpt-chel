@@ -4415,6 +4415,7 @@ function dpt_catalog_sidebar_categories($current_term = null) {
 
 function dpt_catalog_subcategory_terms($current_term = null, $selected_categories = array()) {
     $parent_ids = array();
+    $items = array();
 
     if ($current_term instanceof WP_Term) {
         $parent_ids[] = (int) $current_term->term_id;
@@ -4426,7 +4427,6 @@ function dpt_catalog_subcategory_terms($current_term = null, $selected_categorie
         return array();
     }
 
-    $terms = array();
     foreach ($parent_ids as $parent_id) {
         $children = get_terms(array(
             'taxonomy'   => 'product_cat',
@@ -4441,11 +4441,14 @@ function dpt_catalog_subcategory_terms($current_term = null, $selected_categorie
         }
 
         foreach ($children as $child) {
-            $terms[$child->term_id] = $child;
+            $items[$child->term_id] = array(
+                'term'      => $child,
+                'parent_id' => (int) $parent_id,
+            );
         }
     }
 
-    return array_values($terms);
+    return array_values($items);
 }
 
 function dpt_catalog_get_attribute_taxonomies() {
@@ -4905,10 +4908,10 @@ function dpt_render_catalog_view() {
                             <?php if (!empty($subcategory_terms)) : ?>
                                 <div class="dpt-catalog-filter">
                                     <h3>Подкатегории</h3>
-                                    <div class="dpt-catalog-filter__checks dpt-catalog-filter__checks--subcats">
-                                        <?php foreach ($subcategory_terms as $term) : ?>
+                                    <div class="dpt-catalog-filter__checks dpt-catalog-filter__checks--subcats" data-dpt-subcategory-list>
+                                        <?php foreach ($subcategory_terms as $item) : $term = $item['term']; ?>
                                             <label class="dpt-catalog-check">
-                                                <input type="checkbox" name="subcats[]" value="<?php echo esc_attr($term->term_id); ?>" <?php checked(in_array((int) $term->term_id, $selected_subcategories, true)); ?>>
+                                                <input type="checkbox" name="subcats[]" value="<?php echo esc_attr($term->term_id); ?>" data-parent-cat="<?php echo esc_attr((int) $item['parent_id']); ?>" <?php checked(in_array((int) $term->term_id, $selected_subcategories, true)); ?>>
                                                 <span><?php echo esc_html($term->name); ?> <em>(<?php echo esc_html($term->count); ?>)</em></span>
                                             </label>
                                         <?php endforeach; ?>
@@ -5106,6 +5109,7 @@ add_action('wp_head', function () {
     .dpt-catalog-filter h3{margin:0;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
     .dpt-catalog-filter__checks{display:grid;gap:12px}
     .dpt-catalog-filter__checks--subcats{max-height:280px;overflow:auto;padding-right:6px}
+    .dpt-catalog-check.is-hidden{display:none!important}
     .dpt-catalog-check{display:flex;align-items:flex-start;gap:12px;color:#41556f;font-size:16px;line-height:1.45}
     .dpt-catalog-check input{width:18px;height:18px;margin-top:2px}
     .dpt-catalog-check em{font-style:normal;color:#7b8ca4}
@@ -5208,5 +5212,5 @@ add_action('wp_footer', function () {
     if (!dpt_is_catalog_view_request()) {
         return;
     }
-    echo '<script id="dpt-catalog-redesign-js">(function(){function bindQty(root){(root||document).querySelectorAll(".dpt-catalog-qty").forEach(function(box){if(box.dataset.bound==="1")return;box.dataset.bound="1";var input=box.querySelector("input");box.querySelectorAll(".dpt-catalog-qty__btn").forEach(function(btn){btn.addEventListener("click",function(){var step=parseInt(btn.getAttribute("data-step"),10)||0;var value=parseInt(input.value||1,10)||1;value=Math.max(1,value+step);input.value=value;input.dispatchEvent(new Event("change",{bubbles:true}));});});});}function bindView(){document.querySelectorAll("[data-dpt-view-toggle]").forEach(function(toggle){toggle.querySelectorAll("button").forEach(function(btn){btn.addEventListener("click",function(){var view=btn.getAttribute("data-view");var grid=document.querySelector("[data-dpt-product-grid]");if(grid){grid.classList.remove("dpt-catalog-products--grid","dpt-catalog-products--list");grid.classList.add("dpt-catalog-products--"+view);grid.querySelectorAll(".dpt-catalog-product-card").forEach(function(card){card.classList.remove("dpt-catalog-product-card--grid","dpt-catalog-product-card--list");card.classList.add("dpt-catalog-product-card--"+view);});}toggle.querySelectorAll("button").forEach(function(b){b.classList.toggle("is-active",b===btn);});document.querySelectorAll("[data-dpt-view-input]").forEach(function(inp){inp.value=view;});});});});}function bindFilters(){var open=document.querySelector("[data-dpt-open-filters]");var drawer=document.querySelector("[data-dpt-filter-drawer]");if(open&&drawer){open.addEventListener("click",function(){document.body.classList.toggle("dpt-catalog-filters-open");});document.addEventListener("click",function(e){if(window.innerWidth>1024)return;if(!document.body.classList.contains("dpt-catalog-filters-open"))return;if(drawer.contains(e.target)||open.contains(e.target))return;document.body.classList.remove("dpt-catalog-filters-open");});}}document.addEventListener("DOMContentLoaded",function(){bindQty(document);bindView();bindFilters();});})();</script>';
+    echo '<script id="dpt-catalog-redesign-js">(function(){function bindQty(root){(root||document).querySelectorAll(".dpt-catalog-qty").forEach(function(box){if(box.dataset.bound==="1")return;box.dataset.bound="1";var input=box.querySelector("input");box.querySelectorAll(".dpt-catalog-qty__btn").forEach(function(btn){btn.addEventListener("click",function(){var step=parseInt(btn.getAttribute("data-step"),10)||0;var value=parseInt(input.value||1,10)||1;value=Math.max(1,value+step);input.value=value;input.dispatchEvent(new Event("change",{bubbles:true}));});});});}function bindView(){document.querySelectorAll("[data-dpt-view-toggle]").forEach(function(toggle){toggle.querySelectorAll("button").forEach(function(btn){btn.addEventListener("click",function(){var view=btn.getAttribute("data-view");var grid=document.querySelector("[data-dpt-product-grid]");if(grid){grid.classList.remove("dpt-catalog-products--grid","dpt-catalog-products--list");grid.classList.add("dpt-catalog-products--"+view);grid.querySelectorAll(".dpt-catalog-product-card").forEach(function(card){card.classList.remove("dpt-catalog-product-card--grid","dpt-catalog-product-card--list");card.classList.add("dpt-catalog-product-card--"+view);});}toggle.querySelectorAll("button").forEach(function(b){b.classList.toggle("is-active",b===btn);});document.querySelectorAll("[data-dpt-view-input]").forEach(function(inp){inp.value=view;});});});});}function bindSubcats(){var catInputs=[].slice.call(document.querySelectorAll(\"input[name='cats[]']\"));var subInputs=[].slice.call(document.querySelectorAll(\"input[name='subcats[]'][data-parent-cat]\"));if(!catInputs.length||!subInputs.length){return;}function sync(){var active=catInputs.filter(function(i){return i.checked;}).map(function(i){return i.value;});subInputs.forEach(function(input){var row=input.closest('.dpt-catalog-check');if(!row){return;}var visible=!active.length||active.indexOf(input.getAttribute('data-parent-cat'))!==-1;row.classList.toggle('is-hidden',!visible);if(!visible){input.checked=false;}});}catInputs.forEach(function(input){input.addEventListener('change',sync);});sync();}function bindFilters(){var open=document.querySelector(\"[data-dpt-open-filters]\");var drawer=document.querySelector(\"[data-dpt-filter-drawer]\");if(open&&drawer){open.addEventListener(\"click\",function(){document.body.classList.toggle(\"dpt-catalog-filters-open\");});document.addEventListener(\"click\",function(e){if(window.innerWidth>1024)return;if(!document.body.classList.contains(\"dpt-catalog-filters-open\"))return;if(drawer.contains(e.target)||open.contains(e.target))return;document.body.classList.remove(\"dpt-catalog-filters-open\");});}}document.addEventListener(\"DOMContentLoaded\",function(){bindQty(document);bindView();bindSubcats();bindFilters();});})();</script>';
 }, 100701);
