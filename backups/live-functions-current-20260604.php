@@ -4413,6 +4413,41 @@ function dpt_catalog_sidebar_categories($current_term = null) {
     return dpt_catalog_category_terms(null);
 }
 
+function dpt_catalog_subcategory_terms($current_term = null, $selected_categories = array()) {
+    $parent_ids = array();
+
+    if ($current_term instanceof WP_Term) {
+        $parent_ids[] = (int) $current_term->term_id;
+    } elseif (!empty($selected_categories)) {
+        $parent_ids = array_map('intval', $selected_categories);
+    }
+
+    if (empty($parent_ids)) {
+        return array();
+    }
+
+    $terms = array();
+    foreach ($parent_ids as $parent_id) {
+        $children = get_terms(array(
+            'taxonomy'   => 'product_cat',
+            'parent'     => $parent_id,
+            'hide_empty' => false,
+            'orderby'    => 'menu_order',
+            'order'      => 'ASC',
+        ));
+
+        if (is_wp_error($children) || empty($children)) {
+            continue;
+        }
+
+        foreach ($children as $child) {
+            $terms[$child->term_id] = $child;
+        }
+    }
+
+    return array_values($terms);
+}
+
 function dpt_catalog_get_attribute_taxonomies() {
     static $taxonomies = null;
     if ($taxonomies !== null) {
@@ -4526,6 +4561,7 @@ function dpt_catalog_build_query($current_term = null) {
     $sort = dpt_catalog_request_value('sort', 'popular');
     $view = dpt_catalog_request_value('view', 'grid');
     $selected_categories = dpt_catalog_request_array('cats');
+    $selected_subcategories = dpt_catalog_request_array('subcats');
     $brand = absint(dpt_catalog_request_value('brand'));
     $tool_type = absint(dpt_catalog_request_value('tool_type'));
     $material = absint(dpt_catalog_request_value('material'));
@@ -4563,6 +4599,15 @@ function dpt_catalog_build_query($current_term = null) {
             'taxonomy'         => 'product_cat',
             'field'            => 'term_id',
             'terms'            => $selected_categories,
+            'include_children' => true,
+        );
+    }
+
+    if (!empty($selected_subcategories)) {
+        $tax_query[] = array(
+            'taxonomy'         => 'product_cat',
+            'field'            => 'term_id',
+            'terms'            => $selected_subcategories,
             'include_children' => true,
         );
     }
@@ -4667,6 +4712,7 @@ function dpt_catalog_build_query($current_term = null) {
         'sort'    => $sort,
         'view'    => in_array($view, array('grid', 'list'), true) ? $view : 'grid',
         'selected_categories' => $selected_categories,
+        'selected_subcategories' => $selected_subcategories,
         'selected_values' => array(
             'brand'         => $brand,
             'tool_type'     => $tool_type,
@@ -4783,11 +4829,13 @@ function dpt_render_catalog_view() {
     $per_page = $query_data['per_page'];
     $paged = $query_data['paged'];
     $selected_categories = $query_data['selected_categories'];
+    $selected_subcategories = $query_data['selected_subcategories'];
     $selected = $query_data['selected_values'];
     $map = $query_data['map'];
 
     $cards = dpt_catalog_category_terms($current_term);
     $sidebar_categories = dpt_catalog_sidebar_categories($current_term);
+    $subcategory_terms = dpt_catalog_subcategory_terms($current_term, $selected_categories);
     $breadcrumbs = array(
         array('label' => 'Главная', 'url' => home_url('/')),
         array('label' => 'Каталог', 'url' => home_url('/catalog/')),
@@ -4853,6 +4901,20 @@ function dpt_render_catalog_view() {
                                     <?php endforeach; ?>
                                 </div>
                             </div>
+
+                            <?php if (!empty($subcategory_terms)) : ?>
+                                <div class="dpt-catalog-filter">
+                                    <h3>Подкатегории</h3>
+                                    <div class="dpt-catalog-filter__checks dpt-catalog-filter__checks--subcats">
+                                        <?php foreach ($subcategory_terms as $term) : ?>
+                                            <label class="dpt-catalog-check">
+                                                <input type="checkbox" name="subcats[]" value="<?php echo esc_attr($term->term_id); ?>" <?php checked(in_array((int) $term->term_id, $selected_subcategories, true)); ?>>
+                                                <span><?php echo esc_html($term->name); ?> <em>(<?php echo esc_html($term->count); ?>)</em></span>
+                                            </label>
+                                        <?php endforeach; ?>
+                                    </div>
+                                </div>
+                            <?php endif; ?>
 
                             <?php foreach (array('brand', 'tool_type', 'material', 'coating', 'series', 'shank') as $filter_key) :
                                 $taxonomy = !empty($map[$filter_key]['taxonomy']) ? $map[$filter_key]['taxonomy'] : null;
@@ -5026,7 +5088,7 @@ add_action('wp_head', function () {
     body.dpt-term-archive-page #wf-main,body.page-id-3848 #wf-main,body.dpt-term-archive-page #wf-main.wf-col-lg-8,body.page-id-3848 #wf-main.wf-col-lg-8{width:100%!important;max-width:100%!important;flex:0 0 100%!important;padding:0!important;margin:0!important}
     body.dpt-term-archive-page .dpt-catalog-site-content,body.page-id-3848 .dpt-catalog-site-content{background:#f5f7fb}
     .dpt-catalog-page{padding:28px 0 40px;background:#f5f7fb;color:#13233a}
-    .dpt-catalog-shell{width:min(1400px,calc(100% - 32px));margin:0 auto;display:grid;gap:22px}
+    .dpt-catalog-shell{width:min(1460px,calc(100% - 32px));margin:0 auto;display:grid;gap:24px}
     .dpt-catalog-breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#7b8ca4;font-size:14px;font-weight:600}
     .dpt-catalog-breadcrumbs a{color:#7b8ca4;text-decoration:none}
     .dpt-catalog-heading{display:flex;justify-content:space-between;gap:18px;align-items:end}
@@ -5034,23 +5096,24 @@ add_action('wp_head', function () {
     .dpt-catalog-heading p{margin:0;color:#5d6f88;font-size:17px;line-height:1.6;max-width:860px}
     .dpt-catalog-mobile-filters-btn{display:none;align-items:center;gap:10px;height:46px;padding:0 18px;border-radius:14px;border:1px solid rgba(19,35,58,.1);background:#fff;color:#13233a;font-size:14px;font-weight:800}
     .dpt-catalog-notices .woocommerce-message,.dpt-catalog-notices .woocommerce-error,.dpt-catalog-notices .woocommerce-info{margin:0!important;border-radius:16px!important;border:1px solid rgba(19,35,58,.08)!important;background:#fff!important;box-shadow:0 10px 24px rgba(19,35,58,.05)!important}
-    .dpt-catalog-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
-    .dpt-catalog-sidebar{position:sticky;top:22px;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:22px;padding:20px;box-shadow:0 18px 40px rgba(19,35,58,.06);display:grid;gap:18px}
+    .dpt-catalog-layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:30px;align-items:start}
+    .dpt-catalog-sidebar{position:sticky;top:22px;justify-self:start;width:100%;background:#fff;border:1px solid rgba(19,35,58,.08);border-radius:24px;padding:24px 22px;box-shadow:0 18px 40px rgba(19,35,58,.06);display:grid;gap:20px}
     .dpt-catalog-sidebar__head{display:flex;justify-content:space-between;gap:12px;align-items:center}
-    .dpt-catalog-sidebar__head h2{margin:0;color:#13233a;font-size:22px;line-height:1.2;font-weight:900}
-    .dpt-catalog-sidebar__head a{color:#7b8ca4;text-decoration:none;font-size:13px;font-weight:700}
-    .dpt-catalog-filters{display:grid;gap:16px}
-    .dpt-catalog-filter{display:grid;gap:10px}
-    .dpt-catalog-filter h3{margin:0;color:#13233a;font-size:15px;line-height:1.2;font-weight:900}
-    .dpt-catalog-filter__checks{display:grid;gap:10px}
-    .dpt-catalog-check{display:flex;align-items:flex-start;gap:10px;color:#41556f;font-size:14px;line-height:1.45}
-    .dpt-catalog-check input{width:16px;height:16px;margin-top:2px}
+    .dpt-catalog-sidebar__head h2{margin:0;color:#13233a;font-size:26px;line-height:1.1;font-weight:900}
+    .dpt-catalog-sidebar__head a{color:#7b8ca4;text-decoration:none;font-size:14px;font-weight:800}
+    .dpt-catalog-filters{display:grid;gap:18px}
+    .dpt-catalog-filter{display:grid;gap:12px}
+    .dpt-catalog-filter h3{margin:0;color:#13233a;font-size:18px;line-height:1.2;font-weight:900}
+    .dpt-catalog-filter__checks{display:grid;gap:12px}
+    .dpt-catalog-filter__checks--subcats{max-height:280px;overflow:auto;padding-right:6px}
+    .dpt-catalog-check{display:flex;align-items:flex-start;gap:12px;color:#41556f;font-size:16px;line-height:1.45}
+    .dpt-catalog-check input{width:18px;height:18px;margin-top:2px}
     .dpt-catalog-check em{font-style:normal;color:#7b8ca4}
-    .dpt-catalog-filter__select-wrap select,.dpt-catalog-filter__range input,.dpt-catalog-filter__range select,.dpt-catalog-toolbar__controls select{width:100%;height:46px;border:1px solid rgba(19,35,58,.12);border-radius:14px;background:#fff;padding:0 14px;color:#13233a;font-size:14px}
+    .dpt-catalog-filter__select-wrap select,.dpt-catalog-filter__range input,.dpt-catalog-filter__range select,.dpt-catalog-toolbar__controls select{width:100%;height:50px;border:1px solid rgba(19,35,58,.12);border-radius:15px;background:#fff;padding:0 16px;color:#13233a;font-size:15px}
     .dpt-catalog-filter__range{display:grid;grid-template-columns:1fr 1fr;gap:10px}
     .dpt-catalog-filter__range--selects select{min-width:0}
     .dpt-catalog-filter__actions{display:grid;gap:10px}
-    .dpt-catalog-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:14px;text-decoration:none;font-size:14px;font-weight:900;border:1px solid transparent}
+    .dpt-catalog-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border-radius:15px;text-decoration:none;font-size:15px;font-weight:900;border:1px solid transparent}
     .dpt-catalog-btn--primary{background:linear-gradient(180deg,#ff981e 0%,#ff7600 100%);color:#fff;box-shadow:0 14px 28px rgba(255,138,0,.22)}
     .dpt-catalog-btn--ghost{background:#fff;color:#13233a;border-color:rgba(19,35,58,.12)}
     .dpt-catalog-main{display:grid;gap:20px}
@@ -5103,7 +5166,7 @@ add_action('wp_head', function () {
     .dpt-catalog-pagination a{min-width:42px;height:42px;padding:0 12px;border-radius:12px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
     .dpt-catalog-pagination a.is-active{background:#ff8a00;color:#fff;border-color:#ff8a00}
     @media (max-width:1280px){
-      .dpt-catalog-layout{grid-template-columns:260px minmax(0,1fr)}
+      .dpt-catalog-layout{grid-template-columns:300px minmax(0,1fr)}
       .dpt-catalog-products--grid{grid-template-columns:repeat(3,minmax(0,1fr))}
     }
     @media (max-width:1024px){
