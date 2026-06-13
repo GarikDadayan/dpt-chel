@@ -4839,48 +4839,14 @@ function dpt_render_catalog_view() {
     $cards = dpt_catalog_category_terms($current_term);
     $sidebar_categories = dpt_catalog_sidebar_categories($current_term);
     $subcategory_terms = dpt_catalog_subcategory_terms($current_term, $selected_categories);
-    $breadcrumbs = array(
-        array('label' => 'Главная', 'url' => home_url('/')),
-        array('label' => 'Каталог', 'url' => home_url('/catalog/')),
-    );
-
-    if ($current_term instanceof WP_Term) {
-        $ancestors = array_reverse(get_ancestors($current_term->term_id, 'product_cat'));
-        foreach ($ancestors as $ancestor_id) {
-            $ancestor = get_term($ancestor_id, 'product_cat');
-            if ($ancestor && !is_wp_error($ancestor)) {
-                $breadcrumbs[] = array('label' => $ancestor->name, 'url' => get_term_link($ancestor));
-            }
-        }
-        $breadcrumbs[] = array('label' => $current_term->name, 'url' => get_term_link($current_term));
-    }
-
-    $title = $current_term instanceof WP_Term ? $current_term->name : 'Каталог';
-    $description = $current_term instanceof WP_Term
-        ? (term_description($current_term) ? wp_strip_all_tags(term_description($current_term)) : 'Подберите нужный раздел и используйте фильтры для быстрого поиска инструмента.')
-        : 'Выберите нужный раздел или воспользуйтесь фильтром для подбора инструмента.';
-
     ob_start();
     ?>
     <div id="content" class="site-content dpt-catalog-site-content">
-        <section class="dpt-catalog-page">
+        <section class="dpt-catalog-page" data-dpt-catalog-page>
             <div class="dpt-catalog-shell">
-                <div class="dpt-catalog-breadcrumbs">
-                    <?php foreach ($breadcrumbs as $index => $crumb) : ?>
-                        <?php if ($index > 0) : ?><span>/</span><?php endif; ?>
-                        <a href="<?php echo esc_url($crumb['url']); ?>"><?php echo esc_html($crumb['label']); ?></a>
-                    <?php endforeach; ?>
-                </div>
-
-                <div class="dpt-catalog-heading">
-                    <div class="dpt-catalog-heading__copy">
-                        <h1><?php echo esc_html($title); ?></h1>
-                        <p><?php echo esc_html($description); ?></p>
-                    </div>
-                    <button type="button" class="dpt-catalog-mobile-filters-btn" data-dpt-open-filters>
-                        <i class="far fa-sliders"></i> Фильтры
-                    </button>
-                </div>
+                <button type="button" class="dpt-catalog-mobile-filters-btn" data-dpt-open-filters>
+                    <i class="far fa-sliders"></i> Фильтры
+                </button>
 
                 <?php if (function_exists('wc_print_notices')) : ?>
                     <div class="dpt-catalog-notices"><?php wc_print_notices(); ?></div>
@@ -4892,7 +4858,7 @@ function dpt_render_catalog_view() {
                             <h2>Подбор инструмента</h2>
                             <a href="<?php echo esc_url($base_url); ?>">Сбросить всё</a>
                         </div>
-                        <form method="get" action="<?php echo esc_url($base_url); ?>" class="dpt-catalog-filters">
+                        <form method="get" action="<?php echo esc_url($base_url); ?>" class="dpt-catalog-filters" data-dpt-filter-form>
                             <div class="dpt-catalog-filter">
                                 <h3>Категории</h3>
                                 <div class="dpt-catalog-filter__checks">
@@ -5212,5 +5178,5 @@ add_action('wp_footer', function () {
     if (!dpt_is_catalog_view_request()) {
         return;
     }
-    echo '<script id="dpt-catalog-redesign-js">(function(){function bindQty(root){(root||document).querySelectorAll(".dpt-catalog-qty").forEach(function(box){if(box.dataset.bound==="1")return;box.dataset.bound="1";var input=box.querySelector("input");box.querySelectorAll(".dpt-catalog-qty__btn").forEach(function(btn){btn.addEventListener("click",function(){var step=parseInt(btn.getAttribute("data-step"),10)||0;var value=parseInt(input.value||1,10)||1;value=Math.max(1,value+step);input.value=value;input.dispatchEvent(new Event("change",{bubbles:true}));});});});}function bindView(){document.querySelectorAll("[data-dpt-view-toggle]").forEach(function(toggle){toggle.querySelectorAll("button").forEach(function(btn){btn.addEventListener("click",function(){var view=btn.getAttribute("data-view");var grid=document.querySelector("[data-dpt-product-grid]");if(grid){grid.classList.remove("dpt-catalog-products--grid","dpt-catalog-products--list");grid.classList.add("dpt-catalog-products--"+view);grid.querySelectorAll(".dpt-catalog-product-card").forEach(function(card){card.classList.remove("dpt-catalog-product-card--grid","dpt-catalog-product-card--list");card.classList.add("dpt-catalog-product-card--"+view);});}toggle.querySelectorAll("button").forEach(function(b){b.classList.toggle("is-active",b===btn);});document.querySelectorAll("[data-dpt-view-input]").forEach(function(inp){inp.value=view;});});});});}function bindSubcats(){var catInputs=[].slice.call(document.querySelectorAll(\"input[name='cats[]']\"));var subInputs=[].slice.call(document.querySelectorAll(\"input[name='subcats[]'][data-parent-cat]\"));if(!catInputs.length||!subInputs.length){return;}function sync(){var active=catInputs.filter(function(i){return i.checked;}).map(function(i){return i.value;});subInputs.forEach(function(input){var row=input.closest('.dpt-catalog-check');if(!row){return;}var visible=!active.length||active.indexOf(input.getAttribute('data-parent-cat'))!==-1;row.classList.toggle('is-hidden',!visible);if(!visible){input.checked=false;}});}catInputs.forEach(function(input){input.addEventListener('change',sync);});sync();}function bindFilters(){var open=document.querySelector(\"[data-dpt-open-filters]\");var drawer=document.querySelector(\"[data-dpt-filter-drawer]\");if(open&&drawer){open.addEventListener(\"click\",function(){document.body.classList.toggle(\"dpt-catalog-filters-open\");});document.addEventListener(\"click\",function(e){if(window.innerWidth>1024)return;if(!document.body.classList.contains(\"dpt-catalog-filters-open\"))return;if(drawer.contains(e.target)||open.contains(e.target))return;document.body.classList.remove(\"dpt-catalog-filters-open\");});}}document.addEventListener(\"DOMContentLoaded\",function(){bindQty(document);bindView();bindSubcats();bindFilters();});})();</script>';
+    echo '<script id="dpt-catalog-redesign-js">(function(){function bindQty(root){(root||document).querySelectorAll(".dpt-catalog-qty").forEach(function(box){if(box.dataset.bound==="1")return;box.dataset.bound="1";var input=box.querySelector("input");box.querySelectorAll(".dpt-catalog-qty__btn").forEach(function(btn){btn.addEventListener("click",function(){var step=parseInt(btn.getAttribute("data-step"),10)||0;var value=parseInt(input.value||1,10)||1;value=Math.max(1,value+step);input.value=value;input.dispatchEvent(new Event("change",{bubbles:true}));});});});}function bindView(root){(root||document).querySelectorAll("[data-dpt-view-toggle]").forEach(function(toggle){if(toggle.dataset.bound==="1")return;toggle.dataset.bound="1";toggle.querySelectorAll("button").forEach(function(btn){btn.addEventListener("click",function(){var view=btn.getAttribute("data-view");var grid=document.querySelector("[data-dpt-product-grid]");if(grid){grid.classList.remove("dpt-catalog-products--grid","dpt-catalog-products--list");grid.classList.add("dpt-catalog-products--"+view);grid.querySelectorAll(".dpt-catalog-product-card").forEach(function(card){card.classList.remove("dpt-catalog-product-card--grid","dpt-catalog-product-card--list");card.classList.add("dpt-catalog-product-card--"+view);});}toggle.querySelectorAll("button").forEach(function(b){b.classList.toggle("is-active",b===btn);});document.querySelectorAll("[data-dpt-view-input]").forEach(function(inp){inp.value=view;});});});});}function syncSubcats(scope){var catInputs=[].slice.call((scope||document).querySelectorAll("input[name=\'cats[]\']"));var subInputs=[].slice.call((scope||document).querySelectorAll("input[name=\'subcats[]\'][data-parent-cat]"));if(!subInputs.length){return;}var active=catInputs.filter(function(i){return i.checked;}).map(function(i){return i.value;});subInputs.forEach(function(input){var row=input.closest(".dpt-catalog-check");if(!row){return;}var visible=!active.length||active.indexOf(input.getAttribute("data-parent-cat"))!==-1;row.classList.toggle("is-hidden",!visible);if(!visible){input.checked=false;}});}function fetchCatalog(url){var page=document.querySelector("[data-dpt-catalog-page]");if(!page)return Promise.resolve();page.classList.add("is-loading");return fetch(url,{credentials:"same-origin",headers:{"X-Requested-With":"XMLHttpRequest"}}).then(function(r){return r.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,"text/html");var next=doc.querySelector("[data-dpt-catalog-page]");if(!next)return;page.outerHTML=next.outerHTML;window.history.replaceState({},"",url);document.body.classList.remove("dpt-catalog-filters-open");initCatalog(document);}).catch(function(){window.location.href=url;}).finally(function(){var current=document.querySelector("[data-dpt-catalog-page]");if(current){current.classList.remove("is-loading");}});}function submitFilterForm(form){var params=new URLSearchParams(new FormData(form));var action=form.getAttribute("action")||window.location.pathname;var query=params.toString();fetchCatalog(query?action+(action.indexOf("?")===-1?"?":"&")+query:action);}function bindFilterForm(root){var form=(root||document).querySelector("[data-dpt-filter-form]");if(!form||form.dataset.bound==="1")return;form.dataset.bound="1";form.addEventListener("submit",function(e){e.preventDefault();submitFilterForm(form);});form.querySelectorAll("input[name=\'cats[]\']").forEach(function(input){input.addEventListener("change",function(){if(input.checked){form.querySelectorAll("input[name=\'cats[]\']").forEach(function(other){if(other!==input){other.checked=false;}});}form.querySelectorAll("input[name=\'subcats[]\']").forEach(function(sub){sub.checked=false;});syncSubcats(root||document);submitFilterForm(form);});});form.querySelectorAll("input[name=\'subcats[]\']").forEach(function(input){input.addEventListener("change",function(){submitFilterForm(form);});});form.querySelectorAll("select,input[name=\'stock\']").forEach(function(field){field.addEventListener("change",function(){submitFilterForm(form);});});["min_price","max_price"].forEach(function(name){var field=form.querySelector("input[name=\'"+name+"\']");if(field){field.addEventListener("change",function(){submitFilterForm(form);});field.addEventListener("keydown",function(e){if(e.key===\"Enter\"){e.preventDefault();submitFilterForm(form);}});}});var resetLink=form.querySelector(".dpt-catalog-btn--ghost");if(resetLink){resetLink.addEventListener("click",function(e){e.preventDefault();fetchCatalog(resetLink.href);});}syncSubcats(root||document);}function bindFilters(root){var open=(root||document).querySelector("[data-dpt-open-filters]");var drawer=(root||document).querySelector("[data-dpt-filter-drawer]");if(open&&drawer&&!open.dataset.bound){open.dataset.bound="1";open.addEventListener("click",function(){document.body.classList.toggle("dpt-catalog-filters-open");});document.addEventListener("click",function(e){if(window.innerWidth>1024)return;if(!document.body.classList.contains("dpt-catalog-filters-open"))return;if(drawer.contains(e.target)||open.contains(e.target))return;document.body.classList.remove("dpt-catalog-filters-open");});}}function initCatalog(root){bindQty(root);bindView(root);bindFilterForm(root);bindFilters(root);}document.addEventListener("DOMContentLoaded",function(){initCatalog(document);});})();</script>';
 }, 100701);
