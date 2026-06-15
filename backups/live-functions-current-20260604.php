@@ -4893,12 +4893,24 @@ function dpt_catalog_product_card($product, $view = 'grid') {
             echo '<input type="hidden" name="' . esc_attr($attr_name) . '" value="' . esc_attr($attr_value) . '">';
         }
         echo '</div>';
-        echo '<input type="hidden" name="quantity" value="1">';
+        echo '<div class="dpt-catalog-product-card__buy">';
+        echo '<div class="dpt-catalog-qty">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="-1" aria-label="Уменьшить">-</button>';
+        echo '<input type="number" class="qty" name="quantity" min="1" value="1" step="1">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="1" aria-label="Увеличить">+</button>';
+        echo '</div>';
         echo '<button type="submit" class="dpt-catalog-product-card__cart" data-dpt-card-submit ' . (($initial_variant['purchasable'] && $initial_variant['in_stock']) ? '' : 'disabled') . '>В корзину</button>';
+        echo '</div>';
     } elseif ($product->is_type('simple') && $product->is_purchasable()) {
         echo '<input type="hidden" name="add-to-cart" value="' . esc_attr($product->get_id()) . '">';
-        echo '<input type="hidden" name="quantity" value="1">';
+        echo '<div class="dpt-catalog-product-card__buy">';
+        echo '<div class="dpt-catalog-qty">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="-1" aria-label="Уменьшить">-</button>';
+        echo '<input type="number" class="qty" name="quantity" min="1" value="1" step="1">';
+        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="1" aria-label="Увеличить">+</button>';
+        echo '</div>';
         echo '<button type="submit" class="dpt-catalog-product-card__cart"' . ($product->is_in_stock() ? '' : ' disabled') . '>В корзину</button>';
+        echo '</div>';
     } else {
         echo '<a class="dpt-catalog-product-card__cart dpt-catalog-product-card__cart--link" href="' . esc_url($permalink) . '">В корзину</a>';
     }
@@ -5213,14 +5225,15 @@ add_action('wp_head', function () {
     .dpt-catalog-product-card__variant-wrap{display:grid;gap:8px}
     .dpt-catalog-product-card__variant-label{font-size:13px;font-weight:800;color:#5d6f88}
     .dpt-catalog-product-card__variant-select{width:100%;height:44px;padding:0 14px;border:1px solid rgba(19,35,58,.12);border-radius:14px;background:#fff;color:#13233a;font-size:14px;font-weight:700}
-    .dpt-catalog-product-card__actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}
+    .dpt-catalog-product-card__actions{display:grid;gap:10px;align-items:center}
+    .dpt-catalog-product-card__buy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}
     .dpt-catalog-qty{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;height:44px;border:1px solid rgba(19,35,58,.12);border-radius:14px;overflow:hidden}
     .dpt-catalog-qty input{width:100%;border:0;background:transparent;text-align:center;color:#13233a;font-size:16px;font-weight:800}
     .dpt-catalog-qty__btn{height:100%;border:0;background:#fff;color:#13233a;font-size:18px;font-weight:800}
     .dpt-catalog-product-card__cart{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:14px;background:#ff8a00;color:#fff;font-size:14px;font-weight:900;box-shadow:0 10px 20px rgba(255,138,0,.2);text-decoration:none}
     .dpt-catalog-product-card__cart[disabled]{opacity:.55;pointer-events:none}
     .dpt-catalog-product-card__cart--link{background:#ff8a00}
-    .dpt-catalog-product-card__more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800}
+    .dpt-catalog-product-card__more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800;white-space:nowrap;line-height:1}
     .dpt-catalog-product-card--list{grid-template-columns:220px minmax(0,1fr)}
     .dpt-catalog-product-card--list .dpt-catalog-product-card__image{height:100%}
     .dpt-catalog-empty{padding:30px;background:#fff;border:1px dashed rgba(19,35,58,.18);border-radius:22px;text-align:center}
@@ -5259,6 +5272,7 @@ add_action('wp_head', function () {
       .dpt-catalog-product-card__body{padding:14px}
       .dpt-catalog-product-card__title{font-size:15px;min-height:40px}
       .dpt-catalog-product-card__price{font-size:22px}
+      .dpt-catalog-product-card__buy{grid-template-columns:1fr}
       .dpt-catalog-product-card--list{grid-template-columns:1fr}
     }
     @media (max-width:540px){
