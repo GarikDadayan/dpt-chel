@@ -4855,6 +4855,8 @@ function dpt_catalog_product_card($product, $view = 'grid') {
     $has_variants = !empty($variants);
     $initial_variant = $has_variants ? $variants[0] : null;
     $price_html = $has_variants ? $initial_variant['price_html'] : $product->get_price_html();
+    $price_value = $has_variants ? (float) $initial_variant['price_value'] : (float) $product->get_price();
+    $price_suffix = $has_variants ? wp_strip_all_tags($product->get_price_suffix()) : wp_strip_all_tags($product->get_price_suffix());
     $stock_text = $has_variants ? $initial_variant['stock_text'] : $stock_text;
     $stock_class = $has_variants ? $initial_variant['stock_class'] : $stock_class;
 
@@ -4869,14 +4871,14 @@ function dpt_catalog_product_card($product, $view = 'grid') {
         echo '<div class="dpt-catalog-product-card__sku">Артикул / SKU: ' . esc_html($sku) . '</div>';
     }
     echo '<div class="dpt-catalog-product-card__stock ' . esc_attr($stock_class) . '"><span></span>' . esc_html($stock_text) . '</div>';
-    echo '<div class="dpt-catalog-product-card__price" data-dpt-card-price>' . wp_kses_post($price_html) . '</div>';
+    echo '<div class="dpt-catalog-product-card__price" data-dpt-card-price data-unit-price="' . esc_attr($price_value) . '" data-price-suffix="' . esc_attr($price_suffix) . '">' . wp_kses_post($price_html) . '</div>';
 
     if ($has_variants) {
         echo '<div class="dpt-catalog-product-card__variant-wrap">';
         echo '<label class="dpt-catalog-product-card__variant-label">Выберите вариант</label>';
         echo '<select class="dpt-catalog-product-card__variant-select" data-dpt-variation-select>';
         foreach ($variants as $index => $variant) {
-            echo '<option value="' . esc_attr($variant['variation_id']) . '" data-price-html="' . esc_attr(wp_strip_all_tags($variant['price_html'])) . '" data-stock-text="' . esc_attr($variant['stock_text']) . '" data-stock-class="' . esc_attr($variant['stock_class']) . '" data-can-buy="' . esc_attr($variant['purchasable'] && $variant['in_stock'] ? '1' : '0') . '" data-attributes="' . esc_attr(wp_json_encode($variant['attributes'])) . '"' . selected($index, 0, false) . '>' . esc_html($variant['label']) . '</option>';
+            echo '<option value="' . esc_attr($variant['variation_id']) . '" data-price-html="' . esc_attr(wp_strip_all_tags($variant['price_html'])) . '" data-price-value="' . esc_attr($variant['price_value']) . '" data-price-suffix="' . esc_attr(wp_strip_all_tags($product->get_price_suffix())) . '" data-stock-text="' . esc_attr($variant['stock_text']) . '" data-stock-class="' . esc_attr($variant['stock_class']) . '" data-can-buy="' . esc_attr($variant['purchasable'] && $variant['in_stock'] ? '1' : '0') . '" data-attributes="' . esc_attr(wp_json_encode($variant['attributes'])) . '"' . selected($index, 0, false) . '>' . esc_html($variant['label']) . '</option>';
         }
         echo '</select>';
         echo '</div>';
@@ -5059,7 +5061,7 @@ function dpt_render_catalog_view() {
                         <?php if (!empty($cards)) : ?>
                             <div class="dpt-catalog-cards">
                                 <?php foreach ($cards as $term) : ?>
-                                    <a class="dpt-catalog-category-card<?php echo dpt_catalog_term_active($term, $current_term, $selected_categories) ? ' is-active' : ''; ?>" href="<?php echo esc_url(get_term_link($term)); ?>">
+                                    <a class="dpt-catalog-category-card<?php echo dpt_catalog_term_active($term, $current_term, $selected_categories) ? ' is-active' : ''; ?>" href="<?php echo esc_url(get_term_link($term)); ?>" data-dpt-category-card data-term-id="<?php echo esc_attr((int) $term->term_id); ?>">
                                         <div class="dpt-catalog-category-card__image">
                                             <img src="<?php echo esc_url(dpt_catalog_term_image($term)); ?>" alt="<?php echo esc_attr($term->name); ?>">
                                         </div>
@@ -5336,18 +5338,34 @@ add_action('wp_footer', function () {
   function bindVariantCards(root){
     (root||document).querySelectorAll(".dpt-catalog-product-card").forEach(function(card){
       if(card.dataset.variantBound==="1") return;
-      var select=card.querySelector("[data-dpt-variation-select]");
-      if(!select) return;
       card.dataset.variantBound="1";
+      var select=card.querySelector("[data-dpt-variation-select]");
       var price=card.querySelector("[data-dpt-card-price]");
       var stock=card.querySelector(".dpt-catalog-product-card__stock");
       var variationInput=card.querySelector("[data-dpt-variation-id]");
       var submit=card.querySelector("[data-dpt-card-submit]");
       var attrsWrap=card.querySelector("[data-dpt-variation-attrs]");
+      var qtyInput=card.querySelector('.dpt-catalog-qty input[name="quantity"]');
+
+      function formatPrice(value,suffix){
+        var formatted=new Intl.NumberFormat("ru-RU",{minimumFractionDigits:2,maximumFractionDigits:2}).format(value) + " ₽";
+        return suffix ? formatted + " " + suffix : formatted;
+      }
+
+      function updateDisplayedPrice(){
+        if(!price) return;
+        var unit=parseFloat(price.getAttribute("data-unit-price") || "0");
+        var suffix=price.getAttribute("data-price-suffix") || "";
+        var qty=qtyInput ? Math.max(1, parseInt(qtyInput.value || "1",10) || 1) : 1;
+        price.textContent=formatPrice(unit * qty, suffix);
+      }
 
       function applyOption(option){
         if(!option) return;
-        if(price) price.textContent=option.getAttribute("data-price-html") || "";
+        if(price){
+          price.setAttribute("data-unit-price", option.getAttribute("data-price-value") || "0");
+          price.setAttribute("data-price-suffix", option.getAttribute("data-price-suffix") || "");
+        }
         if(stock){
           stock.classList.remove("is-instock","is-onrequest");
           stock.classList.add(option.getAttribute("data-stock-class") || "is-onrequest");
@@ -5368,11 +5386,58 @@ add_action('wp_footer', function () {
             });
           }catch(e){}
         }
+        updateDisplayedPrice();
       }
 
-      applyOption(select.options[select.selectedIndex]);
-      select.addEventListener("change",function(){
+      if(select){
         applyOption(select.options[select.selectedIndex]);
+        select.addEventListener("change",function(){
+          applyOption(select.options[select.selectedIndex]);
+        });
+      } else {
+        updateDisplayedPrice();
+      }
+
+      if(qtyInput){
+        qtyInput.addEventListener("change",function(){
+          if(parseInt(qtyInput.value || "1",10) < 1) qtyInput.value=1;
+          updateDisplayedPrice();
+        });
+        qtyInput.addEventListener("input",function(){
+          if(qtyInput.value === "") return;
+          updateDisplayedPrice();
+        });
+      }
+    });
+  }
+
+  function bindCategoryCards(root){
+    (root||document).querySelectorAll("[data-dpt-category-card]").forEach(function(card){
+      if(card.dataset.bound==="1") return;
+      card.dataset.bound="1";
+      card.addEventListener("click",function(e){
+        e.preventDefault();
+        var termId=card.getAttribute("data-term-id");
+        var form=document.querySelector("[data-dpt-filter-form]");
+        if(!termId || !form) {
+          window.location.href=card.getAttribute("href");
+          return;
+        }
+        var matched=false;
+        form.querySelectorAll('input[name="cats[]"]').forEach(function(input){
+          var active=input.value===termId;
+          input.checked=active;
+          if(active) matched=true;
+        });
+        if(!matched){
+          window.location.href=card.getAttribute("href");
+          return;
+        }
+        form.querySelectorAll('input[name="subcats[]"]').forEach(function(sub){
+          sub.checked=false;
+        });
+        syncSubcats(form);
+        submitFilterForm(form);
       });
     });
   }
@@ -5518,6 +5583,7 @@ add_action('wp_footer', function () {
     bindQty(root);
     bindView(root);
     bindVariantCards(root);
+    bindCategoryCards(root);
     bindFilterForm(root);
     bindFilters(root);
   }
