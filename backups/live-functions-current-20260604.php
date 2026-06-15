@@ -4681,6 +4681,12 @@ function dpt_catalog_build_query($current_term = null) {
             'key'   => '_stock_status',
             'value' => 'instock',
         );
+    } elseif ($stock === 'onrequest') {
+        $meta_query[] = array(
+            'key'     => '_stock_status',
+            'value'   => 'instock',
+            'compare' => '!=',
+        );
     }
     if (!empty($meta_query)) {
         $args['meta_query'] = $meta_query;
@@ -4780,6 +4786,60 @@ function dpt_catalog_badge($product) {
     return '';
 }
 
+function dpt_catalog_product_variants($product) {
+    if (!$product instanceof WC_Product_Variable) {
+        return array();
+    }
+
+    $variants = array();
+    foreach ($product->get_available_variations() as $variation_data) {
+        if (empty($variation_data['variation_id'])) {
+            continue;
+        }
+        $variation = wc_get_product($variation_data['variation_id']);
+        if (!$variation instanceof WC_Product_Variation) {
+            continue;
+        }
+
+        $parts = array();
+        if (!empty($variation_data['attributes']) && is_array($variation_data['attributes'])) {
+            foreach ($variation_data['attributes'] as $taxonomy => $value) {
+                if ($value === '') {
+                    continue;
+                }
+                $label = wc_attribute_label(str_replace('attribute_', '', $taxonomy), $product);
+                if (taxonomy_exists(str_replace('attribute_', '', $taxonomy))) {
+                    $term = get_term_by('slug', $value, str_replace('attribute_', '', $taxonomy));
+                    $value = $term && !is_wp_error($term) ? $term->name : $value;
+                }
+                $parts[] = trim($label . ': ' . $value);
+            }
+        }
+
+        if (empty($parts)) {
+            $parts[] = $variation->get_name();
+        }
+
+        $variants[] = array(
+            'variation_id' => (int) $variation->get_id(),
+            'label'        => implode(' / ', $parts),
+            'price_html'   => $variation->get_price_html(),
+            'price_value'  => (float) $variation->get_price(),
+            'stock_text'   => $variation->is_in_stock() ? 'В наличии' : 'Под заказ',
+            'stock_class'  => $variation->is_in_stock() ? 'is-instock' : 'is-onrequest',
+            'purchasable'  => $variation->is_purchasable(),
+            'in_stock'     => $variation->is_in_stock(),
+            'attributes'   => !empty($variation_data['attributes']) && is_array($variation_data['attributes']) ? $variation_data['attributes'] : array(),
+        );
+    }
+
+    usort($variants, function ($a, $b) {
+        return ($a['price_value'] <=> $b['price_value']);
+    });
+
+    return $variants;
+}
+
 function dpt_catalog_product_card($product, $view = 'grid') {
     if (!$product instanceof WC_Product) {
         return;
@@ -4791,6 +4851,12 @@ function dpt_catalog_product_card($product, $view = 'grid') {
     $stock_class = $product->is_in_stock() ? 'is-instock' : 'is-onrequest';
     $permalink = get_permalink($product->get_id());
     $image = $product->get_image('woocommerce_thumbnail', array('loading' => 'lazy'));
+    $variants = dpt_catalog_product_variants($product);
+    $has_variants = !empty($variants);
+    $initial_variant = $has_variants ? $variants[0] : null;
+    $price_html = $has_variants ? $initial_variant['price_html'] : $product->get_price_html();
+    $stock_text = $has_variants ? $initial_variant['stock_text'] : $stock_text;
+    $stock_class = $has_variants ? $initial_variant['stock_class'] : $stock_class;
 
     echo '<article class="dpt-catalog-product-card dpt-catalog-product-card--' . esc_attr($view) . '">';
     if ($badge) {
@@ -4803,21 +4869,40 @@ function dpt_catalog_product_card($product, $view = 'grid') {
         echo '<div class="dpt-catalog-product-card__sku">Артикул / SKU: ' . esc_html($sku) . '</div>';
     }
     echo '<div class="dpt-catalog-product-card__stock ' . esc_attr($stock_class) . '"><span></span>' . esc_html($stock_text) . '</div>';
-    echo '<div class="dpt-catalog-product-card__price">' . wp_kses_post($product->get_price_html()) . '</div>';
+    echo '<div class="dpt-catalog-product-card__price" data-dpt-card-price>' . wp_kses_post($price_html) . '</div>';
 
-    if ($product->is_type('simple') && $product->is_purchasable() && $product->is_in_stock()) {
-        echo '<form class="dpt-catalog-product-card__actions" action="' . esc_url(remove_query_arg(array('add-to-cart', 'quantity'))) . '" method="post">';
-        echo '<div class="dpt-catalog-qty">';
-        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="-1" aria-label="Уменьшить">-</button>';
-        echo '<input type="number" class="qty" name="quantity" min="1" value="1" step="1">';
-        echo '<button type="button" class="dpt-catalog-qty__btn" data-step="1" aria-label="Увеличить">+</button>';
+    if ($has_variants) {
+        echo '<div class="dpt-catalog-product-card__variant-wrap">';
+        echo '<label class="dpt-catalog-product-card__variant-label">Выберите вариант</label>';
+        echo '<select class="dpt-catalog-product-card__variant-select" data-dpt-variation-select>';
+        foreach ($variants as $index => $variant) {
+            echo '<option value="' . esc_attr($variant['variation_id']) . '" data-price-html="' . esc_attr(wp_strip_all_tags($variant['price_html'])) . '" data-stock-text="' . esc_attr($variant['stock_text']) . '" data-stock-class="' . esc_attr($variant['stock_class']) . '" data-can-buy="' . esc_attr($variant['purchasable'] && $variant['in_stock'] ? '1' : '0') . '" data-attributes="' . esc_attr(wp_json_encode($variant['attributes'])) . '"' . selected($index, 0, false) . '>' . esc_html($variant['label']) . '</option>';
+        }
+        echo '</select>';
         echo '</div>';
-        echo '<input type="hidden" name="add-to-cart" value="' . esc_attr($product->get_id()) . '">';
-        echo '<button type="submit" class="dpt-catalog-product-card__cart" aria-label="Добавить в корзину"><i class="far fa-cart-shopping"></i></button>';
-        echo '</form>';
-    } else {
-        echo '<div class="dpt-catalog-product-card__actions"><a class="dpt-catalog-product-card__more" href="' . esc_url($permalink) . '">Подробнее</a></div>';
     }
+
+    echo '<form class="dpt-catalog-product-card__actions" action="' . esc_url(remove_query_arg(array('add-to-cart', 'quantity', 'variation_id'))) . '" method="post">';
+    echo '<a class="dpt-catalog-product-card__more" href="' . esc_url($permalink) . '">Подробнее</a>';
+    if ($has_variants) {
+        echo '<input type="hidden" name="add-to-cart" value="' . esc_attr($product->get_id()) . '" data-dpt-card-product-id>';
+        echo '<input type="hidden" name="product_id" value="' . esc_attr($product->get_id()) . '">';
+        echo '<input type="hidden" name="variation_id" value="' . esc_attr($initial_variant['variation_id']) . '" data-dpt-variation-id>';
+        echo '<div data-dpt-variation-attrs>';
+        foreach ($initial_variant['attributes'] as $attr_name => $attr_value) {
+            echo '<input type="hidden" name="' . esc_attr($attr_name) . '" value="' . esc_attr($attr_value) . '">';
+        }
+        echo '</div>';
+        echo '<input type="hidden" name="quantity" value="1">';
+        echo '<button type="submit" class="dpt-catalog-product-card__cart" data-dpt-card-submit ' . (($initial_variant['purchasable'] && $initial_variant['in_stock']) ? '' : 'disabled') . '>В корзину</button>';
+    } elseif ($product->is_type('simple') && $product->is_purchasable()) {
+        echo '<input type="hidden" name="add-to-cart" value="' . esc_attr($product->get_id()) . '">';
+        echo '<input type="hidden" name="quantity" value="1">';
+        echo '<button type="submit" class="dpt-catalog-product-card__cart"' . ($product->is_in_stock() ? '' : ' disabled') . '>В корзину</button>';
+    } else {
+        echo '<a class="dpt-catalog-product-card__cart dpt-catalog-product-card__cart--link" href="' . esc_url($permalink) . '">В корзину</a>';
+    }
+    echo '</form>';
     echo '</div>';
     echo '</article>';
 }
@@ -4942,8 +5027,12 @@ function dpt_render_catalog_view() {
                             <div class="dpt-catalog-filter">
                                 <h3>Наличие</h3>
                                 <label class="dpt-catalog-check">
-                                    <input type="checkbox" name="stock" value="instock" <?php checked($selected['stock'], 'instock'); ?>>
+                                    <input type="radio" name="stock" value="instock" <?php checked($selected['stock'], 'instock'); ?>>
                                     <span>Только в наличии</span>
+                                </label>
+                                <label class="dpt-catalog-check">
+                                    <input type="radio" name="stock" value="onrequest" <?php checked($selected['stock'], 'onrequest'); ?>>
+                                    <span>Под заказ / предзаказ</span>
                                 </label>
                             </div>
 
@@ -5121,11 +5210,16 @@ add_action('wp_head', function () {
     .dpt-catalog-product-card__price{color:#13233a;font-size:26px;line-height:1.1;font-weight:900}
     .dpt-catalog-product-card__price del{color:#9bacbf;font-size:15px;margin-right:8px}
     .dpt-catalog-product-card__price ins{text-decoration:none;color:#ff2c2c}
-    .dpt-catalog-product-card__actions{display:grid;grid-template-columns:minmax(0,1fr) 50px;gap:10px;align-items:center}
+    .dpt-catalog-product-card__variant-wrap{display:grid;gap:8px}
+    .dpt-catalog-product-card__variant-label{font-size:13px;font-weight:800;color:#5d6f88}
+    .dpt-catalog-product-card__variant-select{width:100%;height:44px;padding:0 14px;border:1px solid rgba(19,35,58,.12);border-radius:14px;background:#fff;color:#13233a;font-size:14px;font-weight:700}
+    .dpt-catalog-product-card__actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}
     .dpt-catalog-qty{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;height:44px;border:1px solid rgba(19,35,58,.12);border-radius:14px;overflow:hidden}
     .dpt-catalog-qty input{width:100%;border:0;background:transparent;text-align:center;color:#13233a;font-size:16px;font-weight:800}
     .dpt-catalog-qty__btn{height:100%;border:0;background:#fff;color:#13233a;font-size:18px;font-weight:800}
-    .dpt-catalog-product-card__cart{display:flex;align-items:center;justify-content:center;height:44px;border:0;border-radius:14px;background:#ff8a00;color:#fff;font-size:18px;box-shadow:0 10px 20px rgba(255,138,0,.2)}
+    .dpt-catalog-product-card__cart{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:14px;background:#ff8a00;color:#fff;font-size:14px;font-weight:900;box-shadow:0 10px 20px rgba(255,138,0,.2);text-decoration:none}
+    .dpt-catalog-product-card__cart[disabled]{opacity:.55;pointer-events:none}
+    .dpt-catalog-product-card__cart--link{background:#ff8a00}
     .dpt-catalog-product-card__more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;text-decoration:none;font-size:14px;font-weight:800}
     .dpt-catalog-product-card--list{grid-template-columns:220px minmax(0,1fr)}
     .dpt-catalog-product-card--list .dpt-catalog-product-card__image{height:100%}
@@ -5220,6 +5314,50 @@ add_action('wp_footer', function () {
             inp.value=view;
           });
         });
+      });
+    });
+  }
+
+  function bindVariantCards(root){
+    (root||document).querySelectorAll(".dpt-catalog-product-card").forEach(function(card){
+      if(card.dataset.variantBound==="1") return;
+      var select=card.querySelector("[data-dpt-variation-select]");
+      if(!select) return;
+      card.dataset.variantBound="1";
+      var price=card.querySelector("[data-dpt-card-price]");
+      var stock=card.querySelector(".dpt-catalog-product-card__stock");
+      var variationInput=card.querySelector("[data-dpt-variation-id]");
+      var submit=card.querySelector("[data-dpt-card-submit]");
+      var attrsWrap=card.querySelector("[data-dpt-variation-attrs]");
+
+      function applyOption(option){
+        if(!option) return;
+        if(price) price.textContent=option.getAttribute("data-price-html") || "";
+        if(stock){
+          stock.classList.remove("is-instock","is-onrequest");
+          stock.classList.add(option.getAttribute("data-stock-class") || "is-onrequest");
+          stock.innerHTML="<span></span>"+(option.getAttribute("data-stock-text") || "");
+        }
+        if(variationInput) variationInput.value=option.value || "";
+        if(submit) submit.disabled=(option.getAttribute("data-can-buy") !== "1");
+        if(attrsWrap){
+          attrsWrap.innerHTML="";
+          try{
+            var attrs=JSON.parse(option.getAttribute("data-attributes") || "{}");
+            Object.keys(attrs).forEach(function(key){
+              var input=document.createElement("input");
+              input.type="hidden";
+              input.name=key;
+              input.value=attrs[key];
+              attrsWrap.appendChild(input);
+            });
+          }catch(e){}
+        }
+      }
+
+      applyOption(select.options[select.selectedIndex]);
+      select.addEventListener("change",function(){
+        applyOption(select.options[select.selectedIndex]);
       });
     });
   }
@@ -5364,6 +5502,7 @@ add_action('wp_footer', function () {
   function initCatalog(root){
     bindQty(root);
     bindView(root);
+    bindVariantCards(root);
     bindFilterForm(root);
     bindFilters(root);
   }
