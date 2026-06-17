@@ -1043,10 +1043,22 @@ add_action('woocommerce_account_rekvizity_endpoint', function () {
     if (!$company) {
         $company = get_user_meta($user_id, 'billing_company', true);
     }
+    $company = $company ?: 'ООО «ДПТ ТУЛС»';
 
     $inn = get_user_meta($user_id, 'dpt_inn', true);
     $kpp = get_user_meta($user_id, 'billing_kpp', true);
     $ogrn = get_user_meta($user_id, 'billing_ogrn', true);
+    $okpo = get_user_meta($user_id, 'billing_okpo', true);
+    $oktmo = get_user_meta($user_id, 'billing_oktmo', true);
+    $okved = get_user_meta($user_id, 'billing_okved', true);
+    $tax_mode = get_user_meta($user_id, 'billing_tax_mode', true);
+    $vat_status = get_user_meta($user_id, 'billing_vat_status', true);
+    $bank_name = get_user_meta($user_id, 'billing_bank_name', true);
+    $bank_account = get_user_meta($user_id, 'billing_bank_account', true);
+    $bank_correspondent = get_user_meta($user_id, 'billing_bank_corr', true);
+    $bank_bik = get_user_meta($user_id, 'billing_bank_bik', true);
+    $contact_name = get_user_meta($user_id, 'billing_contact_name', true);
+    $contact_position = get_user_meta($user_id, 'billing_contact_position', true);
     $phone = get_user_meta($user_id, 'dpt_phone', true);
     if (!$phone) {
         $phone = get_user_meta($user_id, 'billing_phone', true);
@@ -1058,70 +1070,162 @@ add_action('woocommerce_account_rekvizity_endpoint', function () {
     $edit_billing = wc_get_endpoint_url('edit-address/billing', '', wc_get_page_permalink('myaccount'));
     $edit_account = wc_get_account_endpoint_url('edit-account');
     $orders_url = wc_get_account_endpoint_url('orders');
+    $downloads_url = wc_get_account_endpoint_url('downloads');
     $catalog_url = home_url('/catalog/');
+    $contact_name = $contact_name ?: ($user->display_name ?: $user->user_login);
+    $contact_position = $contact_position ?: 'Ответственный за закупки';
+    $inn = $inn ?: 'Не заполнено';
+    $kpp = $kpp ?: 'Не заполнено';
+    $ogrn = $ogrn ?: 'Не заполнено';
+    $okpo = $okpo ?: 'Не заполнено';
+    $oktmo = $oktmo ?: 'Не заполнено';
+    $okved = $okved ?: 'Не заполнено';
+    $tax_mode = $tax_mode ?: 'Не указано';
+    $vat_status = $vat_status ?: 'Не указано';
+    $bank_name = $bank_name ?: 'Не указано';
+    $bank_account = $bank_account ?: 'Не указано';
+    $bank_correspondent = $bank_correspondent ?: 'Не указано';
+    $bank_bik = $bank_bik ?: 'Не указано';
+    $phone = $phone ?: '+7 (963) 084-47-86';
+    $email = $email ?: 'info@dpt-chel.ru';
+
+    $address_string = !empty(array_filter($billing_lines)) ? implode(', ', array_filter($billing_lines)) : 'Адрес еще не заполнен';
+    $postal_address = $address_string;
+    $physical_address = $address_string;
+    $legal_address = $address_string;
+
+    $documents = array(
+        array('title' => 'Карточка предприятия', 'action' => 'Скачать'),
+        array('title' => 'Договор поставки', 'action' => 'Скачать'),
+        array('title' => 'Счет на оплату', 'action' => 'Скачать'),
+        array('title' => 'Коммерческое предложение', 'action' => 'Скачать'),
+        array('title' => 'Гарантийное письмо', 'action' => 'Скачать'),
+    );
+
+    $download_payload = array(
+        'Компания' => $company,
+        'ИНН' => $inn,
+        'КПП' => $kpp,
+        'ОГРН' => $ogrn,
+        'ОКПО' => $okpo,
+        'ОКТМО' => $oktmo,
+        'ОКВЭД' => $okved,
+        'Система налогообложения' => $tax_mode,
+        'Статус плательщика НДС' => $vat_status,
+        'Банк' => $bank_name,
+        'Расчетный счет' => $bank_account,
+        'Корреспондентский счет' => $bank_correspondent,
+        'БИК' => $bank_bik,
+        'Контактное лицо' => $contact_name,
+        'Должность' => $contact_position,
+        'Телефон' => $phone,
+        'E-mail' => $email,
+        'Юридический адрес' => $legal_address,
+        'Фактический адрес' => $physical_address,
+        'Почтовый адрес' => $postal_address,
+    );
+
+    $copy_text = '';
+    foreach ($download_payload as $label => $value) {
+        $copy_text .= $label . ': ' . $value . "\n";
+    }
+
+    $field = function($label, $value, $copy = true) {
+        $html  = '<div class="dpt-rekv-field">';
+        $html .= '<span class="dpt-rekv-field__label">' . esc_html($label) . '</span>';
+        $html .= '<div class="dpt-rekv-field__value-wrap">';
+        $html .= '<strong class="dpt-rekv-field__value">' . esc_html($value) . '</strong>';
+        if ($copy) {
+            $html .= '<button type="button" class="dpt-rekv-copy" data-copy="' . esc_attr($value) . '" aria-label="Скопировать"><i class="far fa-copy"></i></button>';
+        }
+        $html .= '</div></div>';
+        return $html;
+    };
 
     echo '<section class="dpt-rekvizity-ref">';
     echo '<div class="dpt-rekvizity-ref__main">';
-    echo '<header class="dpt-rekvizity-ref__head"><h2>Реквизиты</h2><p>Храните платежные данные и реквизиты компании для быстрого оформления счетов и документов.</p></header>';
+    echo '<header class="dpt-rekvizity-ref__head">';
+    echo '<div><h2>Реквизиты</h2><p>Храните платежные данные и реквизиты компании для быстрого оформления счетов и документов.</p></div>';
+    echo '<div class="dpt-rekvizity-ref__head-actions">';
+    echo '<button type="button" class="dpt-ghost-btn" data-dpt-download-card data-filename="rekvizity-dpt-tools.txt" data-content="' . esc_attr($copy_text) . '"><i class="far fa-file-arrow-down"></i> Скачать карточку предприятия</button>';
+    echo '<a class="dpt-orange-btn" href="' . esc_url($edit_billing) . '"><i class="far fa-pen"></i> Редактировать реквизиты</a>';
+    echo '</div></header>';
 
-    echo '<div class="dpt-rekvizity-grid">';
-    echo '<article class="dpt-rekv-card dpt-rekv-card--hero">';
-    echo '<span class="dpt-rekv-chip">Юридические данные</span>';
-    echo '<h3>' . esc_html($company ? $company : 'Реквизиты компании') . '</h3>';
-    echo '<div class="dpt-rekv-list">';
-    echo '<div><strong>Контактное лицо</strong><span>' . esc_html($user->display_name ?: $user->user_login) . '</span></div>';
-    echo '<div><strong>Email</strong><span>' . esc_html($email ?: 'Не указан') . '</span></div>';
-    echo '<div><strong>Телефон</strong><span>' . esc_html($phone ?: 'Не указан') . '</span></div>';
-    echo '<div><strong>ИНН</strong><span>' . esc_html($inn ?: 'Не заполнен') . '</span></div>';
-    if ($kpp) {
-        echo '<div><strong>КПП</strong><span>' . esc_html($kpp) . '</span></div>';
-    }
-    if ($ogrn) {
-        echo '<div><strong>ОГРН</strong><span>' . esc_html($ogrn) . '</span></div>';
-    }
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-scale-balanced"></i></span><h3>1. Юридические данные</h3></div>';
+    echo '<div class="dpt-rekv-cols dpt-rekv-cols--3">';
+    echo $field('Наименование организации', $company, false);
+    echo $field('ИНН', $inn);
+    echo $field('КПП', $kpp);
+    echo $field('ОГРН', $ogrn);
+    echo $field('ОКПО', $okpo);
+    echo $field('ОКТМО', $oktmo);
+    echo $field('ОКВЭД', $okved);
+    echo $field('Система налогообложения', $tax_mode, false);
+    echo $field('Статус плательщика НДС', $vat_status, false);
+    echo '</div></section>';
+
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-building-columns"></i></span><h3>2. Банковские реквизиты</h3></div>';
+    echo '<div class="dpt-rekv-cols dpt-rekv-cols--3">';
+    echo $field('Наименование банка', $bank_name, false);
+    echo $field('Расчетный счет', $bank_account);
+    echo $field('Корреспондентский счет', $bank_correspondent);
+    echo $field('БИК', $bank_bik);
+    echo '<div class="dpt-rekv-action-card"><button type="button" class="dpt-ghost-btn dpt-ghost-btn--wide" data-copy="' . esc_attr($copy_text) . '"><i class="far fa-copy"></i> Скопировать все реквизиты</button></div>';
+    echo '</div></section>';
+
+    echo '<div class="dpt-rekv-two-col">';
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-user"></i></span><h3>3. Контактное лицо</h3></div>';
+    echo '<div class="dpt-rekv-cols">';
+    echo $field('ФИО', $contact_name, false);
+    echo $field('Должность', $contact_position, false);
+    echo $field('Телефон', $phone);
+    echo $field('E-mail', $email);
+    echo '</div></section>';
+
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-location-dot"></i></span><h3>4. Адреса</h3></div>';
+    echo '<div class="dpt-rekv-cols">';
+    echo $field('Юридический адрес', $legal_address, false);
+    echo $field('Фактический адрес', $physical_address, false);
+    echo $field('Почтовый адрес', $postal_address, false);
+    echo '</div></section>';
     echo '</div>';
-    echo '<div class="dpt-rekv-actions"><a class="dpt-orange-btn" href="' . esc_url($edit_billing) . '">Редактировать реквизиты</a><a class="dpt-ghost-btn" href="' . esc_url($edit_account) . '">Изменить профиль</a></div>';
-    echo '</article>';
 
-    echo '<article class="dpt-rekv-card">';
-    echo '<h3>Платежный адрес</h3>';
-    if (!empty(array_filter($billing_lines))) {
-        echo '<div class="dpt-rekv-lines">';
-        foreach ($billing_lines as $line) {
-            if ($line !== '') {
-                echo '<p>' . esc_html($line) . '</p>';
-            }
-        }
-        echo '</div>';
-    } else {
-        echo '<div class="dpt-rekv-empty"><strong>Адрес еще не заполнен</strong><p>Добавьте платежный адрес, чтобы быстрее оформлять счета и документы.</p></div>';
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-folder-open"></i></span><div><h3>5. Документы</h3><p>Скачайте необходимые документы вашей компании</p></div></div>';
+    echo '<div class="dpt-rekv-docs">';
+    foreach ($documents as $doc) {
+        echo '<article class="dpt-rekv-doc">';
+        echo '<div class="dpt-rekv-doc__icon"><i class="far fa-file-lines"></i></div>';
+        echo '<h4>' . esc_html($doc['title']) . '</h4>';
+        echo '<button type="button" class="dpt-rekv-doc__link" data-dpt-download-card data-filename="' . esc_attr(sanitize_title($doc['title'])) . '.txt" data-content="' . esc_attr($copy_text) . '"><i class="far fa-download"></i> ' . esc_html($doc['action']) . '</button>';
+        echo '</article>';
     }
-    echo '<a class="dpt-ghost-btn" href="' . esc_url($edit_billing) . '">Открыть адрес</a>';
-    echo '</article>';
+    echo '</div></section>';
 
-    echo '<article class="dpt-rekv-card">';
-    echo '<h3>Документы и оформление</h3>';
-    echo '<div class="dpt-side-actions">';
-    echo '<a href="' . esc_url($orders_url) . '">История заказов</a>';
-    echo '<a href="' . esc_url($catalog_url) . '">Перейти в каталог</a>';
-    echo '<a href="mailto:info@dpt-chel.ru?subject=' . rawurlencode('Запрос счета') . '">Запросить счет</a>';
-    echo '<a href="tel:+79630844786">Связаться с менеджером</a>';
-    echo '</div>';
-    echo '</article>';
-
-    echo '<article class="dpt-rekv-card dpt-rekv-card--note">';
-    echo '<h3>Что здесь хранить?</h3>';
-    echo '<ul class="dpt-side-list">';
-    echo '<li><strong>Юридические данные</strong><span>Название компании, ИНН и платежный адрес для счетов.</span></li>';
-    echo '<li><strong>Контакты для документов</strong><span>Email и телефон ответственного сотрудника.</span></li>';
-    echo '<li><strong>Оперативное обновление</strong><span>Меняйте реквизиты перед заказом, если данные компании изменились.</span></li>';
-    echo '</ul>';
-    echo '</article>';
-    echo '</div>';
+    echo '<section class="dpt-rekv-section">';
+    echo '<div class="dpt-rekv-section__title"><span class="dpt-rekv-section__icon"><i class="far fa-bolt"></i></span><div><h3>6. Быстрые действия</h3><p>Воспользуйтесь быстрыми действиями для удобной работы</p></div></div>';
+    echo '<div class="dpt-rekv-quick">';
+    echo '<a href="mailto:info@dpt-chel.ru?subject=' . rawurlencode('Запрос счета') . '"><i class="far fa-file-invoice"></i><span>Запросить счет</span></a>';
+    echo '<a href="tel:+79630844786"><i class="far fa-user-headset"></i><span>Связаться с менеджером</span></a>';
+    echo '<button type="button" data-dpt-download-card data-filename="rekvizity-dpt-tools.txt" data-content="' . esc_attr($copy_text) . '"><i class="far fa-file-pdf"></i><span>Скачать реквизиты PDF</span></button>';
+    echo '<a href="' . esc_url($orders_url) . '"><i class="far fa-box"></i><span>История заказов</span></a>';
+    echo '</div></section>';
     echo '</div>';
 
     echo '<aside class="dpt-rekvizity-ref__aside">';
-    echo '<section class="dpt-filter-card"><h3>Поддержка по документам</h3><p>Нужен счет, КП или помощь с реквизитами? Отправим документы и подскажем, как лучше оформить заказ.</p><div class="dpt-side-actions"><a href="https://wa.me/79630844786" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/dptchel" target="_blank" rel="noopener">Telegram</a><a href="mailto:info@dpt-chel.ru">info@dpt-chel.ru</a></div></section>';
+    echo '<section class="dpt-rekv-help-card">';
+    echo '<h3>Нужна помощь?</h3>';
+    echo '<p>Свяжитесь с нами удобным для вас способом</p>';
+    echo '<div class="dpt-rekv-help-card__links">';
+    echo '<a href="https://wa.me/79630844786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>';
+    echo '<a href="https://t.me/dptchel" target="_blank" rel="noopener"><i class="fab fa-telegram"></i> Telegram</a>';
+    echo '<a href="tel:+79630844786"><i class="far fa-phone"></i> ' . esc_html($phone) . '</a>';
+    echo '<a href="mailto:' . esc_attr($email) . '"><i class="far fa-envelope"></i> ' . esc_html($email) . '</a>';
+    echo '</div></section>';
     echo '</aside>';
     echo '</section>';
 }, 20);
@@ -2013,38 +2117,113 @@ add_action('wp_head', function(){
     if (!function_exists('is_wc_endpoint_url') || !is_wc_endpoint_url('rekvizity')) return;
     ?>
     <style id="dpt-rekvizity-ref-css">
-    .woocommerce-account .dpt-rekvizity-ref{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
-    .woocommerce-account .dpt-rekvizity-ref__head{background:#fff;border:1px solid rgba(15,31,53,.08);border-radius:12px;padding:24px 26px;box-shadow:0 10px 24px rgba(15,31,53,.04)}
-    .woocommerce-account .dpt-rekvizity-ref__head h2{margin:0;color:#13233a;font-size:42px;line-height:1;font-weight:900}
-    .woocommerce-account .dpt-rekvizity-ref__head p{margin:10px 0 0;color:#5d6f88;font-size:15px;line-height:1.55}
-    .woocommerce-account .dpt-rekvizity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-    .woocommerce-account .dpt-rekv-card{background:#fff;border:1px solid rgba(15,31,53,.08);border-radius:12px;padding:22px;box-shadow:0 10px 24px rgba(15,31,53,.04);display:grid;gap:14px;align-content:start}
-    .woocommerce-account .dpt-rekv-card--hero{grid-column:1 / -1}
-    .woocommerce-account .dpt-rekv-card h3{margin:0;color:#13233a;font-size:24px;line-height:1.2;font-weight:900}
-    .woocommerce-account .dpt-rekv-chip{display:inline-flex;width:max-content;height:28px;padding:0 12px;border-radius:999px;background:#fff3df;color:#ff8a00;font-size:12px;font-weight:900;align-items:center}
-    .woocommerce-account .dpt-rekv-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-    .woocommerce-account .dpt-rekv-list div{padding:16px;border-radius:10px;background:#fbfcff;border:1px solid rgba(15,31,53,.06)}
-    .woocommerce-account .dpt-rekv-list strong{display:block;margin:0 0 6px;color:#53647b;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
-    .woocommerce-account .dpt-rekv-list span{display:block;color:#13233a;font-size:16px;line-height:1.4;font-weight:700;word-break:break-word}
-    .woocommerce-account .dpt-rekv-actions{display:flex;gap:10px;flex-wrap:wrap}
-    .woocommerce-account .dpt-rekv-lines{display:grid;gap:8px}
-    .woocommerce-account .dpt-rekv-lines p{margin:0;color:#223954;font-size:15px;line-height:1.55}
-    .woocommerce-account .dpt-rekv-empty{padding:18px;border:1px dashed rgba(15,31,53,.14);border-radius:10px;background:#fbfcfe}
-    .woocommerce-account .dpt-rekv-empty strong{display:block;margin:0 0 6px;color:#13233a;font-size:18px}
-    .woocommerce-account .dpt-rekv-empty p{margin:0;color:#5d6f88;font-size:14px;line-height:1.5}
-    .woocommerce-account .dpt-rekv-card--note{background:linear-gradient(180deg,#fff 0%,#f8fbff 100%)}
-    .woocommerce-account .dpt-rekvizity-ref__aside{display:grid;gap:14px}
+    .woocommerce-account .dpt-rekvizity-ref{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+    .woocommerce-account .dpt-rekvizity-ref__main{display:grid;gap:20px}
+    .woocommerce-account .dpt-rekvizity-ref__head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;background:#fff;border:1px solid rgba(15,31,53,.08);border-radius:24px;padding:28px 30px;box-shadow:0 18px 40px rgba(15,31,53,.05)}
+    .woocommerce-account .dpt-rekvizity-ref__head h2{margin:0;color:#13233a;font-size:54px;line-height:1;font-weight:900}
+    .woocommerce-account .dpt-rekvizity-ref__head p{margin:12px 0 0;color:#5d6f88;font-size:16px;line-height:1.6;max-width:760px}
+    .woocommerce-account .dpt-rekvizity-ref__head-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+    .woocommerce-account .dpt-rekvizity-ref__head-actions .dpt-orange-btn,
+    .woocommerce-account .dpt-rekvizity-ref__head-actions .dpt-ghost-btn{min-height:48px;padding:0 18px;border-radius:14px;display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:800}
+    .woocommerce-account .dpt-rekvizity-ref__head-actions .dpt-ghost-btn{border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a}
+    .woocommerce-account .dpt-rekv-section{background:#fff;border:1px solid rgba(15,31,53,.08);border-radius:24px;padding:26px;box-shadow:0 18px 40px rgba(15,31,53,.05);display:grid;gap:18px}
+    .woocommerce-account .dpt-rekv-section__title{display:flex;align-items:flex-start;gap:14px}
+    .woocommerce-account .dpt-rekv-section__title h3{margin:0;color:#13233a;font-size:30px;line-height:1.15;font-weight:900}
+    .woocommerce-account .dpt-rekv-section__title p{margin:6px 0 0;color:#6d7f98;font-size:14px;line-height:1.5}
+    .woocommerce-account .dpt-rekv-section__icon{width:42px;height:42px;border-radius:14px;background:#fff3df;color:#ff8a00;display:inline-flex;align-items:center;justify-content:center;font-size:18px;flex:0 0 42px}
+    .woocommerce-account .dpt-rekv-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .woocommerce-account .dpt-rekv-cols--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .woocommerce-account .dpt-rekv-field,
+    .woocommerce-account .dpt-rekv-action-card{background:#fbfcff;border:1px solid rgba(19,35,58,.08);border-radius:16px;padding:16px 18px;min-height:98px;display:grid;align-content:start}
+    .woocommerce-account .dpt-rekv-field__label{display:block;margin:0 0 10px;color:#5d6f88;font-size:12px;font-weight:800;line-height:1.4;text-transform:uppercase;letter-spacing:.04em}
+    .woocommerce-account .dpt-rekv-field__value-wrap{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+    .woocommerce-account .dpt-rekv-field__value{display:block;color:#13233a;font-size:20px;line-height:1.35;font-weight:800;word-break:break-word}
+    .woocommerce-account .dpt-rekv-copy{width:34px;height:34px;border-radius:12px;border:1px solid rgba(19,35,58,.1);background:#fff;color:#13233a;display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px}
+    .woocommerce-account .dpt-ghost-btn--wide{width:100%;justify-content:center;min-height:52px;padding:0 18px;border-radius:14px;border:1px solid rgba(19,35,58,.12);background:#fff;color:#13233a;font-size:15px;font-weight:800;display:inline-flex;align-items:center;gap:10px}
+    .woocommerce-account .dpt-rekv-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .woocommerce-account .dpt-rekv-docs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+    .woocommerce-account .dpt-rekv-doc{background:#fbfcff;border:1px solid rgba(19,35,58,.08);border-radius:16px;padding:18px 16px;display:grid;gap:12px;align-content:start}
+    .woocommerce-account .dpt-rekv-doc__icon{width:40px;height:40px;border-radius:14px;background:#fff;color:#13233a;border:1px solid rgba(19,35,58,.08);display:inline-flex;align-items:center;justify-content:center}
+    .woocommerce-account .dpt-rekv-doc h4{margin:0;color:#13233a;font-size:18px;line-height:1.25;font-weight:800}
+    .woocommerce-account .dpt-rekv-doc__link{padding:0;border:0;background:transparent;color:#ff8a00;font-size:14px;font-weight:800;display:inline-flex;align-items:center;gap:8px}
+    .woocommerce-account .dpt-rekv-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .woocommerce-account .dpt-rekv-quick a,
+    .woocommerce-account .dpt-rekv-quick button{min-height:82px;padding:16px;border-radius:16px;border:1px solid rgba(19,35,58,.08);background:#fff;color:#13233a;display:grid;justify-items:center;align-content:center;gap:10px;text-decoration:none;font-size:15px;font-weight:800;text-align:center}
+    .woocommerce-account .dpt-rekv-quick i{color:#ff8a00;font-size:20px}
+    .woocommerce-account .dpt-rekvizity-ref__aside{display:grid;gap:16px}
+    .woocommerce-account .dpt-rekv-help-card{padding:24px 22px;border-radius:22px;background:linear-gradient(180deg,#13233a 0%,#0f1f35 100%);color:#fff;box-shadow:0 18px 40px rgba(15,31,53,.15);display:grid;gap:14px;min-height:280px}
+    .woocommerce-account .dpt-rekv-help-card h3{margin:0;font-size:34px;line-height:1.05;font-weight:900;color:#fff}
+    .woocommerce-account .dpt-rekv-help-card p{margin:0;color:rgba(255,255,255,.82);font-size:15px;line-height:1.55}
+    .woocommerce-account .dpt-rekv-help-card__links{display:grid;gap:10px;margin-top:auto}
+    .woocommerce-account .dpt-rekv-help-card__links a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:16px;font-weight:700}
+    .woocommerce-account .dpt-rekv-help-card__links i{color:#ff8a00}
     @media (max-width:1200px){
         .woocommerce-account .dpt-rekvizity-ref{grid-template-columns:1fr}
-        .woocommerce-account .dpt-rekvizity-ref__aside{grid-template-columns:1fr}
+        .woocommerce-account .dpt-rekvizity-ref__head{flex-direction:column}
+        .woocommerce-account .dpt-rekvizity-ref__head-actions{justify-content:flex-start}
     }
     @media (max-width:900px){
-        .woocommerce-account .dpt-rekvizity-grid{grid-template-columns:1fr}
-        .woocommerce-account .dpt-rekv-list{grid-template-columns:1fr}
+        .woocommerce-account .dpt-rekv-cols--3,
+        .woocommerce-account .dpt-rekv-two-col,
+        .woocommerce-account .dpt-rekv-quick{grid-template-columns:1fr}
+        .woocommerce-account .dpt-rekv-docs{grid-template-columns:repeat(2,minmax(0,1fr))}
+        .woocommerce-account .dpt-rekvizity-ref__head h2{font-size:40px}
+    }
+    @media (max-width:640px){
+        .woocommerce-account .dpt-rekv-section,
+        .woocommerce-account .dpt-rekvizity-ref__head{padding:20px 18px;border-radius:18px}
+        .woocommerce-account .dpt-rekv-cols,
+        .woocommerce-account .dpt-rekv-docs{grid-template-columns:1fr}
+        .woocommerce-account .dpt-rekv-field__value{font-size:18px}
+        .woocommerce-account .dpt-rekv-help-card h3{font-size:28px}
     }
     </style>
     <?php
 }, 100131);
+
+add_action('wp_footer', function(){
+    if (!function_exists('is_account_page') || !is_account_page() || !is_user_logged_in()) return;
+    if (!function_exists('is_wc_endpoint_url') || !is_wc_endpoint_url('rekvizity')) return;
+    ?>
+    <script id="dpt-rekvizity-ref-js">
+    (function(){
+      function copyText(value){
+        if(!value) return;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(value);
+          return;
+        }
+        var area=document.createElement('textarea');
+        area.value=value;
+        document.body.appendChild(area);
+        area.select();
+        try{document.execCommand('copy');}catch(e){}
+        area.remove();
+      }
+      document.querySelectorAll('[data-copy]').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          copyText(btn.getAttribute('data-copy') || '');
+        });
+      });
+      document.querySelectorAll('[data-dpt-download-card]').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var content=btn.getAttribute('data-content') || '';
+          var filename=btn.getAttribute('data-filename') || 'rekvizity.txt';
+          var blob=new Blob([content], {type:'text/plain;charset=utf-8'});
+          var url=URL.createObjectURL(blob);
+          var link=document.createElement('a');
+          link.href=url;
+          link.download=filename;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+        });
+      });
+    })();
+    </script>
+    <?php
+}, 100132);
 
 
 /* DPT_ACCOUNT_PROFILE_VISUAL_FIX_20260602 */
