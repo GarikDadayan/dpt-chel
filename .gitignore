@@ -4,3 +4,32 @@ Dezhou Guochang Machinery Co.,Ltd_2026.pdf
 Оснастка.pdf
 Для сайта.zip
 backups/dpt-chel-2026-05-08/backup-wordpress_0faxr-07.05.2026-51.tar
+
+# Monorepo local artifacts
+node_modules/
+apps/web/node_modules/
+apps/api/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/api/dist/
+
+# Local screenshots, audits, backups, and reference dumps
+backups/
+tmp/
+apps/web/tmp/
+photoSayt/
+
+# Root-level legacy/reference files kept locally
+index.html
+12.png
+49403cbe-7ae5-40d4-98a4-89d9bc1a4a8d.png
+photo_2026-026-13_03-35-51.jpg
+photo_2026-06-13_03-35-50.jpg
+photo_2026-06-25_01-51-49.jpg
+фотоглав.png
+Снимок экрана от 2026-06-23 23-05-18.png
+Снимок экрана от 2026-06-23 23-10-12.png
+Снимок экрана от 2026-06-24 20-04-49.png
+Снимок экрана от 2026-06-24 20-05-25.png
+
+apps/web/tmp-*.png
