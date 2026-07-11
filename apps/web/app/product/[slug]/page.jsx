@@ -6,7 +6,13 @@ export function generateStaticParams() {
 }
 
 export default function ProductPage({ params }) {
-  const product = getProductBySlug(params.slug);
+  let slug = params.slug;
+  try {
+    slug = decodeURIComponent(params.slug);
+  } catch (error) {
+    // keep raw slug if it is not URL-encoded
+  }
+  const product = getProductBySlug(slug);
 
   if (!product) {
     return (

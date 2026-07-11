@@ -34,6 +34,45 @@ const mobileBottomNav = [
   { href: "/my-account", label: "Профиль", icon: "/images/mobile-home/nav-profile.png" },
 ];
 
+const footerBenefits = [
+  { key: "guarantee", title: "Гарантия качества", text: "Только оригинальный инструмент" },
+  { key: "delivery", title: "Быстрая доставка", text: "Доставляем по всей России" },
+  { key: "prices", title: "Выгодные цены", text: "Лучшие предложения для клиентов" },
+  { key: "support", title: "Техподдержка", text: "Консультация и подбор инструмента" },
+];
+
+const footerIcons = {
+  guarantee: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="9" r="5" />
+      <path d="M8.6 13.2 7 21l5-2.8L17 21l-1.6-7.8" />
+      <path d="M12 7v2l1.4 1" />
+    </svg>
+  ),
+  delivery: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M2.5 6.5h11v9h-11z" />
+      <path d="M13.5 9.5H17l3 3v3h-6.5z" />
+      <circle cx="6.5" cy="17.5" r="1.7" />
+      <circle cx="17" cy="17.5" r="1.7" />
+    </svg>
+  ),
+  prices: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M20 12.5 12.5 20l-8-8V4.5H12z" />
+      <circle cx="15.5" cy="8.5" r="1.3" />
+    </svg>
+  ),
+  support: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+      <path d="M4.5 13.5h2.5v5.5H5.5a1 1 0 0 1-1-1z" />
+      <path d="M19.5 13.5H17v5.5h1.5a1 1 0 0 0 1-1z" />
+      <path d="M19 19a4 4 0 0 1-4 3h-2" />
+    </svg>
+  ),
+};
+
 export default function SiteChrome({ children }) {
   const pathname = usePathname();
   const isHome = pathname === "/";
@@ -106,8 +145,7 @@ export default function SiteChrome({ children }) {
               <span />
             </button>
             <Link href="/" className="site-logo">
-              <span className="site-logo__mark">D&amp;P</span>
-              <span className="site-logo__text">
+                <span className="site-logo__text">
                 <strong>D&amp;P Tools</strong>
                 <small>инструмент для производства</small>
               </span>
@@ -173,7 +211,6 @@ export default function SiteChrome({ children }) {
         </div>
         <div className="site-header__main">
           <Link href="/" className="site-logo">
-            <span className="site-logo__mark">D&amp;P</span>
             <span className="site-logo__text">
               <strong>D&amp;P Tools</strong>
               <small>инструмент для производства</small>
@@ -265,53 +302,49 @@ export default function SiteChrome({ children }) {
                 : pathname === item.href || pathname.startsWith(`${item.href}/`);
 
             return (
-              <Link key={item.href} href={item.href} className={`site-mobile-bottom-nav__item ${active ? "is-active" : ""}`}>
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`site-mobile-bottom-nav__item ${active ? "is-active" : ""}`}
+                aria-label={item.label}
+                title={item.label}
+              >
                 <span className="site-mobile-bottom-nav__icon">
                   <img src={item.icon} alt="" aria-hidden="true" />
                 </span>
-                <span>{item.label}</span>
               </Link>
             );
           })}
         </nav>
       ) : null}
       <footer className="site-footer">
+        <div className="site-footer__credit">
+          <span>Сайт собрал</span>
+          <a
+            href="https://t.me/gd_1602"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="site-footer__credit-tg"
+            aria-label="Telegram разработчика @gd_1602"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.6 8.2-1.9 8.9c-.14.63-.52.78-1.05.49l-2.9-2.14-1.4 1.35c-.16.16-.29.29-.58.29l.2-2.95 5.37-4.85c.23-.2-.05-.32-.36-.12L8.3 13.02l-2.86-.9c-.62-.2-.63-.62.13-.92l11.18-4.31c.52-.19.97.12.8.9z" />
+            </svg>
+            <span>@gd_1602</span>
+          </a>
+        </div>
         <div className="site-footer__benefits">
-          <div className="site-footer__benefit">
-            <img src="/images/footer/guarantee.png" alt="Гарантия качества" />
-            <div>
-              <strong>Гарантия качества</strong>
-              <span>Только оригинальный инструмент</span>
+          {footerBenefits.map((item) => (
+            <div key={item.title} className="site-footer__benefit-card">
+              <span className="site-footer__benefit-ico" aria-hidden="true">
+                {footerIcons[item.key]}
+              </span>
+              <div className="site-footer__benefit-copy">
+                <strong>{item.title}</strong>
+                <span>{item.text}</span>
+              </div>
             </div>
-          </div>
-          <div className="site-footer__benefit">
-            <img src="/images/footer/delivery.png" alt="Быстрая доставка" />
-            <div>
-              <strong>Быстрая доставка</strong>
-              <span>Доставляем по всей России</span>
-            </div>
-          </div>
-          <div className="site-footer__benefit">
-            <img src="/images/footer/prices.png" alt="Выгодные цены" />
-            <div>
-              <strong>Выгодные цены</strong>
-              <span>Лучшие предложения для клиентов</span>
-            </div>
-          </div>
-          <div className="site-footer__benefit">
-            <img src="/images/footer/support.png" alt="Техподдержка" />
-            <div>
-              <strong>Техподдержка</strong>
-              <span>Консультация и подбор инструмента</span>
-            </div>
-          </div>
-          <div className="site-footer__benefit">
-            <div className="site-footer__benefit-icon">◻</div>
-            <div>
-              <strong>Удобные условия</strong>
-              <span>Гибкие условия оплаты и возврата</span>
-            </div>
-          </div>
+          ))}
         </div>
         <div className="site-footer__grid">
           <div>
@@ -326,6 +359,10 @@ export default function SiteChrome({ children }) {
               <li><a href="https://wa.me/79630844786">WhatsApp</a></li>
               <li><a href="https://t.me/DPT_04">Telegram</a></li>
               <li>Россия, Челябинская обл, г.Челябинск, ул Косарева, д 75, офис 18</li>
+            </ul>
+            <ul className="site-footer__legal">
+              <li><Link href="/privacy-policy">Политика конфиденциальности</Link></li>
+              <li><Link href="/user-agreement">Пользовательское соглашение</Link></li>
             </ul>
           </div>
           <div>
@@ -357,8 +394,7 @@ export default function SiteChrome({ children }) {
           </div>
         </div>
         <div className="site-footer__bottom">
-          <span>© 2026 dpt-chel.ru</span>
-          <span>Промышленный каталог инструмента для B2B</span>
+          <span>© 2026 D&amp;P Tools · dptc.website</span>
         </div>
       </footer>
     </div>

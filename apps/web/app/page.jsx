@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getCatalogData } from "../lib/catalog-data";
 import HomeHeroSlider from "../components/HomeHeroSlider";
+import FavoriteButton from "../components/FavoriteButton";
 
 const heroSlides = [
   {
@@ -82,11 +83,11 @@ const benefits = [
 ];
 
 const mobileCategories = [
-  { title: "Точение", image: "/images/mobile-home/category-tochenie.png", href: "/catalog?category=tochenie" },
-  { title: "Фрезерование", image: "/images/mobile-home/category-frez.png", href: "/catalog?category=frezerovanie" },
-  { title: "Сверление", image: "/images/mobile-home/category-sverl.png", href: "/catalog?category=obrabotka-otverstiy" },
-  { title: "Оснастка", image: "/images/mobile-home/category-osnastka.png", href: "/catalog?category=osnastka-dlya-stankov" },
-  { title: "Пластины", image: "/images/mobile-home/category-plastiny.png", href: "/catalog?search=%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B" },
+  { title: "Точение", image: "/images/mobile-home/tile-tochenie.png", href: "/catalog?category=tochenie" },
+  { title: "Фрезерование", image: "/images/mobile-home/tile-frez.png", href: "/catalog?category=frezerovanie" },
+  { title: "Сверление", image: "/images/mobile-home/tile-sverl.png", href: "/catalog?category=obrabotka-otverstiy" },
+  { title: "Оснастка", image: "/images/mobile-home/tile-osnastka.png", href: "/catalog?category=osnastka-dlya-stankov" },
+  { title: "Пластины", image: "/images/mobile-home/tile-plastiny.png", href: "/catalog?search=%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%8B" },
 ];
 
 const categoryOrder = [
@@ -191,15 +192,7 @@ export default async function HomePage() {
       </div>
 
       <div className="home-mobile-screen">
-        <section className="home-mobile-hero">
-          <img className="home-mobile-hero__bg" src="/images/mobile-home/hero-main.png" alt="Профессиональный инструмент для ваших задач" />
-          <Link href="/catalog" className="home-mobile-hero__primary-hitbox" aria-label="Перейти в каталог">
-            <span className="sr-only">Перейти в каталог</span>
-          </Link>
-          <Link href="/catalog" className="home-mobile-hero__secondary-hitbox" aria-label="Открыть каталог">
-            <span className="sr-only">Открыть каталог</span>
-          </Link>
-        </section>
+        <HomeHeroSlider slides={heroSlides} />
 
         <section className="home-mobile-section">
           <div className="home-mobile-section__head">
@@ -209,7 +202,10 @@ export default async function HomePage() {
           <div className="home-mobile-categories">
             {mobileCategories.map((item) => (
               <Link key={item.title} href={item.href} className="home-mobile-category">
-                <img src={item.image} alt={item.title} />
+                <span className="home-mobile-category__image">
+                  <img src={item.image} alt={item.title} />
+                </span>
+                <span className="home-mobile-category__title">{item.title}</span>
               </Link>
             ))}
           </div>
@@ -227,7 +223,7 @@ export default async function HomePage() {
           <div className="home-mobile-products">
             {popularProducts.slice(0, 6).map((item) => (
               <article key={item.slug} className="home-mobile-product">
-                <button type="button" className="home-mobile-product__favorite" aria-label="В избранное">♡</button>
+                <FavoriteButton slug={item.slug} className="home-mobile-product__favorite" />
                 <Link href={`/product/${item.slug}`} className="home-mobile-product__image">
                   <img src={item.image} alt={item.name} />
                 </Link>

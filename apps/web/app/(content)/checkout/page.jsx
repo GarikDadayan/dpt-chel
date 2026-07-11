@@ -5,6 +5,8 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { clearStoredCart, getCartTotal, getStoredCart } from "../../../lib/cart";
 import { addStoredOrder, getStoredProfile } from "../../../lib/account-store";
+import { submitLead } from "../../../lib/submit-lead";
+import { pushOrder } from "../../../lib/mock-auth";
 
 function formatRub(value) {
   return new Intl.NumberFormat("ru-RU", {
@@ -37,17 +39,20 @@ export default function CheckoutPage() {
 
   const updateField = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
 
-  const placeOrder = () => {
+  const placeOrder = async () => {
     if (!cartItems.length) return;
 
-    addStoredOrder({
-      id: nextOrderId(),
+    const orderId = nextOrderId();
+    const delivery = `${form.delivery}${form.city ? `, ${form.city}` : ""}`;
+
+    const orderRecord = {
+      id: orderId,
       createdAt: new Date().toISOString(),
       status: "Новый",
       total,
       itemsCount: cartItems.reduce((sum, item) => sum + item.quantity, 0),
       payment: form.payment,
-      delivery: `${form.delivery}${form.city ? `, ${form.city}` : ""}`,
+      delivery,
       customer: {
         fullName: form.fullName,
         phone: form.phone,
@@ -56,7 +61,34 @@ export default function CheckoutPage() {
         comment: form.comment,
       },
       items: cartItems,
-    });
+    };
+
+    addStoredOrder(orderRecord);
+    pushOrder(orderRecord);
+
+    // Notify the company (best effort — order is already stored locally).
+    try {
+      await submitLead({
+        source: `Заказ ${orderId}`,
+        name: form.fullName || "Клиент",
+        phone: form.phone,
+        email: form.email,
+        message: form.comment,
+        order: {
+          items: cartItems.map((item) => ({
+            title: item.name || item.title,
+            quantity: item.quantity,
+            price: formatRub(item.price),
+          })),
+          total: formatRub(total),
+          payment: form.payment,
+          delivery,
+          address: form.address,
+        },
+      });
+    } catch (error) {
+      // Ignore delivery errors — the local order + phone/email are still captured.
+    }
 
     clearStoredCart();
     setSubmitted(true);

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { addCartItem } from "../lib/cart";
+import FavoriteButton from "./FavoriteButton";
 
 function formatRub(value) {
   return new Intl.NumberFormat("ru-RU", {
@@ -41,6 +42,7 @@ export default function ProductDetailClient({ product }) {
     <div className="page-wrap">
       <section className="product-detail">
         <div className="panel-card product-detail__gallery">
+          <FavoriteButton slug={product.slug} className="favorite-button--card" />
           <img src={product.image} alt={product.name} />
         </div>
         <div className="panel-card product-detail__info">

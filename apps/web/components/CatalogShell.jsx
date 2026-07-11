@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { addCartItem } from "../lib/cart";
+import FavoriteButton from "./FavoriteButton";
 
 const pageSizes = [24, 48, 96];
 
@@ -328,6 +329,7 @@ export default function CatalogShell({
 
             return (
               <article key={`${item.slug}-${item.sku}`} className="product-card">
+                <FavoriteButton slug={item.slug} className="favorite-button--card" />
                 <div className="product-card__image">
                   <img src={item.image} alt={item.name} />
                 </div>

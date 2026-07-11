@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import LeadForm from "../../../components/LeadForm";
 
 const promoTabs = [
   { id: "all", label: "Все акции" },
@@ -92,11 +93,43 @@ const promoBrands = [
 ];
 
 const promoBenefits = [
-  { title: "Оригинальная продукция", text: "Работаем только с проверенными производителями" },
-  { title: "Быстрая доставка", text: "Доставка по всей России и странам СНГ" },
-  { title: "Профессиональная поддержка", text: "Опытные специалисты всегда на связи" },
-  { title: "Возврат и обмен", text: "Упрощённые условия возврата и замены" },
+  { key: "original", title: "Оригинальная продукция", text: "Работаем только с проверенными производителями" },
+  { key: "delivery", title: "Быстрая доставка", text: "Доставка по всей России и странам СНГ" },
+  { key: "support", title: "Профессиональная поддержка", text: "Опытные специалисты всегда на связи" },
+  { key: "return", title: "Возврат и обмен", text: "Упрощённые условия возврата и замены" },
 ];
+
+const promoIcons = {
+  original: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="9" r="5" />
+      <path d="M8.6 13.2 7 21l5-2.8L17 21l-1.6-7.8" />
+      <path d="m9.7 9 1.6 1.6L14.4 7.5" />
+    </svg>
+  ),
+  delivery: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M2.5 6.5h11v9h-11z" />
+      <path d="M13.5 9.5H17l3 3v3h-6.5z" />
+      <circle cx="6.5" cy="17.5" r="1.7" />
+      <circle cx="17" cy="17.5" r="1.7" />
+    </svg>
+  ),
+  support: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+      <path d="M4.5 13.5h2.5v5.5H5.5a1 1 0 0 1-1-1z" />
+      <path d="M19.5 13.5H17v5.5h1.5a1 1 0 0 0 1-1z" />
+      <path d="M19 19a4 4 0 0 1-4 3h-2" />
+    </svg>
+  ),
+  return: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M4 5.5v5h5" />
+      <path d="M4.5 10.5a8 8 0 1 1-1 6" />
+    </svg>
+  ),
+};
 
 export default function PromotionsPage() {
   const [activeTab, setActiveTab] = useState("all");
@@ -227,13 +260,11 @@ export default function PromotionsPage() {
               Оставьте запрос, и мы подберём лучшее предложение по фрезам,
               пластинам, державкам или оснастке.
             </p>
-            <form className="promotions-cta__form">
-              <input type="text" placeholder="Ваше имя" />
-              <input type="tel" placeholder="Телефон" />
-              <input type="email" placeholder="E-mail" />
-              <textarea placeholder="Комментарий" rows={3} />
-              <button type="button">Получить предложение</button>
-            </form>
+            <LeadForm
+              className="promotions-cta__form"
+              buttonLabel="Получить предложение"
+              source="Акции"
+            />
           </div>
           <div className="promotions-cta__visual">
             <img src="/images/promotions/kit-body.png" alt="Выгодное предложение" />
@@ -243,7 +274,9 @@ export default function PromotionsPage() {
         <div className="promotions-benefits">
           {promoBenefits.map((item) => (
             <article key={item.title} className="promotions-benefits__item">
-              <div className="promotions-benefits__icon" />
+              <div className="promotions-benefits__icon" aria-hidden="true">
+                {promoIcons[item.key]}
+              </div>
               <div>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>

@@ -164,6 +164,15 @@ export default function BrandsPage() {
           </div>
         </section>
 
+        <section className="brands-mobile-stats">
+          {mobileStats.map((item) => (
+            <article key={item.label} className="brands-mobile-stats__card">
+              <strong>{item.value}</strong>
+              <span>{item.label}</span>
+            </article>
+          ))}
+        </section>
+
         <section className="brands-mobile-section">
           <div className="brands-mobile-section__head">
             <h2>Наши бренды</h2>
@@ -173,7 +182,6 @@ export default function BrandsPage() {
             {primaryBrands.map((brand) => (
               <article key={brand.image} className="brands-mobile-primary__card">
                 <img src={brand.image} alt={brand.title} />
-                <strong>{brand.title}</strong>
               </article>
             ))}
           </div>
@@ -184,15 +192,6 @@ export default function BrandsPage() {
               </article>
             ))}
           </div>
-        </section>
-
-        <section className="brands-mobile-stats">
-          {mobileStats.map((item) => (
-            <article key={item.label} className="brands-mobile-stats__card">
-              <strong>{item.value}</strong>
-              <span>{item.label}</span>
-            </article>
-          ))}
         </section>
 
         <section className="brands-mobile-banner">

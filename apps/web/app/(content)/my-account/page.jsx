@@ -13,9 +13,17 @@ import {
   getStoredDownloads,
   getStoredOrders,
   getStoredProfile,
+  saveStoredOrders,
   saveStoredProfile,
 } from "../../../lib/account-store";
-import { getStoredUser, logoutUser } from "../../../lib/mock-auth";
+import {
+  getStoredUser,
+  logoutUser,
+  pullOrders,
+  pullProfile,
+  pushProfile,
+  refreshUser,
+} from "../../../lib/mock-auth";
 
 const menuItems = [
   { key: "console", label: "Консоль", icon: "grid" },
@@ -190,6 +198,26 @@ export default function AccountPage() {
     syncState();
     updateTabFromHash();
 
+    // Re-validate the session and pull server copies of profile/orders.
+    (async () => {
+      const serverUser = await refreshUser();
+      if (!serverUser) {
+        router.replace("/my-account/login");
+        return;
+      }
+      const [serverProfile, serverOrders] = await Promise.all([pullProfile(), pullOrders()]);
+      if (serverProfile) {
+        saveStoredProfile({ ...getStoredProfile(), ...serverProfile });
+      }
+      if (serverOrders && serverOrders.length) {
+        const local = getStoredOrders();
+        const known = new Set(local.map((order) => order.id));
+        const merged = [...serverOrders.filter((order) => !known.has(order.id)), ...local];
+        saveStoredOrders(merged);
+      }
+      syncState();
+    })();
+
     window.addEventListener("hashchange", updateTabFromHash);
     window.addEventListener("dpt-auth-change", syncState);
     window.addEventListener("dpt-account-profile-change", syncState);
@@ -278,6 +306,7 @@ export default function AccountPage() {
     const next = saveStoredProfile({ ...profile, ...patch });
     setProfile(next);
     setUser(getStoredUser());
+    pushProfile(next);
   };
 
   const questionnaireFields = [
@@ -313,7 +342,13 @@ export default function AccountPage() {
   const renderSidebar = () => (
     <aside className="account-v2-sidebar">
       <div className="account-v2-sidebar__panel">
-        <h2>Личный кабинет</h2>
+        <div className="account-v2-sidebar__head">
+          <Link href="/" className="account-v2-sidebar__logo">
+            <strong>D&amp;P Tools</strong>
+            <small>инструмент для производства</small>
+          </Link>
+          <h2>Личный кабинет</h2>
+        </div>
         <div className="account-v2-sidebar__menu">
           {menuItems.map((item) => (
             <button

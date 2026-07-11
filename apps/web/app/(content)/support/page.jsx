@@ -99,6 +99,84 @@ const bottomBenefits = [
   },
 ];
 
+const strokeProps = {
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 1.8,
+  strokeLinecap: "round",
+  strokeLinejoin: "round",
+};
+
+const supportIcons = {
+  "/images/support/selection.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <circle cx="12" cy="12" r="7.5" />
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 1.8v3.2M12 19v3.2M1.8 12H5M19 12h3.2" />
+    </svg>
+  ),
+  "/images/support/order.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <rect x="5" y="4" width="14" height="17" rx="2.2" />
+      <path d="M9 4h6v3H9z" />
+      <path d="M8.5 11.5h7M8.5 15h5" />
+    </svg>
+  ),
+  "/images/support/delivery.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M2.5 6.5h11v9h-11z" />
+      <path d="M13.5 9.5H17l3 3v3h-6.5z" />
+      <circle cx="6.5" cy="17.5" r="1.7" />
+      <circle cx="17" cy="17.5" r="1.7" />
+    </svg>
+  ),
+  "/images/support/warranty.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M12 3.5 5 6v5.5c0 4.3 3 7.4 7 8.9 4-1.5 7-4.6 7-8.9V6z" />
+      <path d="m9.2 12 2 2 3.6-3.8" />
+    </svg>
+  ),
+  "/images/support/docs.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M6 3h7l5 5v13H6z" />
+      <path d="M13 3v5h5" />
+      <path d="M9 13h6M9 16.5h6" />
+    </svg>
+  ),
+  "/images/support/mail.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <rect x="3" y="5.5" width="18" height="13" rx="2.5" />
+      <path d="m4 8 8 5.5L20 8" />
+    </svg>
+  ),
+  "/images/support/phone.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M6.3 3.5 9 4.2l1 3.8-2.1 1.4a12.5 12.5 0 0 0 6.7 6.7l1.4-2.1 3.8 1 .7 2.7a2 2 0 0 1-2 2.4A16.5 16.5 0 0 1 3.9 5.5a2 2 0 0 1 2.4-2z" />
+    </svg>
+  ),
+  "/images/support/telegram.png": (
+    <svg viewBox="0 0 24 24" fill="none" stroke="#229ED9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M21 4.5 2.8 11.3c-.6.2-.6 1 0 1.2l4.4 1.4L18 6.6" />
+      <path d="m7.2 13.9.3 4.4c.3.1.6 0 .9-.3l2.2-2.1 4.2 3.1c.5.3 1 .1 1.1-.5L21 4.5" />
+      <path d="m7.5 13.9 8-6.5-5.9 7.1" />
+    </svg>
+  ),
+  "/images/support/location.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M12 21s6.5-5.7 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.3 12 21 12 21z" />
+      <circle cx="12" cy="10.3" r="2.4" />
+    </svg>
+  ),
+  "/images/support/tech.png": (
+    <svg viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+      <path d="M4.5 13.5h2.5v5.5H5.5a1 1 0 0 1-1-1z" />
+      <path d="M19.5 13.5H17v5.5h1.5a1 1 0 0 0 1-1z" />
+      <path d="M19 19a4 4 0 0 1-4 3h-2" />
+    </svg>
+  ),
+};
+
 export default function SupportPage() {
   return (
     <div className="page-wrap support-page">
@@ -116,8 +194,8 @@ export default function SupportPage() {
       <section className="support-quick-grid">
         {quickCards.map((card) => (
           <article key={card.title} className="support-quick-card">
-            <div className="support-icon-badge">
-              <img src={card.icon} alt="" aria-hidden="true" />
+            <div className="support-icon-badge" aria-hidden="true">
+              {supportIcons[card.icon]}
             </div>
             <h2>{card.title}</h2>
             <p>{card.text}</p>
@@ -158,8 +236,8 @@ export default function SupportPage() {
           <div className="support-contact-list">
             {supportContacts.map((item) => (
               <article key={item.title} className="support-contact-item">
-                <div className="support-icon-badge support-icon-badge--soft">
-                  <img src={item.icon} alt="" aria-hidden="true" />
+                <div className="support-icon-badge support-icon-badge--soft" aria-hidden="true">
+                  {supportIcons[item.icon]}
                 </div>
                 <div className="support-contact-item__copy">
                   <h3>{item.title}</h3>
@@ -176,8 +254,8 @@ export default function SupportPage() {
       <section className="support-bottom-strip">
         {bottomBenefits.map((item) => (
           <article key={item.title} className="support-bottom-strip__item">
-            <div className="support-icon-badge support-icon-badge--soft">
-              <img src={item.icon} alt="" aria-hidden="true" />
+            <div className="support-icon-badge support-icon-badge--soft" aria-hidden="true">
+              {supportIcons[item.icon]}
             </div>
             <div>
               <h3>{item.title}</h3>
